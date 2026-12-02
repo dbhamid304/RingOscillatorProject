@@ -1,0 +1,915 @@
+[ADE GUI: 18151]
+[2026-11-29 09:06:54.385 Z] [PROCESS] [cadence.virtuoso.ade.gui] - /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.tmp_A22317671aic/.cmddir0/swiftLoggingService0 is starting {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/LoggingService0.log"}
+[2026-11-29 09:06:54.496 Z] [PROCESS] [cadence.virtuoso.ade.gui] - /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.tmp_A22317671aic/.cmddir0/swiftNetlistService1 is starting {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service1.log"}
+[2026-11-29 09:06:54.497 Z] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '0'
+ {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/LoggingService0.log"}
+[2026-11-29 09:06:54.497 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Logging Service '22044' is starting up on host 'r2d2' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/LoggingService0.log"}
+[2026-11-29 09:06:55.330 Z] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '1'
+ {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service1.log"}
+[2026-11-29 09:06:55.344 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '22076' is starting up on host 'r2d2' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service1.log"}
+[2026-11-29 09:07:47.312 Z] [PROCESS] [cadence.virtuoso.ade.gui] - /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.tmp_A22317671aic/.cmddir0/swiftLoggingService2 is starting {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/LoggingService2.log"}
+[2026-11-29 09:07:47.420 Z] [PROCESS] [cadence.virtuoso.ade.gui] - /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.tmp_A22317671aic/.cmddir0/swiftNetlistService3 is starting {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service3.log"}
+[2026-11-29 09:07:47.420 Z] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '2'
+ {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/LoggingService2.log"}
+[2026-11-29 09:07:47.420 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Logging Service '22731' is starting up on host 'r2d2' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/LoggingService2.log"}
+[2026-11-29 09:07:48.734 Z] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '3'
+ {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service3.log"}
+[2026-11-29 09:07:48.735 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '22761' is starting up on host 'r2d2' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service3.log"}
+[2026-11-29 09:09:08.566 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Logging Service '22731' stopped with exit code '0' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/LoggingService2.log"}
+[2026-11-29 09:09:35.868 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Logging Service '22044' stopped with exit code '0' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/LoggingService0.log"}
+[2026-11-29 09:09:39.081 Z] [PROCESS] [cadence.virtuoso.ade.gui] - /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.tmp_A22317671aic/.cmddir0/swiftLoggingService4 is starting {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/LoggingService4.log"}
+[2026-11-29 09:09:39.189 Z] [PROCESS] [cadence.virtuoso.ade.gui] - /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.tmp_A22317671aic/.cmddir0/swiftNetlistService5 is starting {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service5.log"}
+[2026-11-29 09:09:39.189 Z] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '4'
+ {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/LoggingService4.log"}
+[2026-11-29 09:09:39.189 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Logging Service '24100' is starting up on host 'r2d2' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/LoggingService4.log"}
+[2026-11-29 09:09:39.862 Z] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '5'
+ {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service5.log"}
+[2026-11-29 09:09:39.874 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '24131' is starting up on host 'r2d2' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service5.log"}
+[2026-11-29 09:10:00.174 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Logging Service '24100' stopped with exit code '0' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/LoggingService4.log"}
+[2026-11-29 09:10:12.794 Z] [PROCESS] [cadence.virtuoso.ade.gui] - /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.tmp_A22317671aic/.cmddir0/swiftLoggingService6 is starting {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/LoggingService6.log"}
+[2026-11-29 09:10:12.801 Z] [PROCESS] [cadence.virtuoso.ade.gui] - /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.tmp_A22317671aic/.cmddir0/swiftNetlistService7 is starting {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service7.log"}
+[2026-11-29 09:10:13.510 Z] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '6'
+ {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/LoggingService6.log"}
+[2026-11-29 09:10:13.510 Z] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '7'
+ {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service7.log"}
+[2026-11-29 09:10:13.524 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Logging Service '24684' is starting up on host 'r2d2' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/LoggingService6.log"}
+[2026-11-29 09:10:13.524 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '24691' is starting up on host 'r2d2' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service7.log"}
+[2026-11-29 09:15:21.558 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '24691' stopped with exit code '0' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service7.log"}
+[2026-11-29 09:23:50.397 Z] [EVENT] [cadence.virtuoso.ade.gui] - AddLogFile {"history": "ExplorerRun.0", "event": "AddLogFile", "EventSource": "unknown", "HistoryName": "ExplorerRun.0", "Points": "", "EventLogFile": "", "EventTool": "unknown", "EventTest": ""}
+[2026-11-29 09:23:50.399 Z] [EVENT] [cadence.virtuoso.ade.gui] - NewHistoryCreated {"event": "NewHistoryCreated", "EventSource": "unknown", "history": "ExplorerRun.0", "HistoryName": "ExplorerRun.0", "WorkDir": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject", "HistorySimDir": "/home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim/maestro/results/maestro/ExplorerRun.0", "HistoryResultsDir": "/home/een1104_2627/A22317671aic/EEN1104_labs/4_Bandgap/RingOsc/RingOsc_sim/maestro/results/maestro"}
+[2026-11-29 09:23:50.399 Z] [PROCESS] [cadence.virtuoso.ade.gui] - History Setup {"hostname": "r2d2", "processid": 18151, "history": "ExplorerRun.0", "jobmode": "LSCS", "runmode": "Single Run, Sweeps and Corners", "lib": "RingOsc", "cell": "RingOsc_sim", "view": "maestro", "icversion": "sub-version  IC23.1-64b.ISR14.32 ", "runstart": "Sun Nov 29 09:23:50 2026\n", "timezonelocal": "+000", "spectreversion": "unknown", "jobpolicyname": "Maestro Default", "maxjobs": "1", "ncjobpolicyname": "", "ncmaxjobs": "unknown", "numtests": "1", "runfinished": "unknown", "runelapsed": "-1", "numcorners": "46"}
+[2026-11-29 09:23:51.206 Z] [INFO] [cadence.virtuoso.ade.pointevaluator] - Submitted {"history": "ExplorerRun.0"}
+[2026-11-29 09:23:56.317 Z] [PROCESS] [cadence.virtuoso.ade.gui] - /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.tmp_A22317671aic/.cmddir0/swiftNetlistService8 is starting {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service8.log"}
+[2026-11-29 09:23:56.424 Z] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '8'
+ {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service8.log"}
+[2026-11-29 09:23:56.424 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '31617' is starting up on host 'r2d2' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service8.log"}
+[2026-11-29 09:24:11.475 Z] [PROCESS] [cadence.virtuoso.ade.gui] - /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.tmp_A22317671aic/.cmddir0/swiftJob9 is starting {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Job9.log"}
+[2026-11-29 09:24:11.594 Z] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '9'
+ {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Job9.log"}
+[2026-11-29 09:24:11.594 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Simulation Monitor process '429' is starting up on host 'r2d2' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Job9.log"}
+[2026-11-29 09:24:24.962 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:24:41.958 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 2, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:24:54.959 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 3, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:25:04.962 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 4, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:25:21.958 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 5, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:25:34.964 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 6, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:25:44.958 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 7, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:26:01.957 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 8, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:26:13.961 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 9, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:26:24.959 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 10, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:26:45.957 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 11, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:27:01.958 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 12, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:27:15.961 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 13, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:27:37.959 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 14, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:27:53.957 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 15, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:28:07.956 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 16, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:28:29.960 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 17, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:28:45.959 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 18, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:28:57.960 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 19, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:29:08.957 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 20, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:29:18.960 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 21, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:29:27.958 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 22, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:29:39.957 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 23, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:29:49.958 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 24, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:29:57.958 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 25, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:30:09.959 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 26, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:30:15.711 Z] [PROCESS] [cadence.virtuoso.ade.gui] - /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.tmp_A22317671aic/.cmddir0/swiftLoggingService10 is starting {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/LoggingService10.log"}
+[2026-11-29 09:30:15.821 Z] [PROCESS] [cadence.virtuoso.ade.gui] - /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.tmp_A22317671aic/.cmddir0/swiftNetlistService11 is starting {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service11.log"}
+[2026-11-29 09:30:15.822 Z] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '10'
+ {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/LoggingService10.log"}
+[2026-11-29 09:30:15.822 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Logging Service '20218' is starting up on host 'r2d2' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/LoggingService10.log"}
+[2026-11-29 09:30:16.391 Z] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '11'
+ {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service11.log"}
+[2026-11-29 09:30:16.404 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '20249' is starting up on host 'r2d2' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service11.log"}
+[2026-11-29 09:30:19.959 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 27, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:30:27.957 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 28, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:30:40.320 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '31617' stopped with exit code '0' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service8.log"}
+[2026-11-29 09:30:42.958 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 29, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:30:54.959 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 30, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:31:04.958 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 31, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:31:20.958 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 32, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:31:32.957 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 33, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:31:42.956 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 34, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:31:58.959 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 35, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:32:10.958 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 36, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:32:20.957 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 37, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:32:36.976 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 38, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:32:49.959 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 39, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:32:57.227 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Logging Service '20218' stopped with exit code '0' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/LoggingService10.log"}
+[2026-11-29 09:33:00.053 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 40, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:33:15.956 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 41, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:33:28.957 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 42, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:33:39.957 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 43, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:33:55.959 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 44, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:34:07.959 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 45, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:34:17.957 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 46, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:34:18.217 Z] [EVENT] [cadence.virtuoso.ade.gui] - HistoryFinished {"event": "HistoryFinished", "EventSource": "unknown", "HistoryName": "ExplorerRun.0"}
+[2026-11-29 09:36:53.536 Z] [PROCESS] [cadence.virtuoso.ade.gui] - /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.tmp_A22317671aic/.cmddir0/swiftLoggingService12 is starting {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/LoggingService12.log"}
+[2026-11-29 09:36:53.644 Z] [PROCESS] [cadence.virtuoso.ade.gui] - /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.tmp_A22317671aic/.cmddir0/swiftNetlistService13 is starting {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service13.log"}
+[2026-11-29 09:36:53.645 Z] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '12'
+ {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/LoggingService12.log"}
+[2026-11-29 09:36:53.645 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Logging Service '25457' is starting up on host 'r2d2' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/LoggingService12.log"}
+[2026-11-29 09:36:54.107 Z] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '13'
+ {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service13.log"}
+[2026-11-29 09:36:54.120 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '25488' is starting up on host 'r2d2' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service13.log"}
+[2026-11-29 09:42:02.390 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '25488' stopped with exit code '0' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service13.log"}
+[2026-11-29 09:52:59.337 Z] [EVENT] [cadence.virtuoso.ade.gui] - AddLogFile {"history": "MonteCarlo.0", "event": "AddLogFile", "EventSource": "unknown", "HistoryName": "MonteCarlo.0", "Points": "", "EventLogFile": "", "EventTool": "unknown", "EventTest": ""}
+[2026-11-29 09:52:59.339 Z] [EVENT] [cadence.virtuoso.ade.gui] - NewHistoryCreated {"event": "NewHistoryCreated", "EventSource": "unknown", "history": "MonteCarlo.0", "HistoryName": "MonteCarlo.0", "WorkDir": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject", "HistorySimDir": "/home/een1104_2627/A22317671aic/simulation/RingOsc/TBRingOsc/maestro/results/maestro/MonteCarlo.0", "HistoryResultsDir": "/home/een1104_2627/A22317671aic/EEN1104_labs/4_Bandgap/RingOsc/TBRingOsc/maestro/results/maestro"}
+[2026-11-29 09:52:59.339 Z] [PROCESS] [cadence.virtuoso.ade.gui] - History Setup {"hostname": "r2d2", "processid": 18151, "history": "MonteCarlo.0", "jobmode": "LSCS", "runmode": "Monte Carlo Sampling", "lib": "RingOsc", "cell": "TBRingOsc", "view": "maestro", "icversion": "sub-version  IC23.1-64b.ISR14.32 ", "runstart": "Sun Nov 29 09:52:59 2026\n", "timezonelocal": "+000", "spectreversion": "unknown", "jobpolicyname": "Maestro Default", "maxjobs": "1", "ncjobpolicyname": "", "ncmaxjobs": "unknown", "numtests": "1", "runfinished": "unknown", "runelapsed": "-1", "numcorners": "1"}
+[2026-11-29 09:53:00.338 Z] [INFO] [cadence.virtuoso.ade.pointevaluator] - Submitted {"history": "MonteCarlo.0"}
+[2026-11-29 09:53:05.309 Z] [PROCESS] [cadence.virtuoso.ade.gui] - /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.tmp_A22317671aic/.cmddir0/swiftNetlistService14 is starting {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service14.log"}
+[2026-11-29 09:53:05.419 Z] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '14'
+ {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service14.log"}
+[2026-11-29 09:53:05.420 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '1713' is starting up on host 'r2d2' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service14.log"}
+[2026-11-29 09:53:20.466 Z] [PROCESS] [cadence.virtuoso.ade.gui] - /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.tmp_A22317671aic/.cmddir0/swiftJob15 is starting {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Job15.log"}
+[2026-11-29 09:53:20.574 Z] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '15'
+ {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Job15.log"}
+[2026-11-29 09:53:20.575 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Simulation Monitor process '2571' is starting up on host 'r2d2' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Job15.log"}
+[2026-11-29 09:53:25.454 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.0", "point": 1, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:53:28.453 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.0", "point": 2, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:53:32.459 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.0", "point": 3, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:53:36.453 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.0", "point": 4, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:53:40.454 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.0", "point": 5, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:53:43.453 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.0", "point": 6, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:53:46.453 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.0", "point": 7, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:53:50.454 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.0", "point": 8, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:53:54.454 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.0", "point": 9, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:53:58.453 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.0", "point": 10, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:54:01.453 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.0", "point": 11, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:54:05.454 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.0", "point": 12, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:54:08.454 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.0", "point": 13, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:54:12.459 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.0", "point": 14, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:54:16.454 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.0", "point": 15, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:54:19.453 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.0", "point": 16, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:54:23.452 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.0", "point": 17, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:54:26.453 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.0", "point": 18, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:54:31.452 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.0", "point": 19, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:54:34.453 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.0", "point": 20, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:54:37.460 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.0", "point": 21, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:54:41.453 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.0", "point": 22, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:54:44.453 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.0", "point": 23, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:54:48.452 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.0", "point": 24, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:54:52.460 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.0", "point": 25, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:54:55.454 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.0", "point": 26, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:54:58.454 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.0", "point": 27, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:55:02.473 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.0", "point": 28, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:55:06.452 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.0", "point": 29, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:55:10.454 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.0", "point": 30, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:55:13.453 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.0", "point": 31, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:55:17.465 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.0", "point": 32, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:55:20.454 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.0", "point": 33, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:55:25.452 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.0", "point": 34, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:55:28.453 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.0", "point": 35, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:55:31.453 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.0", "point": 36, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:55:35.454 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.0", "point": 37, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:55:38.455 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.0", "point": 38, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:55:43.452 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.0", "point": 39, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:55:46.453 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.0", "point": 40, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:55:49.454 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.0", "point": 41, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:55:49.831 Z] [EVENT] [cadence.virtuoso.ade.gui] - HistoryFinished {"event": "HistoryFinished", "EventSource": "unknown", "HistoryName": "MonteCarlo.0"}
+[2026-11-29 09:57:01.590 Z] [EVENT] [cadence.virtuoso.ade.gui] - AddLogFile {"history": "Interactive.0", "event": "AddLogFile", "EventSource": "unknown", "HistoryName": "Interactive.0", "Points": "", "EventLogFile": "", "EventTool": "unknown", "EventTest": ""}
+[2026-11-29 09:57:01.592 Z] [EVENT] [cadence.virtuoso.ade.gui] - NewHistoryCreated {"event": "NewHistoryCreated", "EventSource": "unknown", "history": "Interactive.0", "HistoryName": "Interactive.0", "WorkDir": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject", "HistorySimDir": "/home/een1104_2627/A22317671aic/simulation/RingOsc/TBRingOsc/maestro/results/maestro/Interactive.0", "HistoryResultsDir": "/home/een1104_2627/A22317671aic/EEN1104_labs/4_Bandgap/RingOsc/TBRingOsc/maestro/results/maestro"}
+[2026-11-29 09:57:01.592 Z] [PROCESS] [cadence.virtuoso.ade.gui] - History Setup {"hostname": "r2d2", "processid": 18151, "history": "Interactive.0", "jobmode": "LSCS", "runmode": "Single Run, Sweeps and Corners", "lib": "RingOsc", "cell": "TBRingOsc", "view": "maestro", "icversion": "sub-version  IC23.1-64b.ISR14.32 ", "runstart": "Sun Nov 29 09:57:01 2026\n", "timezonelocal": "+000", "spectreversion": "unknown", "jobpolicyname": "Maestro Default", "maxjobs": "1", "ncjobpolicyname": "", "ncmaxjobs": "unknown", "numtests": "1", "runfinished": "unknown", "runelapsed": "-1", "numcorners": "1"}
+[2026-11-29 09:57:02.410 Z] [WARN] [cadence.virtuoso.ade.gui] - Could not find log file for Same Process Job 0. Log message for this job will be printed in the CDS log file. {"history": "Interactive.0", "testname": "RingOsc_TBRingOsc_1", "detailed_message": "", "message_id": "ASSEMBLER-5028"}
+[2026-11-29 09:57:03.227 Z] [EVENT] [cadence.virtuoso.ade.pointevaluator] - NewPoint {"history": "Interactive.0", "point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "unknown", "HistoryName": "Interactive.0", "logFile": "", "logFileSize": "-1", "category": "point-netlist"}
+[2026-11-29 09:57:03.228 Z] [INFO] [cadence.virtuoso.ade.pointevaluator] - Started netlisting {"history": "Interactive.0", "point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+[2026-11-29 09:57:03.895 Z] [INFO] [cadence.virtuoso.ade.pointevaluator] - Finished netlisting {"history": "Interactive.0", "point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+[2026-11-29 09:57:03.896 Z] [INFO] [cadence.virtuoso.ade.pointevaluator] - Submitted {"history": "Interactive.0", "point": 1, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:57:13.456 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "Interactive.0", "point": 1, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 09:57:13.621 Z] [EVENT] [cadence.virtuoso.ade.gui] - HistoryFinished {"point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "HistoryFinished", "EventSource": "unknown", "HistoryName": "Interactive.0"}
+[2026-11-29 09:58:20.074 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '1713' stopped with exit code '0' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service14.log"}
+[2026-11-29 10:04:35.936 Z] [PROCESS] [cadence.virtuoso.ade.gui] - /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.tmp_A22317671aic/.cmddir0/swiftLoggingService16 is starting {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/LoggingService16.log"}
+[2026-11-29 10:04:36.045 Z] [PROCESS] [cadence.virtuoso.ade.gui] - /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.tmp_A22317671aic/.cmddir0/swiftNetlistService17 is starting {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service17.log"}
+[2026-11-29 10:04:36.045 Z] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '16'
+ {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/LoggingService16.log"}
+[2026-11-29 10:04:36.046 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Logging Service '15330' is starting up on host 'r2d2' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/LoggingService16.log"}
+[2026-11-29 10:04:36.954 Z] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '17'
+ {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service17.log"}
+[2026-11-29 10:04:36.974 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '15361' is starting up on host 'r2d2' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service17.log"}
+[2026-11-29 10:09:36.825 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Logging Service '15330' stopped with exit code '0' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/LoggingService16.log"}
+[2026-11-29 10:10:24.148 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Logging Service '24684' stopped with exit code '0' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/LoggingService6.log"}
+[2026-11-29 10:10:43.486 Z] [PROCESS] [cadence.virtuoso.ade.gui] - /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.tmp_A22317671aic/.cmddir0/swiftLoggingService18 is starting {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/LoggingService18.log"}
+[2026-11-29 10:10:43.594 Z] [PROCESS] [cadence.virtuoso.ade.gui] - /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.tmp_A22317671aic/.cmddir0/swiftNetlistService19 is starting {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service19.log"}
+[2026-11-29 10:10:43.594 Z] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '18'
+ {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/LoggingService18.log"}
+[2026-11-29 10:10:43.594 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Logging Service '18806' is starting up on host 'r2d2' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/LoggingService18.log"}
+[2026-11-29 10:10:44.671 Z] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '19'
+ {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service19.log"}
+[2026-11-29 10:10:44.699 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '18838' is starting up on host 'r2d2' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service19.log"}
+[2026-11-29 10:11:24.441 Z] [EVENT] [cadence.virtuoso.ade.gui] - AddLogFile {"history": "ExplorerRun.0", "event": "AddLogFile", "EventSource": "unknown", "HistoryName": "ExplorerRun.0", "Points": "", "EventLogFile": "", "EventTool": "unknown", "EventTest": ""}
+[2026-11-29 10:11:24.443 Z] [EVENT] [cadence.virtuoso.ade.gui] - NewHistoryCreated {"event": "NewHistoryCreated", "EventSource": "unknown", "history": "ExplorerRun.0", "HistoryName": "ExplorerRun.0", "WorkDir": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject", "HistorySimDir": "/home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0", "HistoryResultsDir": "/home/een1104_2627/A22317671aic/EEN1104_labs/4_Bandgap/RingOsc/RingOsc_sim_post/maestro/results/maestro"}
+[2026-11-29 10:11:24.443 Z] [PROCESS] [cadence.virtuoso.ade.gui] - History Setup {"hostname": "r2d2", "processid": 18151, "history": "ExplorerRun.0", "jobmode": "LSCS", "runmode": "Single Run, Sweeps and Corners", "lib": "RingOsc", "cell": "RingOsc_sim_post", "view": "maestro", "icversion": "sub-version  IC23.1-64b.ISR14.32 ", "runstart": "Sun Nov 29 10:11:24 2026\n", "timezonelocal": "+000", "spectreversion": "unknown", "jobpolicyname": "Maestro Default", "maxjobs": "1", "ncjobpolicyname": "", "ncmaxjobs": "unknown", "numtests": "1", "runfinished": "unknown", "runelapsed": "-1", "numcorners": "46"}
+[2026-11-29 10:11:25.123 Z] [INFO] [cadence.virtuoso.ade.pointevaluator] - Submitted {"history": "ExplorerRun.0"}
+[2026-11-29 10:11:35.463 Z] [PROCESS] [cadence.virtuoso.ade.gui] - /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.tmp_A22317671aic/.cmddir0/swiftJob20 is starting {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Job20.log"}
+[2026-11-29 10:11:35.585 Z] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '20'
+ {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Job20.log"}
+[2026-11-29 10:11:35.587 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Simulation Monitor process '20076' is starting up on host 'r2d2' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Job20.log"}
+[2026-11-29 10:11:48.461 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:12:05.485 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 2, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:12:18.461 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 3, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:12:29.461 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 4, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:12:45.483 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 5, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:12:58.457 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 6, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:13:09.459 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 7, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:13:26.455 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 8, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:13:38.457 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 9, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:13:49.458 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 10, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:14:12.458 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 11, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:14:29.459 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 12, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:14:42.458 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 13, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:15:04.461 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 14, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:15:20.463 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 15, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:15:34.458 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 16, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:15:55.483 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 17, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:16:11.460 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 18, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:16:24.459 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 19, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:16:37.458 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 20, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:16:47.459 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 21, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:16:55.483 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 22, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:17:07.457 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 23, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:17:17.460 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 24, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:17:26.458 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 25, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:17:38.458 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 26, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:17:39.609 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '18838' stopped with exit code '0' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service19.log"}
+[2026-11-29 10:17:48.457 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 27, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:17:57.460 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 28, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:18:13.457 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 29, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:18:26.458 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 30, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:18:36.460 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 31, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:18:52.460 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 32, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:19:04.457 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 33, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:19:15.482 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 34, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:19:30.458 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 35, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:19:43.458 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 36, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:19:54.459 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 37, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:20:12.461 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 38, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:20:24.459 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 39, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:20:35.487 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 40, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:20:52.459 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 41, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:21:04.460 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 42, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:21:15.485 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 43, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:21:32.459 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 44, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:21:45.484 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 45, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:21:56.459 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 46, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:21:56.721 Z] [EVENT] [cadence.virtuoso.ade.gui] - HistoryFinished {"event": "HistoryFinished", "EventSource": "unknown", "HistoryName": "ExplorerRun.0"}
+[2026-11-29 10:31:32.304 Z] [EVENT] [cadence.virtuoso.ade.gui] - AddLogFile {"history": "ExplorerRun.0", "event": "AddLogFile", "EventSource": "unknown", "HistoryName": "ExplorerRun.0", "Points": "", "EventLogFile": "", "EventTool": "unknown", "EventTest": ""}
+[2026-11-29 10:31:32.305 Z] [EVENT] [cadence.virtuoso.ade.gui] - NewHistoryCreated {"event": "NewHistoryCreated", "EventSource": "unknown", "history": "ExplorerRun.0", "HistoryName": "ExplorerRun.0", "WorkDir": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject", "HistorySimDir": "/home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0", "HistoryResultsDir": "/home/een1104_2627/A22317671aic/EEN1104_labs/4_Bandgap/RingOsc/RingOsc_sim_post/maestro/results/maestro"}
+[2026-11-29 10:31:32.306 Z] [PROCESS] [cadence.virtuoso.ade.gui] - History Setup {"hostname": "r2d2", "processid": 18151, "history": "ExplorerRun.0", "jobmode": "LSCS", "runmode": "Single Run, Sweeps and Corners", "lib": "RingOsc", "cell": "RingOsc_sim_post", "view": "maestro", "icversion": "sub-version  IC23.1-64b.ISR14.32 ", "runstart": "Sun Nov 29 10:31:32 2026\n", "timezonelocal": "+000", "spectreversion": "unknown", "jobpolicyname": "Maestro Default", "maxjobs": "1", "ncjobpolicyname": "", "ncmaxjobs": "unknown", "numtests": "1", "runfinished": "unknown", "runelapsed": "-1", "numcorners": "46"}
+[2026-11-29 10:31:33.016 Z] [INFO] [cadence.virtuoso.ade.pointevaluator] - Submitted {"history": "ExplorerRun.0"}
+[2026-11-29 10:31:37.667 Z] [PROCESS] [cadence.virtuoso.ade.gui] - /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.tmp_A22317671aic/.cmddir0/swiftNetlistService21 is starting {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service21.log"}
+[2026-11-29 10:31:37.773 Z] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '21'
+ {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service21.log"}
+[2026-11-29 10:31:37.774 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '9909' is starting up on host 'r2d2' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service21.log"}
+[2026-11-29 10:31:52.463 Z] [PROCESS] [cadence.virtuoso.ade.gui] - /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.tmp_A22317671aic/.cmddir0/swiftJob22 is starting {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Job22.log"}
+[2026-11-29 10:31:52.572 Z] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '22'
+ {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Job22.log"}
+[2026-11-29 10:31:52.574 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Simulation Monitor process '10891' is starting up on host 'r2d2' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Job22.log"}
+[2026-11-29 10:32:06.462 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:32:21.459 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 2, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:32:33.500 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 3, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:32:44.462 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 4, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:32:59.458 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 5, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:33:12.460 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 6, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:33:22.458 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 7, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:33:37.462 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 8, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:33:51.460 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 9, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:34:01.461 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 10, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:34:23.484 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 11, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:34:39.460 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 12, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:34:52.458 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 13, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:35:15.455 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 14, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:35:31.461 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 15, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:35:44.458 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 16, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:36:05.457 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 17, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:36:22.458 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 18, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:36:34.458 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 19, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:36:47.459 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 20, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:36:57.458 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 21, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:37:05.458 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 22, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:37:18.483 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 23, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:37:27.457 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 24, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:37:35.456 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 25, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:37:48.458 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 26, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:37:58.481 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 27, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:38:06.458 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 28, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:38:21.654 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '9909' stopped with exit code '0' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service21.log"}
+[2026-11-29 10:38:22.459 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 29, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:38:33.487 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 30, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:38:43.461 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 31, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:38:59.458 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 32, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:39:11.457 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 33, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:39:20.456 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 34, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:39:36.459 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 35, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:39:49.459 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 36, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:39:59.459 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 37, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:40:16.458 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 38, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:40:29.461 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 39, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:40:40.459 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 40, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:40:57.458 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 41, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:41:10.457 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 42, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:41:20.461 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 43, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:41:37.459 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 44, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:41:50.457 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 45, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:42:01.457 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 46, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:42:01.457 Z] [EVENT] [cadence.virtuoso.ade.gui] - HistoryFinished {"event": "HistoryFinished", "EventSource": "unknown", "HistoryName": "ExplorerRun.0"}
+[2026-11-29 10:42:45.319 Z] [EVENT] [cadence.virtuoso.ade.gui] - AddLogFile {"history": "ExplorerRun.0", "event": "AddLogFile", "EventSource": "unknown", "HistoryName": "ExplorerRun.0", "Points": "", "EventLogFile": "", "EventTool": "unknown", "EventTest": ""}
+[2026-11-29 10:42:45.319 Z] [EVENT] [cadence.virtuoso.ade.gui] - NewHistoryCreated {"event": "NewHistoryCreated", "EventSource": "unknown", "history": "ExplorerRun.0", "HistoryName": "ExplorerRun.0", "WorkDir": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject", "HistorySimDir": "/home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0", "HistoryResultsDir": "/home/een1104_2627/A22317671aic/EEN1104_labs/4_Bandgap/RingOsc/RingOsc_sim_post/maestro/results/maestro"}
+[2026-11-29 10:42:45.319 Z] [PROCESS] [cadence.virtuoso.ade.gui] - History Setup {"hostname": "r2d2", "processid": 18151, "history": "ExplorerRun.0", "jobmode": "LSCS", "runmode": "Single Run, Sweeps and Corners", "lib": "RingOsc", "cell": "RingOsc_sim_post", "view": "maestro", "icversion": "sub-version  IC23.1-64b.ISR14.32 ", "runstart": "Sun Nov 29 10:42:45 2026\n", "timezonelocal": "+000", "spectreversion": "unknown", "jobpolicyname": "Maestro Default", "maxjobs": "1", "ncjobpolicyname": "", "ncmaxjobs": "unknown", "numtests": "1", "runfinished": "unknown", "runelapsed": "-1", "numcorners": "1"}
+[2026-11-29 10:42:46.779 Z] [EVENT] [cadence.virtuoso.ade.pointevaluator] - NewPoint {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "unknown", "HistoryName": "ExplorerRun.0", "logFile": "", "logFileSize": "-1", "category": "point-netlist"}
+[2026-11-29 10:42:46.779 Z] [INFO] [cadence.virtuoso.ade.pointevaluator] - Started netlisting {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+[2026-11-29 10:42:47.803 Z] [INFO] [cadence.virtuoso.ade.pointevaluator] - Finished netlisting {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+[2026-11-29 10:42:47.803 Z] [INFO] [cadence.virtuoso.ade.pointevaluator] - Submitted {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:43:02.462 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 10:43:02.462 Z] [EVENT] [cadence.virtuoso.ade.gui] - HistoryFinished {"point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "HistoryFinished", "EventSource": "unknown", "HistoryName": "ExplorerRun.0"}
+[2026-11-29 10:59:54.743 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Logging Service '25457' stopped with exit code '0' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/LoggingService12.log"}
+[2026-11-29 11:01:31.483 Z] [PROCESS] [cadence.virtuoso.ade.gui] - /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.tmp_A22317671aic/.cmddir0/swiftLoggingService23 is starting {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/LoggingService23.log"}
+[2026-11-29 11:01:31.483 Z] [PROCESS] [cadence.virtuoso.ade.gui] - /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.tmp_A22317671aic/.cmddir0/swiftNetlistService24 is starting {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service24.log"}
+[2026-11-29 11:01:31.483 Z] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '23'
+ {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/LoggingService23.log"}
+[2026-11-29 11:01:31.483 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Logging Service '10607' is starting up on host 'r2d2' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/LoggingService23.log"}
+[2026-11-29 11:01:32.388 Z] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '24'
+ {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service24.log"}
+[2026-11-29 11:01:32.388 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '10640' is starting up on host 'r2d2' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service24.log"}
+[2026-11-29 11:02:25.053 Z] [EVENT] [cadence.virtuoso.ade.gui] - AddLogFile {"history": "ExplorerRun.0", "event": "AddLogFile", "EventSource": "unknown", "HistoryName": "ExplorerRun.0", "Points": "", "EventLogFile": "", "EventTool": "unknown", "EventTest": ""}
+[2026-11-29 11:02:25.053 Z] [EVENT] [cadence.virtuoso.ade.gui] - NewHistoryCreated {"event": "NewHistoryCreated", "EventSource": "unknown", "history": "ExplorerRun.0", "HistoryName": "ExplorerRun.0", "WorkDir": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject", "HistorySimDir": "/home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim/maestro/results/maestro/ExplorerRun.0", "HistoryResultsDir": "/home/een1104_2627/A22317671aic/EEN1104_labs/4_Bandgap/RingOsc/RingOsc_sim/maestro/results/maestro"}
+[2026-11-29 11:02:25.053 Z] [PROCESS] [cadence.virtuoso.ade.gui] - History Setup {"hostname": "r2d2", "processid": 18151, "history": "ExplorerRun.0", "jobmode": "LSCS", "runmode": "Single Run, Sweeps and Corners", "lib": "RingOsc", "cell": "RingOsc_sim", "view": "maestro", "icversion": "sub-version  IC23.1-64b.ISR14.32 ", "runstart": "Sun Nov 29 11:02:25 2026\n", "timezonelocal": "+000", "spectreversion": "unknown", "jobpolicyname": "Maestro Default", "maxjobs": "1", "ncjobpolicyname": "", "ncmaxjobs": "unknown", "numtests": "1", "runfinished": "unknown", "runelapsed": "-1", "numcorners": "46"}
+[2026-11-29 11:02:25.053 Z] [INFO] [cadence.virtuoso.ade.pointevaluator] - Submitted {"history": "ExplorerRun.0"}
+[2026-11-29 11:02:35.461 Z] [PROCESS] [cadence.virtuoso.ade.gui] - /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.tmp_A22317671aic/.cmddir0/swiftJob25 is starting {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Job25.log"}
+[2026-11-29 11:02:35.461 Z] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '25'
+ {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Job25.log"}
+[2026-11-29 11:02:35.461 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Simulation Monitor process '12308' is starting up on host 'r2d2' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Job25.log"}
+[2026-11-29 11:02:48.460 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 11:03:04.457 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 2, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 11:03:16.458 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 3, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 11:03:27.459 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 4, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 11:03:43.458 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 5, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 11:03:56.461 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 6, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 11:04:07.461 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 7, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 11:04:24.459 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 8, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 11:04:36.457 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 9, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 11:04:47.457 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 10, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 11:05:08.459 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 11, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 11:05:16.727 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '10640' stopped with exit code '0' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service24.log"}
+[2026-11-29 11:05:23.180 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Logging Service '10607' stopped with exit code '0' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/LoggingService23.log"}
+[2026-11-29 12:06:23.823 Z] [PROCESS] [cadence.virtuoso.ade.gui] - /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.tmp_A22317671aic/.cmddir0/swiftLoggingService26 is starting {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/LoggingService26.log"}
+[2026-11-29 12:06:23.823 Z] [PROCESS] [cadence.virtuoso.ade.gui] - /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.tmp_A22317671aic/.cmddir0/swiftNetlistService27 is starting {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service27.log"}
+[2026-11-29 12:06:23.823 Z] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '26'
+ {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/LoggingService26.log"}
+[2026-11-29 12:06:23.823 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Logging Service '29512' is starting up on host 'r2d2' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/LoggingService26.log"}
+[2026-11-29 12:06:24.434 Z] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '27'
+ {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service27.log"}
+[2026-11-29 12:06:24.434 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '29543' is starting up on host 'r2d2' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service27.log"}
+[2026-11-29 12:09:35.913 Z] [EVENT] [cadence.virtuoso.ade.gui] - AddLogFile {"history": "Interactive.1", "event": "AddLogFile", "EventSource": "unknown", "HistoryName": "Interactive.1", "Points": "", "EventLogFile": "", "EventTool": "unknown", "EventTest": ""}
+[2026-11-29 12:09:35.913 Z] [EVENT] [cadence.virtuoso.ade.gui] - NewHistoryCreated {"event": "NewHistoryCreated", "EventSource": "unknown", "history": "Interactive.1", "HistoryName": "Interactive.1", "WorkDir": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject", "HistorySimDir": "/home/een1104_2627/A22317671aic/simulation/RingOsc/TBRingOsc/maestro/results/maestro/Interactive.1", "HistoryResultsDir": "/home/een1104_2627/A22317671aic/EEN1104_labs/4_Bandgap/RingOsc/TBRingOsc/maestro/results/maestro"}
+[2026-11-29 12:09:35.913 Z] [PROCESS] [cadence.virtuoso.ade.gui] - History Setup {"hostname": "r2d2", "processid": 18151, "history": "Interactive.1", "jobmode": "LSCS", "runmode": "Single Run, Sweeps and Corners", "lib": "RingOsc", "cell": "TBRingOsc", "view": "maestro", "icversion": "sub-version  IC23.1-64b.ISR14.32 ", "runstart": "Sun Nov 29 12:09:35 2026\n", "timezonelocal": "+000", "spectreversion": "unknown", "jobpolicyname": "Maestro Default", "maxjobs": "1", "ncjobpolicyname": "", "ncmaxjobs": "unknown", "numtests": "1", "runfinished": "unknown", "runelapsed": "-1", "numcorners": "1"}
+[2026-11-29 12:09:37.252 Z] [EVENT] [cadence.virtuoso.ade.pointevaluator] - NewPoint {"history": "Interactive.1", "point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "unknown", "HistoryName": "Interactive.1", "logFile": "", "logFileSize": "-1", "category": "point-netlist"}
+[2026-11-29 12:09:37.252 Z] [INFO] [cadence.virtuoso.ade.pointevaluator] - Started netlisting {"history": "Interactive.1", "point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+[2026-11-29 12:09:37.252 Z] [INFO] [cadence.virtuoso.ade.pointevaluator] - Finished netlisting {"history": "Interactive.1", "point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+[2026-11-29 12:09:37.252 Z] [INFO] [cadence.virtuoso.ade.pointevaluator] - Submitted {"history": "Interactive.1", "point": 1, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 12:09:41.461 Z] [PROCESS] [cadence.virtuoso.ade.gui] - /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.tmp_A22317671aic/.cmddir0/swiftJob28 is starting {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Job28.log"}
+[2026-11-29 12:09:41.461 Z] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '28'
+ {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Job28.log"}
+[2026-11-29 12:09:41.461 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Simulation Monitor process '31817' is starting up on host 'r2d2' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Job28.log"}
+[2026-11-29 12:09:46.956 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "Interactive.1", "point": 1, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 12:09:47.118 Z] [EVENT] [cadence.virtuoso.ade.gui] - HistoryFinished {"point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "HistoryFinished", "EventSource": "unknown", "HistoryName": "Interactive.1"}
+[2026-11-29 12:11:33.694 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '29543' stopped with exit code '0' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service27.log"}
+[2026-11-29 12:22:14.775 Z] [EVENT] [cadence.virtuoso.ade.gui] - AddLogFile {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "AddLogFile", "EventSource": "unknown", "HistoryName": "ExplorerRun.0", "Points": "", "EventLogFile": "", "EventTool": "unknown", "EventTest": ""}
+[2026-11-29 12:22:14.775 Z] [EVENT] [cadence.virtuoso.ade.gui] - NewHistoryCreated {"point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "NewHistoryCreated", "EventSource": "unknown", "history": "ExplorerRun.0", "HistoryName": "ExplorerRun.0", "WorkDir": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject", "HistorySimDir": "/home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0", "HistoryResultsDir": "/home/een1104_2627/A22317671aic/EEN1104_labs/4_Bandgap/RingOsc/RingOsc_sim_post/maestro/results/maestro"}
+[2026-11-29 12:22:14.775 Z] [PROCESS] [cadence.virtuoso.ade.gui] - History Setup {"hostname": "r2d2", "processid": 18151, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 1, "jobmode": "LSCS", "runmode": "Single Run, Sweeps and Corners", "lib": "RingOsc", "cell": "RingOsc_sim_post", "view": "maestro", "icversion": "sub-version  IC23.1-64b.ISR14.32 ", "runstart": "Sun Nov 29 12:22:14 2026\n", "timezonelocal": "+000", "spectreversion": "unknown", "jobpolicyname": "Maestro Default", "maxjobs": "1", "ncjobpolicyname": "", "ncmaxjobs": "unknown", "numtests": "1", "runfinished": "unknown", "runelapsed": "-1", "numcorners": "1"}
+[2026-11-29 12:22:16.139 Z] [EVENT] [cadence.virtuoso.ade.pointevaluator] - NewPoint {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "unknown", "HistoryName": "ExplorerRun.0", "logFile": "", "logFileSize": "-1", "category": "point-netlist"}
+[2026-11-29 12:22:16.139 Z] [INFO] [cadence.virtuoso.ade.pointevaluator] - Started netlisting {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+[2026-11-29 12:22:17.335 Z] [INFO] [cadence.virtuoso.ade.pointevaluator] - Finished netlisting {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+[2026-11-29 12:22:17.335 Z] [INFO] [cadence.virtuoso.ade.pointevaluator] - Submitted {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 12:22:20.463 Z] [PROCESS] [cadence.virtuoso.ade.gui] - /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.tmp_A22317671aic/.cmddir0/swiftJob29 is starting {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Job29.log"}
+[2026-11-29 12:22:20.463 Z] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '29'
+ {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Job29.log"}
+[2026-11-29 12:22:20.463 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Simulation Monitor process '4954' is starting up on host 'r2d2' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Job29.log"}
+[2026-11-29 12:22:31.458 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 12:22:31.458 Z] [EVENT] [cadence.virtuoso.ade.gui] - HistoryFinished {"point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "HistoryFinished", "EventSource": "unknown", "HistoryName": "ExplorerRun.0"}
+[2026-11-29 12:25:39.469 Z] [EVENT] [cadence.virtuoso.ade.gui] - AddLogFile {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "AddLogFile", "EventSource": "unknown", "HistoryName": "ExplorerRun.0", "Points": "", "EventLogFile": "", "EventTool": "unknown", "EventTest": ""}
+[2026-11-29 12:25:39.469 Z] [EVENT] [cadence.virtuoso.ade.gui] - NewHistoryCreated {"point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "NewHistoryCreated", "EventSource": "unknown", "history": "ExplorerRun.0", "HistoryName": "ExplorerRun.0", "WorkDir": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject", "HistorySimDir": "/home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0", "HistoryResultsDir": "/home/een1104_2627/A22317671aic/EEN1104_labs/4_Bandgap/RingOsc/RingOsc_sim_post/maestro/results/maestro"}
+[2026-11-29 12:25:39.469 Z] [PROCESS] [cadence.virtuoso.ade.gui] - History Setup {"hostname": "r2d2", "processid": 18151, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 1, "jobmode": "LSCS", "runmode": "Single Run, Sweeps and Corners", "lib": "RingOsc", "cell": "RingOsc_sim_post", "view": "maestro", "icversion": "sub-version  IC23.1-64b.ISR14.32 ", "runstart": "Sun Nov 29 12:25:39 2026\n", "timezonelocal": "+000", "spectreversion": "unknown", "jobpolicyname": "Maestro Default", "maxjobs": "1", "ncjobpolicyname": "", "ncmaxjobs": "unknown", "numtests": "1", "runfinished": "unknown", "runelapsed": "-1", "numcorners": "1"}
+[2026-11-29 12:25:40.832 Z] [EVENT] [cadence.virtuoso.ade.pointevaluator] - NewPoint {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "unknown", "HistoryName": "ExplorerRun.0", "logFile": "", "logFileSize": "-1", "category": "point-netlist"}
+[2026-11-29 12:25:40.832 Z] [INFO] [cadence.virtuoso.ade.pointevaluator] - Started netlisting {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+[2026-11-29 12:25:41.214 Z] [INFO] [cadence.virtuoso.ade.pointevaluator] - Finished netlisting {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+[2026-11-29 12:25:41.214 Z] [INFO] [cadence.virtuoso.ade.pointevaluator] - Submitted {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 12:25:53.457 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 12:25:53.457 Z] [EVENT] [cadence.virtuoso.ade.gui] - HistoryFinished {"point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "HistoryFinished", "EventSource": "unknown", "HistoryName": "ExplorerRun.0"}
+[2026-11-29 12:31:25.135 Z] [EVENT] [cadence.virtuoso.ade.gui] - AddLogFile {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "AddLogFile", "EventSource": "unknown", "HistoryName": "ExplorerRun.0", "Points": "", "EventLogFile": "", "EventTool": "unknown", "EventTest": ""}
+[2026-11-29 12:31:25.135 Z] [EVENT] [cadence.virtuoso.ade.gui] - NewHistoryCreated {"point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "NewHistoryCreated", "EventSource": "unknown", "history": "ExplorerRun.0", "HistoryName": "ExplorerRun.0", "WorkDir": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject", "HistorySimDir": "/home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0", "HistoryResultsDir": "/home/een1104_2627/A22317671aic/EEN1104_labs/4_Bandgap/RingOsc/RingOsc_sim_post/maestro/results/maestro"}
+[2026-11-29 12:31:25.135 Z] [PROCESS] [cadence.virtuoso.ade.gui] - History Setup {"hostname": "r2d2", "processid": 18151, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 1, "jobmode": "LSCS", "runmode": "Single Run, Sweeps and Corners", "lib": "RingOsc", "cell": "RingOsc_sim_post", "view": "maestro", "icversion": "sub-version  IC23.1-64b.ISR14.32 ", "runstart": "Sun Nov 29 12:31:25 2026\n", "timezonelocal": "+000", "spectreversion": "unknown", "jobpolicyname": "Maestro Default", "maxjobs": "1", "ncjobpolicyname": "", "ncmaxjobs": "unknown", "numtests": "1", "runfinished": "unknown", "runelapsed": "-1", "numcorners": "1"}
+[2026-11-29 12:31:26.532 Z] [EVENT] [cadence.virtuoso.ade.pointevaluator] - NewPoint {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "unknown", "HistoryName": "ExplorerRun.0", "logFile": "", "logFileSize": "-1", "category": "point-netlist"}
+[2026-11-29 12:31:26.532 Z] [INFO] [cadence.virtuoso.ade.pointevaluator] - Started netlisting {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+[2026-11-29 12:31:26.532 Z] [INFO] [cadence.virtuoso.ade.pointevaluator] - Finished netlisting {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+[2026-11-29 12:31:26.532 Z] [INFO] [cadence.virtuoso.ade.pointevaluator] - Submitted {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 12:31:30.489 Z] [PROCESS] [cadence.virtuoso.ade.gui] - /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.tmp_A22317671aic/.cmddir0/swiftJob30 is starting {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Job30.log"}
+[2026-11-29 12:31:30.489 Z] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '30'
+ {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Job30.log"}
+[2026-11-29 12:31:30.489 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Simulation Monitor process '9039' is starting up on host 'r2d2' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Job30.log"}
+[2026-11-29 12:31:41.457 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 12:31:41.457 Z] [EVENT] [cadence.virtuoso.ade.gui] - HistoryFinished {"point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "HistoryFinished", "EventSource": "unknown", "HistoryName": "ExplorerRun.0"}
+[2026-11-29 12:36:09.864 Z] [EVENT] [cadence.virtuoso.ade.gui] - AddLogFile {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "AddLogFile", "EventSource": "unknown", "HistoryName": "ExplorerRun.0", "Points": "", "EventLogFile": "", "EventTool": "unknown", "EventTest": ""}
+[2026-11-29 12:36:09.864 Z] [EVENT] [cadence.virtuoso.ade.gui] - NewHistoryCreated {"point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "NewHistoryCreated", "EventSource": "unknown", "history": "ExplorerRun.0", "HistoryName": "ExplorerRun.0", "WorkDir": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject", "HistorySimDir": "/home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0", "HistoryResultsDir": "/home/een1104_2627/A22317671aic/EEN1104_labs/4_Bandgap/RingOsc/RingOsc_sim_post/maestro/results/maestro"}
+[2026-11-29 12:36:09.864 Z] [PROCESS] [cadence.virtuoso.ade.gui] - History Setup {"hostname": "r2d2", "processid": 18151, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 1, "jobmode": "LSCS", "runmode": "Single Run, Sweeps and Corners", "lib": "RingOsc", "cell": "RingOsc_sim_post", "view": "maestro", "icversion": "sub-version  IC23.1-64b.ISR14.32 ", "runstart": "Sun Nov 29 12:36:09 2026\n", "timezonelocal": "+000", "spectreversion": "unknown", "jobpolicyname": "Maestro Default", "maxjobs": "1", "ncjobpolicyname": "", "ncmaxjobs": "unknown", "numtests": "1", "runfinished": "unknown", "runelapsed": "-1", "numcorners": "1"}
+[2026-11-29 12:36:11.232 Z] [EVENT] [cadence.virtuoso.ade.pointevaluator] - NewPoint {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "unknown", "HistoryName": "ExplorerRun.0", "logFile": "", "logFileSize": "-1", "category": "point-netlist"}
+[2026-11-29 12:36:11.232 Z] [INFO] [cadence.virtuoso.ade.pointevaluator] - Started netlisting {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+[2026-11-29 12:36:11.232 Z] [INFO] [cadence.virtuoso.ade.pointevaluator] - Finished netlisting {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+[2026-11-29 12:36:11.232 Z] [INFO] [cadence.virtuoso.ade.pointevaluator] - Submitted {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 12:36:22.457 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 12:36:22.457 Z] [EVENT] [cadence.virtuoso.ade.gui] - HistoryFinished {"point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "HistoryFinished", "EventSource": "unknown", "HistoryName": "ExplorerRun.0"}
+[2026-11-29 12:45:34.566 Z] [EVENT] [cadence.virtuoso.ade.gui] - AddLogFile {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "AddLogFile", "EventSource": "unknown", "HistoryName": "ExplorerRun.0", "Points": "", "EventLogFile": "", "EventTool": "unknown", "EventTest": ""}
+[2026-11-29 12:45:34.566 Z] [EVENT] [cadence.virtuoso.ade.gui] - NewHistoryCreated {"point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "NewHistoryCreated", "EventSource": "unknown", "history": "ExplorerRun.0", "HistoryName": "ExplorerRun.0", "WorkDir": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject", "HistorySimDir": "/home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0", "HistoryResultsDir": "/home/een1104_2627/A22317671aic/EEN1104_labs/4_Bandgap/RingOsc/RingOsc_sim_post/maestro/results/maestro"}
+[2026-11-29 12:45:34.566 Z] [PROCESS] [cadence.virtuoso.ade.gui] - History Setup {"hostname": "r2d2", "processid": 18151, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 1, "jobmode": "LSCS", "runmode": "Single Run, Sweeps and Corners", "lib": "RingOsc", "cell": "RingOsc_sim_post", "view": "maestro", "icversion": "sub-version  IC23.1-64b.ISR14.32 ", "runstart": "Sun Nov 29 12:45:34 2026\n", "timezonelocal": "+000", "spectreversion": "unknown", "jobpolicyname": "Maestro Default", "maxjobs": "1", "ncjobpolicyname": "", "ncmaxjobs": "unknown", "numtests": "1", "runfinished": "unknown", "runelapsed": "-1", "numcorners": "1"}
+[2026-11-29 12:45:35.932 Z] [EVENT] [cadence.virtuoso.ade.pointevaluator] - NewPoint {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "unknown", "HistoryName": "ExplorerRun.0", "logFile": "", "logFileSize": "-1", "category": "point-netlist"}
+[2026-11-29 12:45:35.932 Z] [INFO] [cadence.virtuoso.ade.pointevaluator] - Started netlisting {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+[2026-11-29 12:45:36.458 Z] [INFO] [cadence.virtuoso.ade.pointevaluator] - Finished netlisting {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+[2026-11-29 12:45:36.458 Z] [INFO] [cadence.virtuoso.ade.pointevaluator] - Submitted {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 12:45:40.465 Z] [PROCESS] [cadence.virtuoso.ade.gui] - /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.tmp_A22317671aic/.cmddir0/swiftJob31 is starting {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Job31.log"}
+[2026-11-29 12:45:40.465 Z] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '31'
+ {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Job31.log"}
+[2026-11-29 12:45:40.465 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Simulation Monitor process '16789' is starting up on host 'r2d2' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Job31.log"}
+[2026-11-29 12:45:50.462 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 12:45:50.462 Z] [EVENT] [cadence.virtuoso.ade.gui] - HistoryFinished {"point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "HistoryFinished", "EventSource": "unknown", "HistoryName": "ExplorerRun.0"}
+[2026-11-29 12:46:57.388 Z] [EVENT] [cadence.virtuoso.ade.gui] - AddLogFile {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "AddLogFile", "EventSource": "unknown", "HistoryName": "ExplorerRun.0", "Points": "", "EventLogFile": "", "EventTool": "unknown", "EventTest": ""}
+[2026-11-29 12:46:57.388 Z] [EVENT] [cadence.virtuoso.ade.gui] - NewHistoryCreated {"point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "NewHistoryCreated", "EventSource": "unknown", "history": "ExplorerRun.0", "HistoryName": "ExplorerRun.0", "WorkDir": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject", "HistorySimDir": "/home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0", "HistoryResultsDir": "/home/een1104_2627/A22317671aic/EEN1104_labs/4_Bandgap/RingOsc/RingOsc_sim_post/maestro/results/maestro"}
+[2026-11-29 12:46:57.388 Z] [PROCESS] [cadence.virtuoso.ade.gui] - History Setup {"hostname": "r2d2", "processid": 18151, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 1, "jobmode": "LSCS", "runmode": "Single Run, Sweeps and Corners", "lib": "RingOsc", "cell": "RingOsc_sim_post", "view": "maestro", "icversion": "sub-version  IC23.1-64b.ISR14.32 ", "runstart": "Sun Nov 29 12:46:57 2026\n", "timezonelocal": "+000", "spectreversion": "unknown", "jobpolicyname": "Maestro Default", "maxjobs": "1", "ncjobpolicyname": "", "ncmaxjobs": "unknown", "numtests": "1", "runfinished": "unknown", "runelapsed": "-1", "numcorners": "1"}
+[2026-11-29 12:46:58.766 Z] [EVENT] [cadence.virtuoso.ade.pointevaluator] - NewPoint {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "unknown", "HistoryName": "ExplorerRun.0", "logFile": "", "logFileSize": "-1", "category": "point-netlist"}
+[2026-11-29 12:46:58.766 Z] [INFO] [cadence.virtuoso.ade.pointevaluator] - Started netlisting {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+[2026-11-29 12:46:59.160 Z] [INFO] [cadence.virtuoso.ade.pointevaluator] - Finished netlisting {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+[2026-11-29 12:46:59.160 Z] [INFO] [cadence.virtuoso.ade.pointevaluator] - Submitted {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 12:47:10.458 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 12:47:10.458 Z] [EVENT] [cadence.virtuoso.ade.gui] - HistoryFinished {"point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "HistoryFinished", "EventSource": "unknown", "HistoryName": "ExplorerRun.0"}
+[2026-11-29 12:50:57.365 Z] [EVENT] [cadence.virtuoso.ade.gui] - AddLogFile {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "AddLogFile", "EventSource": "unknown", "HistoryName": "ExplorerRun.0", "Points": "", "EventLogFile": "", "EventTool": "unknown", "EventTest": ""}
+[2026-11-29 12:50:57.365 Z] [EVENT] [cadence.virtuoso.ade.gui] - NewHistoryCreated {"point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "NewHistoryCreated", "EventSource": "unknown", "history": "ExplorerRun.0", "HistoryName": "ExplorerRun.0", "WorkDir": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject", "HistorySimDir": "/home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0", "HistoryResultsDir": "/home/een1104_2627/A22317671aic/EEN1104_labs/4_Bandgap/RingOsc/RingOsc_sim_post/maestro/results/maestro"}
+[2026-11-29 12:50:57.365 Z] [PROCESS] [cadence.virtuoso.ade.gui] - History Setup {"hostname": "r2d2", "processid": 18151, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 1, "jobmode": "LSCS", "runmode": "Single Run, Sweeps and Corners", "lib": "RingOsc", "cell": "RingOsc_sim_post", "view": "maestro", "icversion": "sub-version  IC23.1-64b.ISR14.32 ", "runstart": "Sun Nov 29 12:50:57 2026\n", "timezonelocal": "+000", "spectreversion": "unknown", "jobpolicyname": "Maestro Default", "maxjobs": "1", "ncjobpolicyname": "", "ncmaxjobs": "unknown", "numtests": "1", "runfinished": "unknown", "runelapsed": "-1", "numcorners": "1"}
+[2026-11-29 12:50:58.749 Z] [EVENT] [cadence.virtuoso.ade.pointevaluator] - NewPoint {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "unknown", "HistoryName": "ExplorerRun.0", "logFile": "", "logFileSize": "-1", "category": "point-netlist"}
+[2026-11-29 12:50:58.749 Z] [INFO] [cadence.virtuoso.ade.pointevaluator] - Started netlisting {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+[2026-11-29 12:50:59.162 Z] [INFO] [cadence.virtuoso.ade.pointevaluator] - Finished netlisting {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+[2026-11-29 12:50:59.162 Z] [INFO] [cadence.virtuoso.ade.pointevaluator] - Submitted {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 12:51:10.457 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 12:51:10.457 Z] [EVENT] [cadence.virtuoso.ade.gui] - HistoryFinished {"point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "HistoryFinished", "EventSource": "unknown", "HistoryName": "ExplorerRun.0"}
+[2026-11-29 12:54:08.432 Z] [EVENT] [cadence.virtuoso.ade.gui] - AddLogFile {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "AddLogFile", "EventSource": "unknown", "HistoryName": "ExplorerRun.0", "Points": "", "EventLogFile": "", "EventTool": "unknown", "EventTest": ""}
+[2026-11-29 12:54:08.432 Z] [EVENT] [cadence.virtuoso.ade.gui] - NewHistoryCreated {"point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "NewHistoryCreated", "EventSource": "unknown", "history": "ExplorerRun.0", "HistoryName": "ExplorerRun.0", "WorkDir": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject", "HistorySimDir": "/home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0", "HistoryResultsDir": "/home/een1104_2627/A22317671aic/EEN1104_labs/4_Bandgap/RingOsc/RingOsc_sim_post/maestro/results/maestro"}
+[2026-11-29 12:54:08.432 Z] [PROCESS] [cadence.virtuoso.ade.gui] - History Setup {"hostname": "r2d2", "processid": 18151, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 1, "jobmode": "LSCS", "runmode": "Single Run, Sweeps and Corners", "lib": "RingOsc", "cell": "RingOsc_sim_post", "view": "maestro", "icversion": "sub-version  IC23.1-64b.ISR14.32 ", "runstart": "Sun Nov 29 12:54:08 2026\n", "timezonelocal": "+000", "spectreversion": "unknown", "jobpolicyname": "Maestro Default", "maxjobs": "1", "ncjobpolicyname": "", "ncmaxjobs": "unknown", "numtests": "1", "runfinished": "unknown", "runelapsed": "-1", "numcorners": "1"}
+[2026-11-29 12:54:10.044 Z] [EVENT] [cadence.virtuoso.ade.pointevaluator] - NewPoint {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "unknown", "HistoryName": "ExplorerRun.0", "logFile": "", "logFileSize": "-1", "category": "point-netlist"}
+[2026-11-29 12:54:10.044 Z] [INFO] [cadence.virtuoso.ade.pointevaluator] - Started netlisting {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+[2026-11-29 12:54:10.044 Z] [INFO] [cadence.virtuoso.ade.pointevaluator] - Finished netlisting {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+[2026-11-29 12:54:10.044 Z] [INFO] [cadence.virtuoso.ade.pointevaluator] - Submitted {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 12:54:22.456 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 12:54:22.456 Z] [EVENT] [cadence.virtuoso.ade.gui] - HistoryFinished {"point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "HistoryFinished", "EventSource": "unknown", "HistoryName": "ExplorerRun.0"}
+[2026-11-29 12:55:47.064 Z] [EVENT] [cadence.virtuoso.ade.gui] - AddLogFile {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "AddLogFile", "EventSource": "unknown", "HistoryName": "ExplorerRun.0", "Points": "", "EventLogFile": "", "EventTool": "unknown", "EventTest": ""}
+[2026-11-29 12:55:47.064 Z] [EVENT] [cadence.virtuoso.ade.gui] - NewHistoryCreated {"point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "NewHistoryCreated", "EventSource": "unknown", "history": "ExplorerRun.0", "HistoryName": "ExplorerRun.0", "WorkDir": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject", "HistorySimDir": "/home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0", "HistoryResultsDir": "/home/een1104_2627/A22317671aic/EEN1104_labs/4_Bandgap/RingOsc/RingOsc_sim_post/maestro/results/maestro"}
+[2026-11-29 12:55:47.064 Z] [PROCESS] [cadence.virtuoso.ade.gui] - History Setup {"hostname": "r2d2", "processid": 18151, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 1, "jobmode": "LSCS", "runmode": "Single Run, Sweeps and Corners", "lib": "RingOsc", "cell": "RingOsc_sim_post", "view": "maestro", "icversion": "sub-version  IC23.1-64b.ISR14.32 ", "runstart": "Sun Nov 29 12:55:47 2026\n", "timezonelocal": "+000", "spectreversion": "unknown", "jobpolicyname": "Maestro Default", "maxjobs": "1", "ncjobpolicyname": "", "ncmaxjobs": "unknown", "numtests": "1", "runfinished": "unknown", "runelapsed": "-1", "numcorners": "1"}
+[2026-11-29 12:55:48.463 Z] [EVENT] [cadence.virtuoso.ade.pointevaluator] - NewPoint {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "unknown", "HistoryName": "ExplorerRun.0", "logFile": "", "logFileSize": "-1", "category": "point-netlist"}
+[2026-11-29 12:55:48.463 Z] [INFO] [cadence.virtuoso.ade.pointevaluator] - Started netlisting {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+[2026-11-29 12:55:49.949 Z] [INFO] [cadence.virtuoso.ade.pointevaluator] - Finished netlisting {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+[2026-11-29 12:55:49.949 Z] [INFO] [cadence.virtuoso.ade.pointevaluator] - Submitted {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 12:56:06.457 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 12:56:06.457 Z] [EVENT] [cadence.virtuoso.ade.gui] - HistoryFinished {"point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "HistoryFinished", "EventSource": "unknown", "HistoryName": "ExplorerRun.0"}
+[2026-11-29 13:00:40.388 Z] [EVENT] [cadence.virtuoso.ade.gui] - AddLogFile {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "AddLogFile", "EventSource": "unknown", "HistoryName": "ExplorerRun.0", "Points": "", "EventLogFile": "", "EventTool": "unknown", "EventTest": ""}
+[2026-11-29 13:00:40.388 Z] [EVENT] [cadence.virtuoso.ade.gui] - NewHistoryCreated {"point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "NewHistoryCreated", "EventSource": "unknown", "history": "ExplorerRun.0", "HistoryName": "ExplorerRun.0", "WorkDir": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject", "HistorySimDir": "/home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0", "HistoryResultsDir": "/home/een1104_2627/A22317671aic/EEN1104_labs/4_Bandgap/RingOsc/RingOsc_sim_post/maestro/results/maestro"}
+[2026-11-29 13:00:40.388 Z] [PROCESS] [cadence.virtuoso.ade.gui] - History Setup {"hostname": "r2d2", "processid": 18151, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 1, "jobmode": "LSCS", "runmode": "Single Run, Sweeps and Corners", "lib": "RingOsc", "cell": "RingOsc_sim_post", "view": "maestro", "icversion": "sub-version  IC23.1-64b.ISR14.32 ", "runstart": "Sun Nov 29 13:00:40 2026\n", "timezonelocal": "+000", "spectreversion": "unknown", "jobpolicyname": "Maestro Default", "maxjobs": "1", "ncjobpolicyname": "", "ncmaxjobs": "unknown", "numtests": "1", "runfinished": "unknown", "runelapsed": "-1", "numcorners": "56"}
+[2026-11-29 13:00:41.102 Z] [INFO] [cadence.virtuoso.ade.pointevaluator] - Submitted {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:00:46.241 Z] [PROCESS] [cadence.virtuoso.ade.gui] - /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.tmp_A22317671aic/.cmddir0/swiftNetlistService32 is starting {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service32.log"}
+[2026-11-29 13:00:46.241 Z] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '32'
+ {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service32.log"}
+[2026-11-29 13:00:46.241 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '28180' is starting up on host 'r2d2' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service32.log"}
+[2026-11-29 13:01:08.458 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:01:42.460 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 2, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:02:09.461 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 3, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:02:31.486 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 4, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:03:09.459 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 5, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:03:39.458 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 6, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:04:05.458 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 7, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:04:46.484 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 8, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:05:19.458 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 9, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:05:46.480 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 10, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:06:26.492 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 11, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:06:56.460 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 12, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:07:21.299 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '28180' stopped with exit code '0' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service32.log"}
+[2026-11-29 13:07:21.299 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 13, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:08:03.458 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 14, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:08:35.458 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 15, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:09:02.457 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 16, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:09:48.457 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 17, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:10:23.460 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 18, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:10:51.499 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 19, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:11:21.498 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 20, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:11:45.462 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 21, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:12:03.459 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 22, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:12:38.459 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 23, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:13:05.458 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 24, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:13:27.461 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 25, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:14:06.483 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 26, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:14:36.479 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 27, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:15:01.482 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 28, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:15:35.457 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 29, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:16:03.459 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 30, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:16:25.459 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 31, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:17:05.458 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 32, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:17:36.487 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 33, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:18:01.488 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 34, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:18:41.484 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 35, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:19:14.457 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 36, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:19:40.458 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 37, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:20:16.492 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 38, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:20:42.461 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 39, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:21:03.459 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 40, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:21:43.459 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 41, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:22:14.458 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 42, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:22:39.460 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 43, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:23:21.459 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 44, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:23:53.461 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 45, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:24:21.483 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 46, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:24:50.458 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 47, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:25:24.460 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 48, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:25:51.487 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 49, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:26:23.461 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 50, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:26:54.458 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 51, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:27:20.461 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 52, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:27:48.457 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 53, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:28:13.458 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 54, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:28:39.459 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 55, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:29:06.493 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 56, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:29:06.493 Z] [EVENT] [cadence.virtuoso.ade.gui] - HistoryFinished {"point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "HistoryFinished", "EventSource": "unknown", "HistoryName": "ExplorerRun.0"}
+[2026-11-29 13:31:39.209 Z] [EVENT] [cadence.virtuoso.ade.gui] - AddLogFile {"history": "Interactive.2", "point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "AddLogFile", "EventSource": "unknown", "HistoryName": "Interactive.2", "Points": "", "EventLogFile": "", "EventTool": "unknown", "EventTest": ""}
+[2026-11-29 13:31:39.209 Z] [EVENT] [cadence.virtuoso.ade.gui] - NewHistoryCreated {"point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "NewHistoryCreated", "EventSource": "unknown", "history": "Interactive.2", "HistoryName": "Interactive.2", "WorkDir": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject", "HistorySimDir": "/home/een1104_2627/A22317671aic/simulation/RingOsc/TBRingOsc/maestro/results/maestro/Interactive.2", "HistoryResultsDir": "/home/een1104_2627/A22317671aic/EEN1104_labs/4_Bandgap/RingOsc/TBRingOsc/maestro/results/maestro"}
+[2026-11-29 13:31:39.209 Z] [PROCESS] [cadence.virtuoso.ade.gui] - History Setup {"hostname": "r2d2", "processid": 18151, "history": "Interactive.2", "testname": "RingOsc_TBRingOsc_1", "point": 1, "jobmode": "LSCS", "runmode": "Single Run, Sweeps and Corners", "lib": "RingOsc", "cell": "TBRingOsc", "view": "maestro", "icversion": "sub-version  IC23.1-64b.ISR14.32 ", "runstart": "Sun Nov 29 13:31:39 2026\n", "timezonelocal": "+000", "spectreversion": "unknown", "jobpolicyname": "Maestro Default", "maxjobs": "1", "ncjobpolicyname": "", "ncmaxjobs": "unknown", "numtests": "1", "runfinished": "unknown", "runelapsed": "-1", "numcorners": "1"}
+[2026-11-29 13:31:40.542 Z] [EVENT] [cadence.virtuoso.ade.pointevaluator] - NewPoint {"history": "Interactive.2", "point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "unknown", "HistoryName": "Interactive.2", "logFile": "", "logFileSize": "-1", "category": "point-netlist"}
+[2026-11-29 13:31:40.542 Z] [INFO] [cadence.virtuoso.ade.pointevaluator] - Started netlisting {"history": "Interactive.2", "point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+[2026-11-29 13:31:40.542 Z] [INFO] [cadence.virtuoso.ade.pointevaluator] - Finished netlisting {"history": "Interactive.2", "point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+[2026-11-29 13:31:40.542 Z] [INFO] [cadence.virtuoso.ade.pointevaluator] - Submitted {"history": "Interactive.2", "point": 1, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:31:44.487 Z] [PROCESS] [cadence.virtuoso.ade.gui] - /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.tmp_A22317671aic/.cmddir0/swiftJob33 is starting {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Job33.log"}
+[2026-11-29 13:31:44.487 Z] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '33'
+ {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Job33.log"}
+[2026-11-29 13:31:44.487 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Simulation Monitor process '2766' is starting up on host 'r2d2' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Job33.log"}
+[2026-11-29 13:31:49.954 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "Interactive.2", "point": 1, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:31:50.129 Z] [EVENT] [cadence.virtuoso.ade.gui] - HistoryFinished {"point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "HistoryFinished", "EventSource": "unknown", "HistoryName": "Interactive.2"}
+[2026-11-29 13:45:09.871 Z] [EVENT] [cadence.virtuoso.ade.gui] - AddLogFile {"history": "MonteCarlo.1", "point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "AddLogFile", "EventSource": "unknown", "HistoryName": "MonteCarlo.1", "Points": "", "EventLogFile": "", "EventTool": "unknown", "EventTest": ""}
+[2026-11-29 13:45:09.871 Z] [EVENT] [cadence.virtuoso.ade.gui] - NewHistoryCreated {"point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "NewHistoryCreated", "EventSource": "unknown", "history": "MonteCarlo.1", "HistoryName": "MonteCarlo.1", "WorkDir": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject", "HistorySimDir": "/home/een1104_2627/A22317671aic/simulation/RingOsc/TBRingOsc/maestro/results/maestro/MonteCarlo.1", "HistoryResultsDir": "/home/een1104_2627/A22317671aic/EEN1104_labs/4_Bandgap/RingOsc/TBRingOsc/maestro/results/maestro"}
+[2026-11-29 13:45:09.871 Z] [PROCESS] [cadence.virtuoso.ade.gui] - History Setup {"hostname": "r2d2", "processid": 18151, "history": "MonteCarlo.1", "testname": "RingOsc_TBRingOsc_1", "point": 1, "jobmode": "LSCS", "runmode": "Monte Carlo Sampling", "lib": "RingOsc", "cell": "TBRingOsc", "view": "maestro", "icversion": "sub-version  IC23.1-64b.ISR14.32 ", "runstart": "Sun Nov 29 13:45:09 2026\n", "timezonelocal": "+000", "spectreversion": "unknown", "jobpolicyname": "Maestro Default", "maxjobs": "1", "ncjobpolicyname": "", "ncmaxjobs": "unknown", "numtests": "1", "runfinished": "unknown", "runelapsed": "-1", "numcorners": "1"}
+[2026-11-29 13:45:10.851 Z] [INFO] [cadence.virtuoso.ade.pointevaluator] - Submitted {"history": "MonteCarlo.1", "point": 1, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:45:15.451 Z] [PROCESS] [cadence.virtuoso.ade.gui] - /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.tmp_A22317671aic/.cmddir0/swiftNetlistService34 is starting {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service34.log"}
+[2026-11-29 13:45:15.451 Z] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '34'
+ {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service34.log"}
+[2026-11-29 13:45:15.451 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '18416' is starting up on host 'r2d2' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service34.log"}
+[2026-11-29 13:45:30.461 Z] [PROCESS] [cadence.virtuoso.ade.gui] - /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.tmp_A22317671aic/.cmddir0/swiftJob35 is starting {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Job35.log"}
+[2026-11-29 13:45:30.461 Z] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '35'
+ {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Job35.log"}
+[2026-11-29 13:45:30.461 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Simulation Monitor process '19195' is starting up on host 'r2d2' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Job35.log"}
+[2026-11-29 13:45:35.952 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 1, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:45:39.459 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 2, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:45:42.954 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 3, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:45:45.954 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 4, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:45:48.954 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 5, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:45:53.954 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 6, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:45:57.459 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 7, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:46:00.953 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 8, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:46:03.953 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 9, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:46:09.455 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 10, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:46:11.954 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 11, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:46:15.457 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 12, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:46:18.952 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 13, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:46:21.952 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 14, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:46:27.455 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 15, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:46:29.953 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 16, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:46:33.956 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 17, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:46:36.955 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 18, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:46:40.953 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 19, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:46:45.455 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 20, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:46:48.953 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 21, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:46:51.955 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 22, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:46:54.954 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 23, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:46:58.953 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 24, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:47:03.458 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 25, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:47:05.953 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 26, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:47:09.954 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 27, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:47:12.954 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 28, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:47:17.952 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 29, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:47:21.457 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 30, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:47:24.954 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 31, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:47:27.954 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 32, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:47:30.954 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 33, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:47:35.953 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 34, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:47:39.458 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 35, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:47:42.956 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 36, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:47:45.953 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 37, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:47:49.953 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 38, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:47:53.952 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 39, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:47:57.458 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 40, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:48:00.954 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 41, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:48:03.956 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 42, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:48:07.954 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 43, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:48:11.954 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 44, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:48:15.954 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 45, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:48:18.953 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 46, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:48:22.953 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 47, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:48:25.955 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 48, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:48:29.953 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 49, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:48:33.953 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 50, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:48:36.954 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 51, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:48:40.954 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 52, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:48:45.456 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 53, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:48:48.954 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 54, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:48:51.954 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 55, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:48:54.955 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 56, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:48:58.953 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 57, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:49:03.455 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 58, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:49:06.954 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 59, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:49:09.953 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 60, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:49:12.953 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 61, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:49:17.953 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 62, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:49:21.957 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 63, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:49:24.955 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 64, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:49:28.954 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 65, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:49:31.953 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 66, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:49:36.956 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 67, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:49:39.953 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 68, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:49:42.953 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 69, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:49:46.954 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 70, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:49:49.954 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 71, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:49:54.953 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 72, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:49:57.955 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 73, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:50:01.953 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 74, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:50:04.953 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 75, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:50:09.463 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 76, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:50:12.954 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 77, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:50:15.954 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 78, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:50:19.954 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 79, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:50:22.954 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 80, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:50:27.953 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 81, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:50:30.303 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '18416' stopped with exit code '0' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service34.log"}
+[2026-11-29 13:50:30.303 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 82, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:50:34.953 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 83, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:50:39.457 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 84, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:50:42.952 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 85, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:50:46.954 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 86, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:50:51.460 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 87, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:50:53.955 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 88, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:50:57.459 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 89, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:51:01.954 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 90, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:51:04.954 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 91, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:51:09.460 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 92, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:51:11.956 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 93, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:51:16.952 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 94, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:51:21.458 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 95, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:51:23.954 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 96, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:51:27.955 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 97, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:51:30.954 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 98, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:51:35.952 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 99, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:51:39.954 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 100, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:51:42.953 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 101, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:51:46.953 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 102, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:51:51.457 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 103, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:51:54.953 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 104, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:51:57.954 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 105, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:52:01.954 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 106, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:52:04.953 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 107, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:52:09.455 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 108, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:52:12.954 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 109, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:52:15.955 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 110, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:52:19.953 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 111, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:52:23.952 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 112, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:52:27.953 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 113, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:52:30.957 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 114, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:52:34.959 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 115, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:52:37.953 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 116, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:52:41.952 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 117, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:52:45.953 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 118, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:52:48.953 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 119, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:52:52.954 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 120, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:52:57.456 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 121, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:52:59.953 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 122, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:53:03.955 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 123, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:53:06.954 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 124, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:53:09.953 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 125, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:53:15.456 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 126, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:53:17.952 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 127, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:53:21.459 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 128, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:53:24.954 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 129, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:53:28.954 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 130, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:53:31.953 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 131, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:53:35.952 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 132, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:53:39.458 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 133, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:53:43.952 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 134, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:53:46.954 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 135, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:53:49.954 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 136, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:53:53.954 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 137, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:53:57.459 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 138, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:54:01.952 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 139, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:54:04.954 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 140, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:54:09.457 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 141, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:54:11.954 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 142, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:54:15.952 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 143, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:54:19.954 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 144, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:54:23.953 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 145, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:54:27.459 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 146, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:54:29.954 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 147, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:54:34.952 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 148, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:54:37.953 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 149, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:54:41.953 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 150, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:54:45.456 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 151, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:54:47.954 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 152, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:54:52.955 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 153, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:54:55.952 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 154, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:54:58.954 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 155, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:55:03.458 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 156, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:55:06.953 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 157, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:55:10.955 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 158, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:55:13.955 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 159, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:55:17.954 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 160, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:55:21.953 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 161, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:55:24.953 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 162, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:55:28.954 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 163, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:55:31.953 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 164, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:55:35.955 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 165, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:55:39.955 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 166, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:55:42.953 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 167, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:55:46.953 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 168, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:55:49.954 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 169, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:55:54.952 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 170, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:55:57.953 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 171, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:56:01.953 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 172, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:56:04.953 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 173, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:56:09.455 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 174, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:56:12.954 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 175, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:56:15.954 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 176, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:56:18.954 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 177, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:56:22.954 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 178, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:56:27.462 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 179, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:56:30.953 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 180, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:56:33.953 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 181, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:56:36.953 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 182, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:56:41.952 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 183, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:56:45.456 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 184, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:56:48.953 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 185, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:56:51.953 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 186, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:56:55.954 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 187, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:56:59.954 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 188, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:57:03.458 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 189, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:57:06.953 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 190, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:57:09.953 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 191, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:57:15.456 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 192, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:57:17.954 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 193, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:57:21.955 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 194, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:57:24.955 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 195, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:57:28.952 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 196, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:57:33.458 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 197, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:57:35.954 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 198, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:57:39.459 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 199, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:57:42.958 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "MonteCarlo.1", "point": 200, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 13:57:43.234 Z] [EVENT] [cadence.virtuoso.ade.gui] - HistoryFinished {"point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "HistoryFinished", "EventSource": "unknown", "HistoryName": "MonteCarlo.1"}
+[2026-11-29 14:09:45.969 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Logging Service '29512' stopped with exit code '0' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/LoggingService26.log"}
+[2026-11-29 15:15:22.157 Z] [PROCESS] [cadence.virtuoso.ade.gui] - /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.tmp_A22317671aic/.cmddir0/swiftLoggingService36 is starting {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/LoggingService36.log"}
+[2026-11-29 15:15:22.157 Z] [PROCESS] [cadence.virtuoso.ade.gui] - /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.tmp_A22317671aic/.cmddir0/swiftNetlistService37 is starting {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service37.log"}
+[2026-11-29 15:15:22.157 Z] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '36'
+ {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/LoggingService36.log"}
+[2026-11-29 15:15:22.157 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Logging Service '12227' is starting up on host 'r2d2' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/LoggingService36.log"}
+[2026-11-29 15:15:23.048 Z] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '37'
+ {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service37.log"}
+[2026-11-29 15:15:23.048 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '12257' is starting up on host 'r2d2' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service37.log"}
+[2026-11-29 15:20:31.014 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '12257' stopped with exit code '0' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service37.log"}
+[2026-11-29 15:30:54.309 Z] [WARN] [cadence.virtuoso.ade.gui] - Following tests do not have any outputs selected for plotting:
+RingOsc_TBRingOsc_AC_1
+ {"detailed_message": "", "message_id": "EXPLORER-1617"}
+[2026-11-29 15:30:54.309 Z] [EVENT] [cadence.virtuoso.ade.gui] - AddLogFile {"history": "ExplorerRun.0", "event": "AddLogFile", "EventSource": "unknown", "HistoryName": "ExplorerRun.0", "Points": "", "EventLogFile": "", "EventTool": "unknown", "EventTest": ""}
+[2026-11-29 15:30:54.309 Z] [EVENT] [cadence.virtuoso.ade.gui] - NewHistoryCreated {"event": "NewHistoryCreated", "EventSource": "unknown", "history": "ExplorerRun.0", "HistoryName": "ExplorerRun.0", "WorkDir": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject", "HistorySimDir": "/home/een1104_2627/A22317671aic/simulation/RingOsc/TBRingOsc_AC/maestro/results/maestro/ExplorerRun.0", "HistoryResultsDir": "/home/een1104_2627/A22317671aic/EEN1104_labs/4_Bandgap/RingOsc/TBRingOsc_AC/maestro/results/maestro"}
+[2026-11-29 15:30:54.309 Z] [PROCESS] [cadence.virtuoso.ade.gui] - History Setup {"hostname": "r2d2", "processid": 18151, "history": "ExplorerRun.0", "jobmode": "LSCS", "runmode": "Single Run, Sweeps and Corners", "lib": "RingOsc", "cell": "TBRingOsc_AC", "view": "maestro", "icversion": "sub-version  IC23.1-64b.ISR14.32 ", "runstart": "Sun Nov 29 15:30:54 2026\n", "timezonelocal": "+000", "spectreversion": "unknown", "jobpolicyname": "Maestro Default", "maxjobs": "1", "ncjobpolicyname": "", "ncmaxjobs": "unknown", "numtests": "1", "runfinished": "unknown", "runelapsed": "-1", "numcorners": "1"}
+[2026-11-29 15:30:55.687 Z] [EVENT] [cadence.virtuoso.ade.pointevaluator] - NewPoint {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_AC_1", "event": "NewPoint", "EventSource": "unknown", "HistoryName": "ExplorerRun.0", "logFile": "", "logFileSize": "-1", "category": "point-netlist"}
+[2026-11-29 15:30:55.687 Z] [INFO] [cadence.virtuoso.ade.pointevaluator] - Started netlisting {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_AC_1", "event": "start", "category": "point-netlist"}
+[2026-11-29 15:30:56.266 Z] [INFO] [cadence.virtuoso.ade.pointevaluator] - Finished netlisting {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_AC_1", "event": "finish", "category": "point-netlist"}
+[2026-11-29 15:30:56.266 Z] [INFO] [cadence.virtuoso.ade.pointevaluator] - Submitted {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_AC_1"}
+[2026-11-29 15:30:59.685 Z] [PROCESS] [cadence.virtuoso.ade.gui] - /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.tmp_A22317671aic/.cmddir0/swiftJob38 is starting {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Job38.log"}
+[2026-11-29 15:30:59.685 Z] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '38'
+ {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Job38.log"}
+[2026-11-29 15:30:59.685 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Simulation Monitor process '26575' is starting up on host 'r2d2' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Job38.log"}
+[2026-11-29 15:31:04.956 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_AC_1"}
+[2026-11-29 15:31:05.115 Z] [EVENT] [cadence.virtuoso.ade.gui] - HistoryFinished {"point": 1, "testname": "RingOsc_TBRingOsc_AC_1", "event": "HistoryFinished", "EventSource": "unknown", "HistoryName": "ExplorerRun.0"}
+[2026-11-29 15:58:06.425 Z] [WARN] [cadence.virtuoso.ade.gui] - Following tests do not have any outputs selected for plotting:
+RingOsc_TBRingOsc_AC_1
+ {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_AC_1", "detailed_message": "", "message_id": "EXPLORER-1617"}
+[2026-11-29 15:58:06.425 Z] [EVENT] [cadence.virtuoso.ade.gui] - AddLogFile {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_AC_1", "event": "AddLogFile", "EventSource": "unknown", "HistoryName": "ExplorerRun.0", "Points": "", "EventLogFile": "", "EventTool": "unknown", "EventTest": ""}
+[2026-11-29 15:58:06.425 Z] [EVENT] [cadence.virtuoso.ade.gui] - NewHistoryCreated {"point": 1, "testname": "RingOsc_TBRingOsc_AC_1", "event": "NewHistoryCreated", "EventSource": "unknown", "history": "ExplorerRun.0", "HistoryName": "ExplorerRun.0", "WorkDir": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject", "HistorySimDir": "/home/een1104_2627/A22317671aic/simulation/RingOsc/TBRingOsc_AC/maestro/results/maestro/ExplorerRun.0", "HistoryResultsDir": "/home/een1104_2627/A22317671aic/EEN1104_labs/4_Bandgap/RingOsc/TBRingOsc_AC/maestro/results/maestro"}
+[2026-11-29 15:58:06.425 Z] [PROCESS] [cadence.virtuoso.ade.gui] - History Setup {"hostname": "r2d2", "processid": 18151, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_AC_1", "point": 1, "jobmode": "LSCS", "runmode": "Single Run, Sweeps and Corners", "lib": "RingOsc", "cell": "TBRingOsc_AC", "view": "maestro", "icversion": "sub-version  IC23.1-64b.ISR14.32 ", "runstart": "Sun Nov 29 15:58:06 2026\n", "timezonelocal": "+000", "spectreversion": "unknown", "jobpolicyname": "Maestro Default", "maxjobs": "1", "ncjobpolicyname": "", "ncmaxjobs": "unknown", "numtests": "1", "runfinished": "unknown", "runelapsed": "-1", "numcorners": "1"}
+[2026-11-29 15:58:08.027 Z] [EVENT] [cadence.virtuoso.ade.pointevaluator] - NewPoint {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_AC_1", "event": "NewPoint", "EventSource": "unknown", "HistoryName": "ExplorerRun.0", "logFile": "", "logFileSize": "-1", "category": "point-netlist"}
+[2026-11-29 15:58:08.027 Z] [INFO] [cadence.virtuoso.ade.pointevaluator] - Started netlisting {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_AC_1", "event": "start", "category": "point-netlist"}
+[2026-11-29 15:58:08.027 Z] [INFO] [cadence.virtuoso.ade.pointevaluator] - Finished netlisting {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_AC_1", "event": "finish", "category": "point-netlist"}
+[2026-11-29 15:58:08.027 Z] [INFO] [cadence.virtuoso.ade.pointevaluator] - Submitted {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_AC_1"}
+[2026-11-29 15:58:12.465 Z] [PROCESS] [cadence.virtuoso.ade.gui] - /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.tmp_A22317671aic/.cmddir0/swiftJob39 is starting {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Job39.log"}
+[2026-11-29 15:58:12.465 Z] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '39'
+ {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Job39.log"}
+[2026-11-29 15:58:12.465 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Simulation Monitor process '19616' is starting up on host 'r2d2' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Job39.log"}
+[2026-11-29 15:58:16.956 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_AC_1"}
+[2026-11-29 15:58:17.129 Z] [EVENT] [cadence.virtuoso.ade.gui] - HistoryFinished {"point": 1, "testname": "RingOsc_TBRingOsc_AC_1", "event": "HistoryFinished", "EventSource": "unknown", "HistoryName": "ExplorerRun.0"}
+[2026-11-29 16:35:04.458 Z] [WARN] [cadence.virtuoso.ade.gui] - Following tests do not have any outputs selected for plotting:
+RingOsc_TBRingOsc_AC_1
+ {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_AC_1", "detailed_message": "", "message_id": "EXPLORER-1617"}
+[2026-11-29 16:35:04.458 Z] [EVENT] [cadence.virtuoso.ade.gui] - AddLogFile {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_AC_1", "event": "AddLogFile", "EventSource": "unknown", "HistoryName": "ExplorerRun.0", "Points": "", "EventLogFile": "", "EventTool": "unknown", "EventTest": ""}
+[2026-11-29 16:35:04.458 Z] [EVENT] [cadence.virtuoso.ade.gui] - NewHistoryCreated {"point": 1, "testname": "RingOsc_TBRingOsc_AC_1", "event": "NewHistoryCreated", "EventSource": "unknown", "history": "ExplorerRun.0", "HistoryName": "ExplorerRun.0", "WorkDir": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject", "HistorySimDir": "/home/een1104_2627/A22317671aic/simulation/RingOsc/TBRingOsc_AC/maestro/results/maestro/ExplorerRun.0", "HistoryResultsDir": "/home/een1104_2627/A22317671aic/EEN1104_labs/4_Bandgap/RingOsc/TBRingOsc_AC/maestro/results/maestro"}
+[2026-11-29 16:35:04.458 Z] [PROCESS] [cadence.virtuoso.ade.gui] - History Setup {"hostname": "r2d2", "processid": 18151, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_AC_1", "point": 1, "jobmode": "LSCS", "runmode": "Single Run, Sweeps and Corners", "lib": "RingOsc", "cell": "TBRingOsc_AC", "view": "maestro", "icversion": "sub-version  IC23.1-64b.ISR14.32 ", "runstart": "Sun Nov 29 16:35:04 2026\n", "timezonelocal": "+000", "spectreversion": "unknown", "jobpolicyname": "Maestro Default", "maxjobs": "1", "ncjobpolicyname": "", "ncmaxjobs": "unknown", "numtests": "1", "runfinished": "unknown", "runelapsed": "-1", "numcorners": "1"}
+[2026-11-29 16:35:05.965 Z] [EVENT] [cadence.virtuoso.ade.pointevaluator] - NewPoint {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_AC_1", "event": "NewPoint", "EventSource": "unknown", "HistoryName": "ExplorerRun.0", "logFile": "", "logFileSize": "-1", "category": "point-netlist"}
+[2026-11-29 16:35:05.965 Z] [INFO] [cadence.virtuoso.ade.pointevaluator] - Started netlisting {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_AC_1", "event": "start", "category": "point-netlist"}
+[2026-11-29 16:35:06.593 Z] [INFO] [cadence.virtuoso.ade.pointevaluator] - Finished netlisting {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_AC_1", "event": "finish", "category": "point-netlist"}
+[2026-11-29 16:35:06.593 Z] [INFO] [cadence.virtuoso.ade.pointevaluator] - Submitted {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_AC_1"}
+[2026-11-29 16:35:10.462 Z] [PROCESS] [cadence.virtuoso.ade.gui] - /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.tmp_A22317671aic/.cmddir0/swiftJob40 is starting {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Job40.log"}
+[2026-11-29 16:35:10.462 Z] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '40'
+ {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Job40.log"}
+[2026-11-29 16:35:10.462 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Simulation Monitor process '20031' is starting up on host 'r2d2' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Job40.log"}
+[2026-11-29 16:35:15.953 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_AC_1"}
+[2026-11-29 16:35:16.143 Z] [EVENT] [cadence.virtuoso.ade.gui] - HistoryFinished {"point": 1, "testname": "RingOsc_TBRingOsc_AC_1", "event": "HistoryFinished", "EventSource": "unknown", "HistoryName": "ExplorerRun.0"}
+[2026-11-29 16:56:55.847 Z] [WARN] [cadence.virtuoso.ade.gui] - Following tests do not have any outputs selected for plotting:
+RingOsc_TBRingOsc_AC_1
+ {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_AC_1", "detailed_message": "", "message_id": "EXPLORER-1617"}
+[2026-11-29 16:56:55.847 Z] [EVENT] [cadence.virtuoso.ade.gui] - AddLogFile {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_AC_1", "event": "AddLogFile", "EventSource": "unknown", "HistoryName": "ExplorerRun.0", "Points": "", "EventLogFile": "", "EventTool": "unknown", "EventTest": ""}
+[2026-11-29 16:56:55.847 Z] [EVENT] [cadence.virtuoso.ade.gui] - NewHistoryCreated {"point": 1, "testname": "RingOsc_TBRingOsc_AC_1", "event": "NewHistoryCreated", "EventSource": "unknown", "history": "ExplorerRun.0", "HistoryName": "ExplorerRun.0", "WorkDir": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject", "HistorySimDir": "/home/een1104_2627/A22317671aic/simulation/RingOsc/TBRingOsc_AC/maestro/results/maestro/ExplorerRun.0", "HistoryResultsDir": "/home/een1104_2627/A22317671aic/EEN1104_labs/4_Bandgap/RingOsc/TBRingOsc_AC/maestro/results/maestro"}
+[2026-11-29 16:56:55.847 Z] [PROCESS] [cadence.virtuoso.ade.gui] - History Setup {"hostname": "r2d2", "processid": 18151, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_AC_1", "point": 1, "jobmode": "LSCS", "runmode": "Single Run, Sweeps and Corners", "lib": "RingOsc", "cell": "TBRingOsc_AC", "view": "maestro", "icversion": "sub-version  IC23.1-64b.ISR14.32 ", "runstart": "Sun Nov 29 16:56:55 2026\n", "timezonelocal": "+000", "spectreversion": "unknown", "jobpolicyname": "Maestro Default", "maxjobs": "1", "ncjobpolicyname": "", "ncmaxjobs": "unknown", "numtests": "1", "runfinished": "unknown", "runelapsed": "-1", "numcorners": "1"}
+[2026-11-29 16:56:57.331 Z] [EVENT] [cadence.virtuoso.ade.pointevaluator] - NewPoint {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_AC_1", "event": "NewPoint", "EventSource": "unknown", "HistoryName": "ExplorerRun.0", "logFile": "", "logFileSize": "-1", "category": "point-netlist"}
+[2026-11-29 16:56:57.331 Z] [INFO] [cadence.virtuoso.ade.pointevaluator] - Started netlisting {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_AC_1", "event": "start", "category": "point-netlist"}
+[2026-11-29 16:56:57.331 Z] [INFO] [cadence.virtuoso.ade.pointevaluator] - Finished netlisting {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_AC_1", "event": "finish", "category": "point-netlist"}
+[2026-11-29 16:56:57.331 Z] [INFO] [cadence.virtuoso.ade.pointevaluator] - Submitted {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_AC_1"}
+[2026-11-29 16:57:01.465 Z] [PROCESS] [cadence.virtuoso.ade.gui] - /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.tmp_A22317671aic/.cmddir0/swiftJob41 is starting {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Job41.log"}
+[2026-11-29 16:57:01.465 Z] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '41'
+ {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Job41.log"}
+[2026-11-29 16:57:01.465 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Simulation Monitor process '32630' is starting up on host 'r2d2' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Job41.log"}
+[2026-11-29 16:57:05.953 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_AC_1"}
+[2026-11-29 16:57:06.131 Z] [EVENT] [cadence.virtuoso.ade.gui] - HistoryFinished {"point": 1, "testname": "RingOsc_TBRingOsc_AC_1", "event": "HistoryFinished", "EventSource": "unknown", "HistoryName": "ExplorerRun.0"}
+[2026-11-29 17:12:21.773 Z] [PROCESS] [cadence.virtuoso.ade.gui] - /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.tmp_A22317671aic/.cmddir0/swiftLoggingService42 is starting {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/LoggingService42.log"}
+[2026-11-29 17:12:21.773 Z] [PROCESS] [cadence.virtuoso.ade.gui] - /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.tmp_A22317671aic/.cmddir0/swiftNetlistService43 is starting {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service43.log"}
+[2026-11-29 17:12:22.743 Z] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '42'
+ {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/LoggingService42.log"}
+[2026-11-29 17:12:22.743 Z] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '43'
+ {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service43.log"}
+[2026-11-29 17:12:22.743 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Logging Service '7639' is starting up on host 'r2d2' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/LoggingService42.log"}
+[2026-11-29 17:12:22.743 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '7650' is starting up on host 'r2d2' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service43.log"}
+[2026-11-29 17:15:12.518 Z] [WARN] [cadence.virtuoso.ade.gui] - Following tests do not have any outputs selected for plotting:
+RingOsc_TBRingOsc_Noise_1
+ {"detailed_message": "", "message_id": "EXPLORER-1617"}
+[2026-11-29 17:15:12.518 Z] [EVENT] [cadence.virtuoso.ade.gui] - AddLogFile {"history": "ExplorerRun.0", "event": "AddLogFile", "EventSource": "unknown", "HistoryName": "ExplorerRun.0", "Points": "", "EventLogFile": "", "EventTool": "unknown", "EventTest": ""}
+[2026-11-29 17:15:12.518 Z] [EVENT] [cadence.virtuoso.ade.gui] - NewHistoryCreated {"event": "NewHistoryCreated", "EventSource": "unknown", "history": "ExplorerRun.0", "HistoryName": "ExplorerRun.0", "WorkDir": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject", "HistorySimDir": "/home/een1104_2627/A22317671aic/simulation/RingOsc/TBRingOsc_Noise/maestro/results/maestro/ExplorerRun.0", "HistoryResultsDir": "/home/een1104_2627/A22317671aic/EEN1104_labs/4_Bandgap/RingOsc/TBRingOsc_Noise/maestro/results/maestro"}
+[2026-11-29 17:15:12.518 Z] [PROCESS] [cadence.virtuoso.ade.gui] - History Setup {"hostname": "r2d2", "processid": 18151, "history": "ExplorerRun.0", "jobmode": "LSCS", "runmode": "Single Run, Sweeps and Corners", "lib": "RingOsc", "cell": "TBRingOsc_Noise", "view": "maestro", "icversion": "sub-version  IC23.1-64b.ISR14.32 ", "runstart": "Sun Nov 29 17:15:12 2026\n", "timezonelocal": "+000", "spectreversion": "unknown", "jobpolicyname": "Maestro Default", "maxjobs": "1", "ncjobpolicyname": "", "ncmaxjobs": "unknown", "numtests": "1", "runfinished": "unknown", "runelapsed": "-1", "numcorners": "1"}
+[2026-11-29 17:15:13.934 Z] [EVENT] [cadence.virtuoso.ade.pointevaluator] - NewPoint {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_Noise_1", "event": "NewPoint", "EventSource": "unknown", "HistoryName": "ExplorerRun.0", "logFile": "", "logFileSize": "-1", "category": "point-netlist"}
+[2026-11-29 17:15:13.934 Z] [INFO] [cadence.virtuoso.ade.pointevaluator] - Started netlisting {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_Noise_1", "event": "start", "category": "point-netlist"}
+[2026-11-29 17:15:14.551 Z] [INFO] [cadence.virtuoso.ade.pointevaluator] - Finished netlisting {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_Noise_1", "event": "finish", "category": "point-netlist"}
+[2026-11-29 17:15:14.551 Z] [INFO] [cadence.virtuoso.ade.pointevaluator] - Submitted {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_Noise_1"}
+[2026-11-29 17:15:18.395 Z] [PROCESS] [cadence.virtuoso.ade.gui] - /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.tmp_A22317671aic/.cmddir0/swiftJob44 is starting {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Job44.log"}
+[2026-11-29 17:15:18.395 Z] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '44'
+ {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Job44.log"}
+[2026-11-29 17:15:18.395 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Simulation Monitor process '9631' is starting up on host 'r2d2' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Job44.log"}
+[2026-11-29 17:15:22.953 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_Noise_1"}
+[2026-11-29 17:15:23.118 Z] [EVENT] [cadence.virtuoso.ade.gui] - HistoryFinished {"point": 1, "testname": "RingOsc_TBRingOsc_Noise_1", "event": "HistoryFinished", "EventSource": "unknown", "HistoryName": "ExplorerRun.0"}
+[2026-11-29 17:17:30.568 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '7650' stopped with exit code '0' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service43.log"}
+[2026-11-29 17:40:14.358 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Logging Service '12227' stopped with exit code '0' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/LoggingService36.log"}
+[2026-11-29 17:41:12.750 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Logging Service '7639' stopped with exit code '0' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/LoggingService42.log"}
+[2026-11-29 17:50:22.170 Z] [EVENT] [cadence.virtuoso.ade.gui] - AddLogFile {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "AddLogFile", "EventSource": "unknown", "HistoryName": "ExplorerRun.0", "Points": "", "EventLogFile": "", "EventTool": "unknown", "EventTest": ""}
+[2026-11-29 17:50:22.170 Z] [EVENT] [cadence.virtuoso.ade.gui] - NewHistoryCreated {"point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "NewHistoryCreated", "EventSource": "unknown", "history": "ExplorerRun.0", "HistoryName": "ExplorerRun.0", "WorkDir": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject", "HistorySimDir": "/home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0", "HistoryResultsDir": "/home/een1104_2627/A22317671aic/EEN1104_labs/4_Bandgap/RingOsc/RingOsc_sim_post/maestro/results/maestro"}
+[2026-11-29 17:50:22.170 Z] [PROCESS] [cadence.virtuoso.ade.gui] - History Setup {"hostname": "r2d2", "processid": 18151, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 1, "jobmode": "LSCS", "runmode": "Single Run, Sweeps and Corners", "lib": "RingOsc", "cell": "RingOsc_sim_post", "view": "maestro", "icversion": "sub-version  IC23.1-64b.ISR14.32 ", "runstart": "Sun Nov 29 17:50:22 2026\n", "timezonelocal": "+000", "spectreversion": "unknown", "jobpolicyname": "Maestro Default", "maxjobs": "1", "ncjobpolicyname": "", "ncmaxjobs": "unknown", "numtests": "1", "runfinished": "unknown", "runelapsed": "-1", "numcorners": "56"}
+[2026-11-29 17:50:22.170 Z] [INFO] [cadence.virtuoso.ade.pointevaluator] - Submitted {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 17:50:27.560 Z] [PROCESS] [cadence.virtuoso.ade.gui] - /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.tmp_A22317671aic/.cmddir0/swiftLoggingService45 is starting {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/LoggingService45.log"}
+[2026-11-29 17:50:27.560 Z] [PROCESS] [cadence.virtuoso.ade.gui] - /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.tmp_A22317671aic/.cmddir0/swiftNetlistService46 is starting {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log"}
+[2026-11-29 17:50:27.560 Z] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '45'
+ {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/LoggingService45.log"}
+[2026-11-29 17:50:27.560 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Logging Service '24267' is starting up on host 'r2d2' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/LoggingService45.log"}
+[2026-11-29 17:50:27.560 Z] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '46'
+ {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log"}
+[2026-11-29 17:50:27.560 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '24306' is starting up on host 'r2d2' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log"}
+[2026-11-29 17:50:42.462 Z] [PROCESS] [cadence.virtuoso.ade.gui] - /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.tmp_A22317671aic/.cmddir0/swiftJob47 is starting {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Job47.log"}
+[2026-11-29 17:50:42.462 Z] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '47'
+ {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Job47.log"}
+[2026-11-29 17:50:42.462 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Simulation Monitor process '25289' is starting up on host 'r2d2' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Job47.log"}
+[2026-11-29 17:51:12.460 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 17:51:47.460 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 2, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 17:52:14.460 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 3, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 17:52:36.459 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 4, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 17:53:15.458 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 5, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 17:53:45.460 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 6, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 17:54:09.459 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 7, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 17:54:50.458 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 8, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 17:55:23.480 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 9, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 17:55:50.458 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 10, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 17:56:29.461 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 11, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 17:56:58.473 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 12, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 17:57:03.660 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '24306' stopped with exit code '0' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log"}
+[2026-11-29 17:57:22.459 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 13, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 17:58:05.459 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 14, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 17:58:37.460 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 15, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 17:59:04.460 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 16, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 17:59:48.554 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 17, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 18:00:21.458 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 18, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 18:00:49.457 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 19, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 18:01:19.458 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 20, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 18:01:42.460 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 21, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 18:02:00.462 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 22, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 18:02:38.494 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 23, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 18:03:05.458 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 24, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 18:03:27.457 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 25, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 18:04:06.458 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 26, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 18:04:35.459 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 27, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 18:05:00.459 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 28, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 18:05:35.458 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 29, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 18:06:00.460 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 30, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 18:06:21.461 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 31, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 18:07:01.459 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 32, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 18:07:31.460 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 33, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 18:07:56.459 Z] [INFO] [cadence.virtuoso.ade.gui] - Point completed {"history": "ExplorerRun.0", "point": 34, "testname": "RingOsc_TBRingOsc_1"}
+[2026-11-29 18:08:27.494 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Logging Service '18806' stopped with exit code '0' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/LoggingService18.log"}
+[2026-11-29 18:08:28.858 Z] [PROCESS] [cadence.virtuoso.ade.gui] - Logging Service '24267' stopped with exit code '0' {"logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/LoggingService45.log"}

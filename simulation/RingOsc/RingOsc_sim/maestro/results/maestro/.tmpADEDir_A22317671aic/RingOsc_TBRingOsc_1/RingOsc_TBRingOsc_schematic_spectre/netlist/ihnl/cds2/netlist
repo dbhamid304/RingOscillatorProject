@@ -1,0 +1,4 @@
+    I1 (net2 GND OUT VDD) inverter
+    I0 (IN GND net2 VDD) inverter
+ends RingOsc_1xBuffer_schematic
+// End of subcircuit definition.

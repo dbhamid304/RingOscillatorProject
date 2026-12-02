@@ -1,0 +1,9 @@
+[Logging Service: 8]
+[2026-11-25 19:13:10.422 Z] [INFO] [cadence.virtuoso.ade.loggingservice] - HistoryRecorderManager init {"dbBasePath": "/home/een1104_2627/A22317671aic/EEN1104_labs/4_Bandgap/RingOsc/TBRingOsc/maestro/results/maestro"}
+[2026-11-25 19:13:10.423 Z] [INFO] [cadence.virtuoso.ade.loggingservice] - useGRPC grpc service... {"brokerAddress": "r2d2:44831", "serviceName": "DaVinciService_27124_1795633805", "axlSession": "fnxSession3"}
+[2026-11-25 19:13:10.423 Z] [PROCESS] [cadence.virtuoso.ade.loggingservice] - Logging Service has successfully started. Waiting for incoming messages ... {"hostname": "r2d2", "processid": 1129, "logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/LoggingService8.log"}
+[2026-11-25 19:13:10.435 Z] [INFO] [cadence.virtuoso.ade.loggingservice] - logging service gRPC started {"listening address": "r2d2:41953"}
+[2026-11-25 19:14:27.658 Z] [INFO] [cadence.virtuoso.ade.loggingservice] - Got exit signal in processControlMessage. Will exit. {}
+[2026-11-25 19:14:28.658 Z] [PROCESS] [cadence.virtuoso.ade.loggingservice] - Current memory used: 58.9219 MBytes, peak memory used: 58.9219 MBytes {"hostname": "r2d2", "processid": 1129, "logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/LoggingService8.log"}
+[2026-11-25 19:14:28.659 Z] [PROCESS] [cadence.virtuoso.ade.loggingservice] - Stopping Logging Service process. {"hostname": "r2d2", "processid": 1129, "logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/LoggingService8.log"}
+[2026-11-25 19:14:28.659 Z] [PROCESS] [cadence.virtuoso.ade.loggingservice] - Logging Service stop!!!! {"hostname": "r2d2", "processid": 1129, "logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/LoggingService8.log"}

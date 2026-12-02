@@ -1,0 +1,13 @@
+    I10 (S10 GND osc_out VDD) inverter
+    I9 (S9 GND S10 VDD) inverter
+    I8 (net11 GND S9 VDD) inverter
+    I7 (net9 GND net11 VDD) inverter
+    I6 (net8 GND net9 VDD) inverter
+    I5 (S5 GND net8 VDD) inverter
+    I4 (net5 GND S5 VDD) inverter
+    I3 (net4 GND net5 VDD) inverter
+    I2 (net3 GND net4 VDD) inverter
+    I1 (S1 GND net3 VDD) inverter
+    I0 (osc_out GND S1 VDD) inverter
+ends RingOsc
+// End of subcircuit definition.

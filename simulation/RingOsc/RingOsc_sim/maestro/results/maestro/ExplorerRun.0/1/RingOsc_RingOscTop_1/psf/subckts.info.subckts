@@ -1,0 +1,442 @@
+HEADER
+"PSFversion" "1.00"
+"simulator" "spectre"
+"version" "24.1.0.344.isr7"
+"date" "4:00:48 PM, Wed Nov 25, 2026"
+"design" "// Point Netlist Generated on: Nov 25 16:00:42 2026"
+"analysis type" "info.subckts"
+"analysis name" "subckts"
+"analysis description" "Circuit Information"
+"xVecSorted" "unknown"
+"tolerance.relative" 1.000000000000000e-03
+TYPE
+"subckt" STRUCT(
+"subckt_file" STRING *
+"subckt_params" STRING *
+"subckt_terminals" STRING *
+"subckt_instances" STRING *
+) PROP(
+"key" "sub"
+)
+VALUE
+"gpdk045_mosvar2v" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_mos.scs 51361"
+""
+""
+""
+)
+"RingOsc_1xBuffer_schematic" "subckt" (
+"input.scs 47"
+""
+"GND IN OUT VDD"
+"I8[7\:0] I7[3\:0] I6[1\:0] I5 I4 I3 I2"
+)
+"g45rm2" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_resistor.scs 529"
+""
+""
+""
+)
+"resm10_m" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_resistor.scs 1314"
+""
+""
+""
+)
+"ressndiff" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_resistor.scs 396"
+""
+""
+""
+)
+"resnsndiff" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_resistor.scs 445"
+""
+""
+""
+)
+"g45ncap2" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_moscap.scs 14196"
+""
+""
+""
+)
+"g45n2nvt" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_mos.scs 49942"
+""
+""
+""
+)
+"g45rm7" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_resistor.scs 581"
+""
+""
+""
+)
+"resm1_m" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_resistor.scs 1192"
+""
+""
+""
+)
+"inverter" "subckt" (
+"input.scs 16"
+""
+"A GND OUT VDD"
+"I0.I10 I0.I9 I0.I8 I0.I7 I0.I6 I0.I5 I0.I4 I0.I3 I0.I2 I0.I1 I0.I0 I8[7\:0].I1 I8[7\:0].I0 I7[3\:0].I1 I7[3\:0].I0 I6[1\:0].I1 I6[1\:0].I0 I5.I1 I5.I0 I4.I1 I4.I0 I3.I1 I3.I0 I2.I1 I2.I0"
+)
+"g45inda" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_inductor.scs 46"
+""
+""
+""
+)
+"g45n1hvt" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_mos.scs 14908"
+""
+""
+""
+)
+"resm7_m" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_resistor.scs 1273"
+""
+""
+""
+)
+"g45rm11" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_resistor.scs 624"
+""
+""
+""
+)
+"resm3_m" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_resistor.scs 1219"
+""
+""
+""
+)
+"g45rm5" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_resistor.scs 559"
+""
+""
+""
+)
+"g45n2svt" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_mos.scs 44739"
+""
+""
+""
+)
+"g45n1svt" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_mos.scs 979"
+"geo_fac misa2 sb scc fac1 fac2 lef toxmis_n xw ad misa1 dmcg factor nrs as nf pd sa sca w dlmis_n multi scb ps sd vthmis_n wef dwmis_n l nrd"
+"d g s b"
+"I0.I10.NM0 I0.I9.NM0 I0.I8.NM0 I0.I7.NM0 I0.I6.NM0 I0.I5.NM0 I0.I4.NM0 I0.I3.NM0 I0.I2.NM0 I0.I1.NM0 I0.I0.NM0 I8[7\:0].I1.NM0 I8[7\:0].I0.NM0 I7[3\:0].I1.NM0 I7[3\:0].I0.NM0 I6[1\:0].I1.NM0 I6[1\:0].I0.NM0 I5.I1.NM0 I5.I0.NM0 I4.I1.NM0 I4.I0.NM0 I3.I1.NM0 I3.I0.NM0 I2.I1.NM0 I2.I0.NM0"
+)
+"g45n1svt.ressnpoly_rg" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_mos.scs 51385"
+"ptc1 mf ptc2 pvc1 pt tfac rsh ww pvc2 ll dw dxw_ressnpoly"
+"n1 n2"
+"I0.I10.NM0.xrg I0.I9.NM0.xrg I0.I8.NM0.xrg I0.I7.NM0.xrg I0.I6.NM0.xrg I0.I5.NM0.xrg I0.I4.NM0.xrg I0.I3.NM0.xrg I0.I2.NM0.xrg I0.I1.NM0.xrg I0.I0.NM0.xrg I8[7\:0].I1.NM0.xrg I8[7\:0].I0.NM0.xrg I7[3\:0].I1.NM0.xrg I7[3\:0].I0.NM0.xrg I6[1\:0].I1.NM0.xrg I6[1\:0].I0.NM0.xrg I5.I1.NM0.xrg I5.I0.NM0.xrg I4.I1.NM0.xrg I4.I0.NM0.xrg I3.I1.NM0.xrg I3.I0.NM0.xrg I2.I1.NM0.xrg I2.I0.NM0.xrg"
+)
+"g45n1svt.ressppoly_rg" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_mos.scs 51397"
+""
+""
+""
+)
+"g45rm3" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_resistor.scs 539"
+""
+""
+""
+)
+"resm6_m" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_resistor.scs 1259"
+""
+""
+""
+)
+"g45p2svt" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_mos.scs 46074"
+""
+""
+""
+)
+"g45pcap1" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_moscap.scs 14186"
+""
+""
+""
+)
+"g45rnws" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_resistor.scs 924"
+""
+""
+""
+)
+"RingOsc" "subckt" (
+"input.scs 29"
+""
+"S1 S10 S5 S9 osc_out GND VDD"
+"I0"
+)
+"g45rm1" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_resistor.scs 518"
+""
+""
+""
+)
+"g45n1lvt" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_mos.scs 28838"
+""
+""
+""
+)
+"resnwsti" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_resistor.scs 373"
+""
+""
+""
+)
+"resspdiff" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_resistor.scs 408"
+""
+""
+""
+)
+"ressnpoly" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_resistor.scs 421"
+""
+""
+""
+)
+"g45rnsnd" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_resistor.scs 1033"
+""
+""
+""
+)
+"resm8_m" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_resistor.scs 1287"
+""
+""
+""
+)
+"resnsnpoly" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_resistor.scs 485"
+""
+""
+""
+)
+"g45rnwo" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_resistor.scs 941"
+""
+""
+""
+)
+"resnspdiff" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_resistor.scs 466"
+""
+""
+""
+)
+"g45ncap1" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_moscap.scs 14181"
+""
+""
+""
+)
+"gpdk045_mosvar1v" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_mos.scs 51312"
+""
+""
+""
+)
+"ressppoly" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_resistor.scs 433"
+""
+""
+""
+)
+"g45rsnd" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_resistor.scs 959"
+""
+""
+""
+)
+"resm9_m" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_resistor.scs 1300"
+""
+""
+""
+)
+"npn_scalable" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_bipolar.scs 407"
+""
+""
+""
+)
+"resnwoxide" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_resistor.scs 385"
+""
+""
+""
+)
+"g45inds" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_inductor.scs 60"
+""
+""
+""
+)
+"g45rm9" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_resistor.scs 602"
+""
+""
+""
+)
+"resm4_m" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_resistor.scs 1232"
+""
+""
+""
+)
+"g45rm8" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_resistor.scs 592"
+""
+""
+""
+)
+"g45rspd" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_resistor.scs 977"
+""
+""
+""
+)
+"g45p1svt" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_mos.scs 4532"
+"geo_fac misa2 sb scc fac1 fac2 lef xw ad misa1 dmcg factor nrs toxmis_p as dwmis_p nf pd sa sca w multi scb ps sd wef dlmis_p l vthmis_p nrd"
+"d g s b"
+"I0.I10.PM0 I0.I9.PM0 I0.I8.PM0 I0.I7.PM0 I0.I6.PM0 I0.I5.PM0 I0.I4.PM0 I0.I3.PM0 I0.I2.PM0 I0.I1.PM0 I0.I0.PM0 I8[7\:0].I1.PM0 I8[7\:0].I0.PM0 I7[3\:0].I1.PM0 I7[3\:0].I0.PM0 I6[1\:0].I1.PM0 I6[1\:0].I0.PM0 I5.I1.PM0 I5.I0.PM0 I4.I1.PM0 I4.I0.PM0 I3.I1.PM0 I3.I0.PM0 I2.I1.PM0 I2.I0.PM0"
+)
+"g45p1svt.ressnpoly_rg" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_mos.scs 51385"
+""
+""
+""
+)
+"g45p1svt.ressppoly_rg" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_mos.scs 51397"
+"ptc1 mf ptc2 pvc1 pt tfac rsh ww pvc2 dxw_ressppoly ll dw"
+"n1 n2"
+"I0.I10.PM0.xrg I0.I9.PM0.xrg I0.I8.PM0.xrg I0.I7.PM0.xrg I0.I6.PM0.xrg I0.I5.PM0.xrg I0.I4.PM0.xrg I0.I3.PM0.xrg I0.I2.PM0.xrg I0.I1.PM0.xrg I0.I0.PM0.xrg I8[7\:0].I1.PM0.xrg I8[7\:0].I0.PM0.xrg I7[3\:0].I1.PM0.xrg I7[3\:0].I0.PM0.xrg I6[1\:0].I1.PM0.xrg I6[1\:0].I0.PM0.xrg I5.I1.PM0.xrg I5.I0.PM0.xrg I4.I1.PM0.xrg I4.I0.PM0.xrg I3.I1.PM0.xrg I3.I0.PM0.xrg I2.I1.PM0.xrg I2.I0.PM0.xrg"
+)
+"g45rnspp" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_resistor.scs 1110"
+""
+""
+""
+)
+"g45pcap2" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_moscap.scs 14201"
+""
+""
+""
+)
+"g45cmim" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_mimcap.scs 89"
+""
+""
+""
+)
+"g45n1nvt" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_mos.scs 42766"
+""
+""
+""
+)
+"resm11_m" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_resistor.scs 1328"
+""
+""
+""
+)
+"g45rm6" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_resistor.scs 570"
+""
+""
+""
+)
+"g45rsnp" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_resistor.scs 995"
+""
+""
+""
+)
+"resm2_m" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_resistor.scs 1206"
+""
+""
+""
+)
+"resm5_m" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_resistor.scs 1245"
+""
+""
+""
+)
+"g45p1hvt" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_mos.scs 18462"
+""
+""
+""
+)
+"pnp_scalable" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_bipolar.scs 193"
+""
+""
+""
+)
+"g45rspp" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_resistor.scs 1015"
+""
+""
+""
+)
+"g45rnsnp" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_resistor.scs 1083"
+""
+""
+""
+)
+"g45p1lvt" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_mos.scs 32392"
+""
+""
+""
+)
+"g45rnspd" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_resistor.scs 1057"
+""
+""
+""
+)
+"g45rm10" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_resistor.scs 613"
+""
+""
+""
+)
+"g45rm4" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_resistor.scs 549"
+""
+""
+""
+)
+"resnsppoly" "subckt" (
+"/eda/pdks/GPDK045/gpdk045/../models/spectre/gpdk045_resistor.scs 502"
+""
+""
+""
+)
+END

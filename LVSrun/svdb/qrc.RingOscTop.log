@@ -1,0 +1,211 @@
+
+
+  Cadence Quantus Extraction - 64-bit Parasitic Extractor - Version
+24.1.0-p089 Wed Dec 18 09:25:34 PST 2024
+---------------------------------------------------------------------------------------------------------------
+                                  Copyright 2024 Cadence Design Systems,
+Inc.
+
+
+
+INFO (EXTQRCXLOG-128) : Quantus command line:
+ Started at: 2026-Nov-29 11:24:24 (2026-Nov-29 11:24:24 GMT)
+ Executable:
+/eda/cadence/QUANTUS241/tools.lnx86/extraction/bin/64bit/quantus
+ Options:     -log_file
+/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/LVSrun/svdb/qrc.RingOscTop.log
+-cmd
+/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/LVSrun/svdb/qrc.RingOscTop.ccl
+ Current working directory:
+/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject
+
+
+INFO (EXTQRCXLOG-103) : The Command File Options for the current Quantus run are as follows:
+
+capacitance \
+	 -decoupling_factor 1.0 \
+	 -ground_net "VSS"
+extract \
+	 -selection "all" \
+	 -type "rc_coupled"
+extraction_setup \
+	 -array_vias_spacing "auto" \
+	 -max_fracture_length infinite \
+	 -max_fracture_length_unit "MICRONS" \
+	 -net_name_space "LAYOUT" \
+	 -split_via_by_unit_area false
+filter_coupling_cap \
+	 -coupling_cap_threshold_absolute 0.01 \
+	 -coupling_cap_threshold_relative 0.001
+filter_res \
+	 -merge_parallel_res false \
+	 -min_res 0.001
+input_db -type pegasus \
+	 -design_cell_name "RingOscTop layout RingOsc" \
+	 -directory_name "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/LVSrun/svdb" \
+	 -format "DFII" \
+	 -library_definitions_file "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/cds.lib" \
+	 -run_name "RingOscTop"
+log_file \
+	 -file_name "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/LVSrun/svdb/qrc.RingOscTop.log"
+output_db -type extracted_view \
+	 -cap_component "pcapacitor" \
+	 -cap_property_name "c" \
+	 -device_finger_delimiter "@" \
+	 -enable_cellview_check true \
+	 -include_cap_model "false" \
+	 -include_parasitic_cap_model "false" \
+	 -include_parasitic_res_model "comment" \
+	 -include_res_model "false" \
+	 -res_component "presistor" \
+	 -res_property_name "r" \
+	 -transfer_net_expression true \
+	 -view_name "av_extracted"
+output_setup \
+	 -directory_name "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/LVSrun/svdb" \
+	 -temporary_directory_name "RingOscTop"
+process_technology \
+	 -technology_corner \
+		"rcx_worst" \
+	 -technology_library_file "/eda/pdks/GPDK045/pvtech.lib" \
+	 -technology_name "gpdk045_pvs" \
+	 -temperature \
+		"25.0"
+
+
+WARNING (EXTQRCXOPT-440) : For "extracted_view" output the option output_db -cdl_out_map_directory
+<name> is not specified. There could be issues with parasitic cross probing
+flow if CDL Out Run Dir is not used in the run.
+-------------------------------------------------------------------------------------
+Sun Nov 29 11:24:26 2026: BEGIN INPUT stage
+-------------------------------------------------------------------------------------
+-------------------------------------------------------------------------------------
+Sun Nov 29 11:24:26 2026: DONE INPUT stage
+-------------------------------------------------------------------------------------
+-------------------------------------------------------------------------------------
+INPUT stage summary:
+-------------------------------------------------------------------------------------
+ Number of CPUs requested:		1
+ Techfile(s):
+    /eda/pdks/GPDK045/qrc/rcworst/qrcTechFile; process name: GPDK45_rcworst
+
+ License(s) used:	QTS300 (x1)
+
+ Techgen compilation option(s):
+    -techdir /eda/pdks/GPDK045/qrc/rcworst -inc /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/LVSrun/svdb/RingOscTop/RingOscTop.ilf -lvs /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/LVSrun/svdb/RingOscTop/RingOscTop.xcn -lvsvia -p2lvs /eda/pdks/GPDK045/qrc/rcworst/qrcTechFile -reseqn -sw3d -p poly_conn,allGate,Oxide -canonical_res_caps -length_units meters -exclude_gate_res -cap_ground_layer psubstrate /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/LVSrun/svdb/RingOscTop
+
+ Input files:
+    /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/LVSrun/svdb/RingOscTop.agf
+    /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/LVSrun/svdb/RingOscTop.devtab
+    /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/LVSrun/svdb/RingOscTop.gds.map
+    /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/LVSrun/svdb/RingOscTop.ixf
+    /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/LVSrun/svdb/RingOscTop.lph
+    /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/LVSrun/svdb/RingOscTop.lvsfile
+    /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/LVSrun/svdb/RingOscTop.nxf
+    /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/LVSrun/svdb/RingOscTop.ports
+    /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/LVSrun/svdb/RingOscTop.sph
+    /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/LVSrun/svdb/RingOscTop_pin_xy.spi
+
+ Design data:
+    global nets:                  0
+
+ Peak memory:	253 MB
+
+ Messages:
+    *WARNING* The directory: '/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/BGR_Circuit' does not exist
+    
+    *WARNING* The directory: '/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/TB_BGR' does not exist
+    
+    *WARNING* The directory: '/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/BGR_Circuit' does not exist
+    
+    *WARNING* The directory: '/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/TB_BGR' does not exist
+    
+    INFO (CAPGEN-41199): 
+    
+    
+    Techgen -trans results will be written to directory: /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/LVSrun/svdb/RingOscTop
+    
+    INFO (CAPGEN-41737): Lvs connect layers Bondpad CapMetal Nburied ind10 ind11 ind_ct npn_emit pnp_emit are not mapped in layer_setup file
+    
+    INFO (CAPGEN-41809):  Lvs connect via bp_tap ind_via_diva via10_nodev ptap ntap nb_tap are not mapped in layer_setup file.
+    
+    WARNING (AGDSEXT-30124): The <design>.props file is not available. The CCL option "input_db calibre/pvs/pegasus -device_properties_file <filename>" can be used to specify the .props file. 
+    
+    INFO (AGDSEXT-30016): 
+    setting dbunit 5e-10 1 5e-10
+    
+-------------------------------------------------------------------------------------
+Sun Nov 29 11:24:26 2026: BEGIN EXTRACTION stage
+-------------------------------------------------------------------------------------
+-------------------------------------------------------------------------------------
+Sun Nov 29 11:24:35 2026: DONE EXTRACTION stage
+-------------------------------------------------------------------------------------
+-------------------------------------------------------------------------------------
+EXTRACTION stage summary:
+-------------------------------------------------------------------------------------
+ Design data:
+    LVS nets:                     27
+    signal nets:                  27
+    floating nets:                0
+    ground net name:              GND
+
+ Peak memory:	253 MB
+
+-------------------------------------------------------------------------------------
+Sun Nov 29 11:24:35 2026: BEGIN OUTPUT stage
+-------------------------------------------------------------------------------------
+-------------------------------------------------------------------------------------
+Sun Nov 29 11:24:39 2026: DONE OUTPUT stage
+-------------------------------------------------------------------------------------
+-------------------------------------------------------------------------------------
+OUTPUT stage summary:
+-------------------------------------------------------------------------------------
+ Reduction statistics:
+    Dangling Rs removed:          51
+    Merged Parallel Rs:           0
+    Mfactor Merged devices:       0
+    Rs shorted by min_res option: 0
+    Merged Parallel Self Caps:    0
+    CCs filtered by minC option:  62
+    Shorted Incomplete Nets:      0
+ Output statistics:
+    R: 335
+    C: 1140
+    L: 0
+
+ Peak memory:	253 MB
+
+    *WARNING* The directory: '/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/BGR_Circuit' does not exist
+
+    *WARNING* The directory: '/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/TB_BGR' does not exist
+
+    *WARNING* The directory: '/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/BGR_Circuit' does not exist
+
+    *WARNING* The directory: '/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/TB_BGR' does not exist
+
+    Summary for RingOsc/RingOscTop/av_extracted
+    
+    instance count totals:
+    
+        lib              cell             view                    total
+        analogLib        pcapacitor       symbol                   1140
+        analogLib        presistor        symbol                    335
+        gpdk045          nmos1v           ivpcell                    25
+        gpdk045          pmos1v           ivpcell                    25
+    
+    Extracted view creation has completed.
+-------------------------------------------------------------------------------------
+
+INFO (LBRCXM-920): Host name and peak memory report
+ Host Name:                    r2d2
+ Peak memory used:             253 MB (sampled at 15s intervals)
+
+INFO (LBRCXM-702): Run ended: Sun Nov 29 11:24:39 2026
+
+
+INFO (LBRCXM-805): Quantus run took:  10s user, 3s sys, 15s elapsed
+
+
+INFO (LBRCXM-708): *****  Quantus terminated normally  *****
+
+

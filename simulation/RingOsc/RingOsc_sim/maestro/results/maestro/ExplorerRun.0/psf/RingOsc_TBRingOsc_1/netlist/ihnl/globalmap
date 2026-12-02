@@ -1,0 +1,14 @@
+CADENCE IHNL11140
+$model
+RingOsc/inverter/schematic inverter
+RingOsc/RingOsc/schematic RingOsc
+RingOsc/TBRingOsc/schematic TBRingOsc
+RingOsc/1xBuffer/schematic RingOsc_1xBuffer_schematic
+$endmodel
+$net
+gnd! 0
+vdd! vdd!
+$endnet
+$param
+temperature temperature
+$endparam

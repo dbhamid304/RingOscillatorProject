@@ -1,0 +1,4 @@
+HEADER
+"PSFversion" "1.00"
+"I0n" "RingOsc"
+"I8[7:0]n I7[3:0]n I6[1:0]n I5n I4n I3n I2n" "RingOsc_1xBuffer_schematic"

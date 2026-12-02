@@ -1,0 +1,10 @@
+# Placement Hierarchy File (sph)
+# 
+# 
+# 
+% inverter 4
+MNM0 MN 4
+MPM0 MP 4
+% 1xBuffer 4
+XI0 inverter 4
+XI1 inverter 4

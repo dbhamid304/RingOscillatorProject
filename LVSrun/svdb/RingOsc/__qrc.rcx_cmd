@@ -1,0 +1,51 @@
+avParameters(
+	?cellName "RingOscTop"
+	?viewName "layout"
+	?inputLayout ( "DFII" "RingOsc" )
+	?cdslib "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/cds.lib"
+	?workingDirectory "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/LVSrun/svdb"
+	?techRuleSet ( "rcx_worst" )
+	?techLib "/eda/pdks/GPDK045/pvtech.lib"
+	?technology "gpdk045_pvs"
+
+)
+rcxParameters(
+	?capCouplingFactor 1.0
+	?capGround "VSS"
+	?arrayViasSpacing "auto"
+	?maxFractureLength "infinite"
+	?fractureLengthUnits "MICRONS"
+	?netNameSpace "layout"
+	?minC 1e-17
+	?minCByPercentage 0.1
+	?mergeParallelR nil
+	?minR 0.001
+	?pvsRunDir "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/LVSrun/svdb"
+	?pvsPrimary "RingOsc"
+	?lvsSource "pvs"
+	?capacitor "pcapacitor"
+	?capPropName "c"
+	?deviceFingerDelimiter "@"
+	?checkCellView t
+	?capModels "no"
+	?parasiticCapModels "no"
+	?parasiticResModels "comment"
+	?resModels "no"
+	?resistor "presistor"
+	?resPropName "r"
+	?transferNetExpression t
+	?outputFormat "dfii"
+	?lvsExtractedCellView nil
+	?extractedView "av_extracted"
+	?runName "RingOsc"
+	?tempdir "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/LVSrun/svdb/RingOsc/rcx_temp"
+	?rcxSetupDir ( "/eda/pdks/GPDK045/./pvs/../qrc/rcworst" )
+	?temperature ( 25.0 )
+	?type "full"
+	?extract "both"
+	?capExtractMode "coupled"
+
+)
+(avRCX)
+
+

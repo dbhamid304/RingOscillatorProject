@@ -1,0 +1,31 @@
+# Placement Hierarchy File (sph)
+# 
+# 
+# 
+% inverter 4
+MNM0 MN 4
+MPM0 MP 4
+% 1xBuffer 4
+XI0 inverter 4
+XI1 inverter 4
+% RingOsc 7
+XI0 inverter 4
+XI1 inverter 4
+XI10 inverter 4
+XI2 inverter 4
+XI3 inverter 4
+XI4 inverter 4
+XI5 inverter 4
+XI6 inverter 4
+XI7 inverter 4
+XI8 inverter 4
+XI9 inverter 4
+% RingOscTop 7
+XI2 1xBuffer 4
+XI3 1xBuffer 4
+XI4 1xBuffer 4
+XI5 1xBuffer 4
+XI6[1:0] 1xBuffer 4
+XI7[3:0] 1xBuffer 4
+XI8[7:0] 1xBuffer 4
+XI0 RingOsc 7

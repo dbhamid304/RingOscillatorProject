@@ -1,0 +1,5 @@
+
+// Library name: RingOsc
+// Cell name: 1xBuffer
+// View name: schematic
+subckt RingOsc_1xBuffer_schematic GND IN OUT VDD

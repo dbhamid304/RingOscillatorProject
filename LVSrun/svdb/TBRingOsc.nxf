@@ -1,0 +1,67 @@
+# XXXX: Net Cross Reference (nxf) (File format 2)
+# XXXX: Layout Primary TBRingOsc
+# XXXX: End of header.
+% MN 4 MN 4 
+0 D 0 D
+0 G 0 G
+0 S 0 S
+0 B 0 B
+% MP 4 MP 4 
+0 D 0 D
+0 G 0 G
+0 S 0 S
+0 B 0 B
+% TBRingOsc 7 TBRingOsc 2 
+0 17 0 net11
+0 19 0 net14
+0 20 0 net12
+0 21 0 net13
+0 3 0 net5
+0 16 0 net8
+0 6 0 net4
+0 18 0 net9
+0 IN 0 net3
+0 OUT 0 net15
+0 2 0 net2
+0 11 0 net1
+0 gnd! 0 gnd!
+0 7 0 gnd!
+0 vdd! 0 vdd!
+0 X13/X1/B_topTap 0 vdd!
+0 X30/X1/X1/B_topTap 0 vdd!
+0 X30/X0/X1/B_topTap 0 vdd!
+0 X29/X1/X1/B_topTap 0 vdd!
+0 X29/X0/X1/B_topTap 0 vdd!
+0 X28/X1/X1/B_topTap 0 vdd!
+0 X28/X0/X1/B_topTap 0 vdd!
+0 X27/X1/X1/B_topTap 0 vdd!
+0 X27/X0/X1/B_topTap 0 vdd!
+0 X26/X1/X1/B_topTap 0 vdd!
+0 X26/X0/X1/B_topTap 0 vdd!
+0 X25/X1/X1/B_topTap 0 vdd!
+0 X25/X0/X1/B_topTap 0 vdd!
+0 X24/X1/X1/B_topTap 0 vdd!
+0 X24/X0/X1/B_topTap 0 vdd!
+0 X23/X1/B_topTap 0 vdd!
+0 X22/X1/B_topTap 0 vdd!
+0 X21/X1/B_topTap 0 vdd!
+0 X20/X1/B_topTap 0 vdd!
+0 X19/X1/B_topTap 0 vdd!
+0 X18/X1/B_topTap 0 vdd!
+0 X17/X1/B_topTap 0 vdd!
+0 X16/X1/B_topTap 0 vdd!
+0 X15/X1/B_topTap 0 vdd!
+0 X14/X1/B_topTap 0 vdd!
+0 12 0 XI0/net3
+0 13 0 XI0/net4
+0 14 0 XI0/net5
+0 8 0 XI0/net8
+0 9 0 XI0/net9
+0 10 0 XI0/net11
+0 X28/5 0 XI10[1:0]/net2
+0 X29/5 0 XI11[3:0]/net2
+0 X30/5 0 XI12[7:0]/net2
+0 X25/5 0 XI3/net2
+0 X27/5 0 XI5/net2
+0 X24/5 0 XI7/net2
+0 X26/5 0 XI9/net2

@@ -1,0 +1,1628 @@
+\# Program start time:     UTC 2026.11.29 17:50:29.663
+\# Local time: GMT (UTC+00:00) 2026.11.29 17:50:29.663
+\o Program:		@(#)$CDS: Virtuoso Studio version IC23.1-64b 04/22/2025 22:42 (sjfhw318) $
+\o Hierarchy:		/eda/cadence/IC231/tools.lnx86/dfII/
+\o Sub version:		sub-version  IC23.1-64b.ISR14.32  (64-bit addresses)
+\# Command line:	/eda/cadence/IC231/tools.lnx86/dfII/bin/64bit/virtuoso -beanhost r2d2 -beanport 11917 -beanbinlog  -beanLogFile /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/amps_Service46.log -mpssession virtuoso18151 -mpshost r2d2 -davinciService DaVinciService_18151_1795943213 -scopedPid 18151 -axlSession fnxSession7 -axlServiceIdFlag 46 -uuid 879a3b1e-d28a-4e26-986c-999edecfb469 -heartbeat /dev/shm/swift-heartbeat.rIGb4pvjfu -log /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log -adeBrokerAddress r2d2:40507 -noautostart -nographE -lscs 000175E1894CBE06FF0966E38F1FFC06BC4D65E7F81ACA318D7A02D1FD2DFC06BC4D5CD1BF2BCC32867F66E3A12FFC06BC4D66E38F1FFC06BC4D0DEFEAFC99E5D74100001EC0 -interactive -offlineExprEval -upfrontMode -fenixMode explorer -heartbeatTimeout  -lingerTimeout 300 -pointlifetime -1
+\# Host name (type):	r2d2 (x86_64)
+\# Operating system:	Linux 6.4.0-150700.53.78-default #1 SMP PREEMPT_DYNAMIC Fri Aug  7 14:17:23 UTC 2026 (adae288)
+\# Linux /etc/issue:	Welcome to SUSE Linux Enterprise Server 15 SP7  (x86_64) - Kernel \r (\l).
+\# Linux /etc/issue:	eth0: \4{eth0} \6{eth0}
+\# X display name (WxH):	:5331 (1024x868)
+\# Available geometry:			TL(0:0) BR(1023:867)
+\# X server:			The X.Org Foundation
+\# Depth of Visual (Root):	24 (24)
+\# Number of Planes Used:	24
+\# X version:		11.0 (vendor release 12101015)
+\# X resource pool:	base 0x200000, mask 0xfffff (1048575), shift 0
+\# 			current id 0x0, current max 0xffffa (1048570)
+\# *WARNING* The size of the ID pool for X resources is 1048570 which is smaller than expected.
+\# *WARNING* Reconfigure your Xserver to increase the size to 2000000 or more for prolonged use.
+\# Max data seg size:	     unlimited
+\# Max process size:	     unlimited
+\# Initial sbrk value:	      1,376 MB
+\# Available memory:	     54,315 MB
+\# System memory:	     62,407 MB
+\# Maximum memory size:	     61,208 MB
+\# Max mem available:	     54,492 MB
+\# Initial memory used:	        177 MB
+\#        process size:	      1,589 MB
+\# Thread usage limits (effective/default):	maxthreads 126638/126638 maxload 10.00/10.00
+\# Qt version:		5.15.9
+\# Window Manager:	other
+\# User Name:		A22317671aic
+\o Working Directory:	r2d2:/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject
+\# Process Id:		24431
+\o 
+\o COPYRIGHT (C) 1992-2025  CADENCE DESIGN SYSTEMS INC.  ALL RIGHTS RESERVED.
+\o           (C) 1992-2025  UNIX SYSTEMS Laboratories INC.,
+\o                          Reproduced with permission.
+\o 
+\o This Cadence Design Systems program and online documentation are
+\o proprietary/confidential information and may be disclosed/used only
+\o as authorized in a license agreement controlling such use and disclosure.
+\o 
+\o           RESTRICTED RIGHTS NOTICE (SHORT FORM)
+\o Use/reproduction/disclosure is subject to restriction
+\o set forth at FAR 1252.227-19 or its equivalent.
+\o Loading geView.cxt 
+\o Loading menuBuilder.cxt 
+\o Loading im.cxt 
+\o Loading schView.cxt 
+\o Loading selectSv.cxt 
+\o Loading pegasusui.cxt
+\o Loading wireEdit.cxt 
+\o Loading pte2.cxt 
+\o Loading xlUI.cxt 
+\o Loading auCore.cxt 
+\o Loading vhdl.cxt 
+\o Loading seismic.cxt 
+\o Loading ci.cxt 
+\o Loading layers.cxt 
+\o Loading drv.cxt 
+\o Loading ams.cxt 
+\o Loading oasis.cxt 
+\o Loading dal.cxt 
+\o Loading awv.cxt 
+\o Loading socket.cxt 
+\o Loading analog.cxt 
+\o Loading par.cxt 
+\o Loading asimenv.cxt 
+\o Loading alvs.cxt 
+\o Loading caa.cxt 
+\o Loading amps.cxt 
+\o Loading adexlCore.cxt 
+\# Memory report: using         299 MB, process size 1,752 MB at UTC 2026.11.29 17:50:31.276
+\o Loading adexl.cxt 
+\o *Info*    Exporting services from client ... 
+\o 
+\o Loading adexlDM.cxt 
+\o Loading cpf.cxt 
+\o Loading cli.cxt 
+\o Loading lp.cxt 
+\o Loading sipLayout.cxt 
+\o Loading viva.cxt 
+\o Loading diagCenter.cxt 
+\o INFO (ELI-00333) License program mode is LSCS.
+\# [17:50:29.460225] Configured Lic search path (23.02-s006): 53419@136.206.217.125
+\o INFO (ELI-00302) Connecting to parent process (session=virtuoso18151, host=r2d2). Connection mode is LSCS. Total timeout is 180 seconds. Connection timeout is 90 seconds.
+\o INFO (ELI-00303) Step 1: Connecting to parent. Time spent is 0 seconds.
+\o INFO (ELI-00304) The registration of the child 24431 within 90 seconds is being processed...
+\o INFO (ELI-00305) The result of registration is true. Time spent is 0 seconds.
+\o INFO (ELI-00308) The connection has ended. Result is true. Total time spent is 0 seconds.
+\w *WARNING* The directory: '/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/BGR_Circuit' does not exist
+\w 	but was defined in libFile '/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/cds.lib' for Lib 'BGR_Circuit'.
+\w *WARNING* The directory: '/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/TB_BGR' does not exist
+\w 	but was defined in libFile '/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/cds.lib' for Lib 'TB_BGR'.
+\p > 
+\o Loading le.cxt 
+\o Loading tilp.cxt 
+\o Loading validator.cxt 
+\o Loading vrf.cxt 
+\o Loading multiTechPlugin.cxt 
+\o Loading exportDie.cxt 
+\# Loading perfDiag...
+\# (PerfDiag): Set GDB path to environment variable 'gdbPath' (gdb).
+\# The Health Monitor tool is installed. You can access it from CIW - Tools - Diagnostic Center or use the shell command 'cdsPerfDiag -p 24431' to open it when Virtuoso freezes.
+\# (PerfDiag): Use backtrace from GLIBC.
+\i _axlRunServices()
+\# [17:50:32.492938] Periodic Lic check successful
+\# [17:50:32.492939] Feature usage summary:
+\o Loading simui.cxt 
+\o [2026-11-29 17:50:32.517 Z] [PROCESS] [cadence.virtuoso.ade.services] - Netlist Service has successfully started. Waiting for incoming messages ... {"jobid": "46", "hostname": "r2d2", "processid": 24431, "logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log"}
+\o [2026-11-29 17:50:32.566 Z] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "46", "history": "ExplorerRun.0", "point": 0, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "ExplorerRun.0", "logFile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log", "logFileSize": "5738", "category": "point-netlist"}
+\# Memory report: using         439 MB, process size 2,283 MB at UTC 2026.11.29 17:50:33.608
+\# Unzipping history /home/een1104_2627/A22317671aic/EEN1104_labs/4_Bandgap/RingOsc/RingOsc_sim_post/maestro/history/ExplorerRun.0.zip::historyData.sdb
+\o Loading vqp.cxt 
+\o Loading vdsil.cxt 
+\o *Warning* AXL Context Manager : job 46 is already registered. 
+\o 
+\o Loading hdlPkg.cxt 
+\o 
+\o 
+\o *Info*    Configuring the session ...
+\o 
+\o 	Library      = RingOsc
+\o 	Cell         = TopRingOscTB
+\o 	View         = schematic
+\o 	Simulator    = spectre
+\o 	State Path   = $AXL_SETUPDB_DIR/test_states
+\o 	State Name   = ExplorerRun.0
+\o 	Results DB   = /home/een1104_2627/A22317671aic/EEN1104_labs/4_Bandgap/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0.rdb
+\o 	Results Dir  = /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/1/RingOsc_TBRingOsc_1
+\o 	Results Loc  = /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro
+\o 	Project Dir  = /home/een1104_2627/A22317671aic/simulation
+\o 	Setup DB loc = /home/een1104_2627/A22317671aic/EEN1104_labs/4_Bandgap/RingOsc/RingOsc_sim_post/maestro
+\o 	File Encoding = 0
+\o 
+\o 
+\w *WARNING* The directory: '/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/BGR_Circuit' does not exist
+\w 	but was defined in libFile '/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/cds.lib' for Lib 'BGR_Circuit'.
+\w *WARNING* The directory: '/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/TB_BGR' does not exist
+\w 	but was defined in libFile '/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/cds.lib' for Lib 'TB_BGR'.
+\o Loading gpdk045/libInit.il ...
+\o 	Loading gpdk045/loadCxt.ile ... done!
+\o 	Loading context 'gpdk045' from library 'gpdk045' ... done!
+\o 	Loading context 'pdkUtils' from library 'gpdk045' ... done!
+\o 	Loading gpdk045/gpdk045_customFilter.il ... done!
+\o 	Loading gpdk045/libInitCustomExit.il ... 
+\o 	Loading Environment Settings ...
+\o 	Loading Model Management File ...
+\o Loading spectrei.cxt 
+\o Loading devCheck.cxt 
+\o Loading relXpert.cxt 
+\o Loading hspiceD.cxt 
+\o Loading spectreinl.cxt 
+\o Loading UltraSim.cxt 
+\o Loading msgHandler.cxt 
+\o Loading AMSOSS.cxt 
+\o Loading AMS.cxt 
+\o 	Loading gpdk045/gpdk045_PDKRegistrations.il ... done!
+\o 
+\o   *************************************************************           
+\o   *              Cadence Design Systems, Inc.                 *           
+\o   *                                                           *           
+\o   *                    Generic 45nm PDK                       *           
+\o   *                        (gpdk045)                          *           
+\o   *                                                           *           
+\o   *************************************************************           
+\o 	
+\o 
+\o 	VERSION: 6.0 (09-September-2019)
+\o 
+\o done!
+\o Loaded gpdk045/libInit.il successfully!
+\# Unzipping history /home/een1104_2627/A22317671aic/EEN1104_labs/4_Bandgap/RingOsc/RingOsc_sim_post/maestro/history/ExplorerRun.0.zip::historyData.sdb
+\o 
+\o *Info*    The auto suspension is disabled.
+\o 
+\o Loading elec.cxt 
+\o [2026-11-29 17:50:35.913 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Setting dspf2adeEnabled on oasis_session in _axlRunTestNetlister {"jobid": "46", "history": "ExplorerRun.0", "point": 0, "testname": "RingOsc_TBRingOsc_1", "isDspf2ADEEnabled": false}
+\o [2026-11-29 17:50:35.914 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Started preparing netlist {"jobid": "46", "history": "ExplorerRun.0", "point": 0, "testname": "RingOsc_TBRingOsc_1", "testnameKey": "RingOsc_TBRingOsc_1", "event": "start", "category": "design-netlist"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var VDD = "1.8"
+\o Loading monte.cxt 
+\o Reusing AHDL Data dir
+\o 
+\o *Info*    Data Directory    =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/psf/RingOsc_TBRingOsc_1
+\o 
+\o generate netlist...
+\o Loading hnlInit.cxt 
+\o Loading seCore.cxt 
+\o Initializing the control file using cp:
+\o     cp /eda/cadence/IC231/tools.lnx86/dfII/etc/si/control.spectre /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/psf/RingOsc_TBRingOsc_1/netlist/control
+\o Copying Spectre source file 'spectre.inp'
+\o Copying Spectre command file 'spectre.sim'
+\o Begin Incremental Netlisting Nov 29 17:50:35 2026
+\o INFO (ADE-6052): Lib/Cell/View 'RingOsc/1xBuffer/schematic' has been renamed to 'RingOsc_1xBuffer_schematic' in the netlist.
+\o Loading json.cxt 
+\o End netlisting Nov 29 17:50:36 2026
+\o 
+\o Netlisting Statistics:
+\o 	Number of components:   30
+\o 
+\o 	Elapsed time:          1.0s (30.00/s)
+\o Errors: 0	Warnings: 0
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-11-29 17:50:36.374 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished preparing netlist {"jobid": "46", "history": "ExplorerRun.0", "point": 0, "testname": "RingOsc_TBRingOsc_1", "testnameKey": "RingOsc_TBRingOsc_1", "event": "finish", "category": "design-netlist"}
+\o [2026-11-29 17:50:38.423 Z] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "46", "history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "ExplorerRun.0", "logFile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log", "logFileSize": "11341", "category": "point-netlist"}
+\o [2026-11-29 17:50:38.423 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+\o [2026-11-29 17:50:38.432 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "46", "history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var VDD = "1.8"
+\o Setting var temperature = "27"
+\o Setting temp(T) = 27
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/1/RingOsc_TBRingOsc_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/1/RingOsc_TBRingOsc_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\# Memory report: using         560 MB, process size 2,406 MB at UTC 2026.11.29 17:50:39.275
+\o [2026-11-29 17:50:39.274 Z] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 939.2812 MBytes, peak memory used: 939.2812 MBytes {"jobid": "46", "hostname": "r2d2", "processid": 24431, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 1, "logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log"}
+\o [2026-11-29 17:50:39.275 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+\# Available memory:         54,321 MB at UTC 2026.11.29 17:50:40.277
+\# Memory report: Maximum memory size now 54,881 MB at UTC 2026.11.29 17:50:40.277
+\# Thread usage report: 9 active threads, active load 1.40 at UTC 2026.11.29 17:50:40.277
+\o [2026-11-29 17:50:40.278 Z] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "46", "history": "ExplorerRun.0", "point": 2, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "ExplorerRun.0", "logFile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log", "logFileSize": "14429", "category": "point-netlist"}
+\o [2026-11-29 17:50:40.279 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 2, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+\o [2026-11-29 17:50:40.287 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "46", "history": "ExplorerRun.0", "point": 2, "testname": "RingOsc_TBRingOsc_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var VDD = "1.62"
+\o Setting var temperature = "-40"
+\o Setting temp(T) = -40
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/2/RingOsc_TBRingOsc_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/2/RingOsc_TBRingOsc_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-11-29 17:50:40.686 Z] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 941.4062 MBytes, peak memory used: 941.4062 MBytes {"jobid": "46", "hostname": "r2d2", "processid": 24431, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 2, "logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log"}
+\o [2026-11-29 17:50:40.687 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 2, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+\o [2026-11-29 17:50:41.689 Z] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "46", "history": "ExplorerRun.0", "point": 3, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "ExplorerRun.0", "logFile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log", "logFileSize": "17108", "category": "point-netlist"}
+\o [2026-11-29 17:50:41.689 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 3, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+\o [2026-11-29 17:50:41.697 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "46", "history": "ExplorerRun.0", "point": 3, "testname": "RingOsc_TBRingOsc_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var temperature = "25"
+\o Setting temp(T) = 25
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/3/RingOsc_TBRingOsc_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/3/RingOsc_TBRingOsc_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-11-29 17:50:42.173 Z] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 941.4727 MBytes, peak memory used: 941.4727 MBytes {"jobid": "46", "hostname": "r2d2", "processid": 24431, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 3, "logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log"}
+\o [2026-11-29 17:50:42.173 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 3, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+\o [2026-11-29 17:50:43.177 Z] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "46", "history": "ExplorerRun.0", "point": 4, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "ExplorerRun.0", "logFile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log", "logFileSize": "19514", "category": "point-netlist"}
+\o [2026-11-29 17:50:43.178 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 4, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+\o [2026-11-29 17:50:43.191 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "46", "history": "ExplorerRun.0", "point": 4, "testname": "RingOsc_TBRingOsc_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var temperature = "80"
+\o Setting temp(T) = 80
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/4/RingOsc_TBRingOsc_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/4/RingOsc_TBRingOsc_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-11-29 17:50:43.604 Z] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 941.4727 MBytes, peak memory used: 941.4727 MBytes {"jobid": "46", "hostname": "r2d2", "processid": 24431, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 4, "logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log"}
+\o [2026-11-29 17:50:43.604 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 4, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+\o [2026-11-29 17:50:44.607 Z] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "46", "history": "ExplorerRun.0", "point": 5, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "ExplorerRun.0", "logFile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log", "logFileSize": "21920", "category": "point-netlist"}
+\o [2026-11-29 17:50:44.607 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 5, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+\o [2026-11-29 17:50:44.616 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "46", "history": "ExplorerRun.0", "point": 5, "testname": "RingOsc_TBRingOsc_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var VDD = "1.8"
+\o Setting var temperature = "-40"
+\o Setting temp(T) = -40
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/5/RingOsc_TBRingOsc_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/5/RingOsc_TBRingOsc_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-11-29 17:50:45.038 Z] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 941.4727 MBytes, peak memory used: 941.4727 MBytes {"jobid": "46", "hostname": "r2d2", "processid": 24431, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 5, "logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log"}
+\o [2026-11-29 17:50:45.039 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 5, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+\o [2026-11-29 17:50:46.042 Z] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "46", "history": "ExplorerRun.0", "point": 6, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "ExplorerRun.0", "logFile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log", "logFileSize": "24355", "category": "point-netlist"}
+\o [2026-11-29 17:50:46.042 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 6, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+\o [2026-11-29 17:50:46.053 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "46", "history": "ExplorerRun.0", "point": 6, "testname": "RingOsc_TBRingOsc_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var temperature = "25"
+\o Setting temp(T) = 25
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/6/RingOsc_TBRingOsc_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/6/RingOsc_TBRingOsc_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-11-29 17:50:46.495 Z] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 941.4727 MBytes, peak memory used: 941.4727 MBytes {"jobid": "46", "hostname": "r2d2", "processid": 24431, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 6, "logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log"}
+\o [2026-11-29 17:50:46.495 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 6, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+\o [2026-11-29 17:50:47.498 Z] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "46", "history": "ExplorerRun.0", "point": 7, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "ExplorerRun.0", "logFile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log", "logFileSize": "26761", "category": "point-netlist"}
+\o [2026-11-29 17:50:47.498 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 7, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+\o [2026-11-29 17:50:47.506 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "46", "history": "ExplorerRun.0", "point": 7, "testname": "RingOsc_TBRingOsc_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var temperature = "80"
+\o Setting temp(T) = 80
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/7/RingOsc_TBRingOsc_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/7/RingOsc_TBRingOsc_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-11-29 17:50:48.978 Z] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 941.4727 MBytes, peak memory used: 941.4727 MBytes {"jobid": "46", "hostname": "r2d2", "processid": 24431, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 7, "logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log"}
+\o [2026-11-29 17:50:48.979 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 7, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+\o [2026-11-29 17:50:49.981 Z] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "46", "history": "ExplorerRun.0", "point": 8, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "ExplorerRun.0", "logFile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log", "logFileSize": "29167", "category": "point-netlist"}
+\o [2026-11-29 17:50:49.982 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 8, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+\o [2026-11-29 17:50:49.990 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "46", "history": "ExplorerRun.0", "point": 8, "testname": "RingOsc_TBRingOsc_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var VDD = "1.98"
+\o Setting var temperature = "-40"
+\o Setting temp(T) = -40
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/8/RingOsc_TBRingOsc_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/8/RingOsc_TBRingOsc_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-11-29 17:50:50.434 Z] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 941.4727 MBytes, peak memory used: 941.4727 MBytes {"jobid": "46", "hostname": "r2d2", "processid": 24431, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 8, "logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log"}
+\o [2026-11-29 17:50:50.434 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 8, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+\o [2026-11-29 17:50:51.437 Z] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "46", "history": "ExplorerRun.0", "point": 9, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "ExplorerRun.0", "logFile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log", "logFileSize": "31603", "category": "point-netlist"}
+\o [2026-11-29 17:50:51.438 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 9, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+\o [2026-11-29 17:50:51.446 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "46", "history": "ExplorerRun.0", "point": 9, "testname": "RingOsc_TBRingOsc_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var temperature = "25"
+\o Setting temp(T) = 25
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/9/RingOsc_TBRingOsc_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/9/RingOsc_TBRingOsc_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-11-29 17:50:51.912 Z] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 941.4727 MBytes, peak memory used: 941.4727 MBytes {"jobid": "46", "hostname": "r2d2", "processid": 24431, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 9, "logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log"}
+\o [2026-11-29 17:50:51.913 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 9, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+\o [2026-11-29 17:50:52.916 Z] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "46", "history": "ExplorerRun.0", "point": 10, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "ExplorerRun.0", "logFile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log", "logFileSize": "34009", "category": "point-netlist"}
+\o [2026-11-29 17:50:52.916 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 10, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+\o [2026-11-29 17:50:52.927 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "46", "history": "ExplorerRun.0", "point": 10, "testname": "RingOsc_TBRingOsc_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var temperature = "80"
+\o Setting temp(T) = 80
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/10/RingOsc_TBRingOsc_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/10/RingOsc_TBRingOsc_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-11-29 17:50:53.357 Z] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 941.4766 MBytes, peak memory used: 941.4766 MBytes {"jobid": "46", "hostname": "r2d2", "processid": 24431, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 10, "logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log"}
+\o [2026-11-29 17:50:53.357 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 10, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+\o [2026-11-29 17:50:54.360 Z] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "46", "history": "ExplorerRun.0", "point": 11, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "ExplorerRun.0", "logFile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log", "logFileSize": "36422", "category": "point-netlist"}
+\o [2026-11-29 17:50:54.360 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 11, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+\o [2026-11-29 17:50:54.372 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "46", "history": "ExplorerRun.0", "point": 11, "testname": "RingOsc_TBRingOsc_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var VDD = "1.62"
+\o Setting var temperature = "-40"
+\o Setting temp(T) = -40
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/11/RingOsc_TBRingOsc_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/11/RingOsc_TBRingOsc_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-11-29 17:50:54.803 Z] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 941.4805 MBytes, peak memory used: 941.4805 MBytes {"jobid": "46", "hostname": "r2d2", "processid": 24431, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 11, "logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log"}
+\o [2026-11-29 17:50:54.804 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 11, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+\o [2026-11-29 17:50:55.806 Z] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "46", "history": "ExplorerRun.0", "point": 12, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "ExplorerRun.0", "logFile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log", "logFileSize": "38865", "category": "point-netlist"}
+\o [2026-11-29 17:50:55.806 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 12, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+\o [2026-11-29 17:50:55.815 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "46", "history": "ExplorerRun.0", "point": 12, "testname": "RingOsc_TBRingOsc_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var temperature = "25"
+\o Setting temp(T) = 25
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/12/RingOsc_TBRingOsc_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/12/RingOsc_TBRingOsc_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-11-29 17:50:56.233 Z] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 943.4844 MBytes, peak memory used: 943.4844 MBytes {"jobid": "46", "hostname": "r2d2", "processid": 24431, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 12, "logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log"}
+\o [2026-11-29 17:50:56.234 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 12, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+\o [2026-11-29 17:50:57.236 Z] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "46", "history": "ExplorerRun.0", "point": 13, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "ExplorerRun.0", "logFile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log", "logFileSize": "41278", "category": "point-netlist"}
+\o [2026-11-29 17:50:57.237 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 13, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+\o [2026-11-29 17:50:57.245 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "46", "history": "ExplorerRun.0", "point": 13, "testname": "RingOsc_TBRingOsc_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var temperature = "80"
+\o Setting temp(T) = 80
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/13/RingOsc_TBRingOsc_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/13/RingOsc_TBRingOsc_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-11-29 17:50:57.705 Z] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 943.4883 MBytes, peak memory used: 943.4883 MBytes {"jobid": "46", "hostname": "r2d2", "processid": 24431, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 13, "logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log"}
+\o [2026-11-29 17:50:57.706 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 13, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+\o [2026-11-29 17:50:58.708 Z] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "46", "history": "ExplorerRun.0", "point": 14, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "ExplorerRun.0", "logFile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log", "logFileSize": "43691", "category": "point-netlist"}
+\o [2026-11-29 17:50:58.709 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 14, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+\o [2026-11-29 17:50:58.720 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "46", "history": "ExplorerRun.0", "point": 14, "testname": "RingOsc_TBRingOsc_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var VDD = "1.8"
+\o Setting var temperature = "-40"
+\o Setting temp(T) = -40
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/14/RingOsc_TBRingOsc_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/14/RingOsc_TBRingOsc_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-11-29 17:50:59.128 Z] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 943.4922 MBytes, peak memory used: 943.4922 MBytes {"jobid": "46", "hostname": "r2d2", "processid": 24431, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 14, "logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log"}
+\o [2026-11-29 17:50:59.128 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 14, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+\o [2026-11-29 17:51:00.131 Z] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "46", "history": "ExplorerRun.0", "point": 15, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "ExplorerRun.0", "logFile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log", "logFileSize": "46133", "category": "point-netlist"}
+\o [2026-11-29 17:51:00.132 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 15, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+\o [2026-11-29 17:51:00.140 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "46", "history": "ExplorerRun.0", "point": 15, "testname": "RingOsc_TBRingOsc_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var temperature = "25"
+\o Setting temp(T) = 25
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/15/RingOsc_TBRingOsc_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/15/RingOsc_TBRingOsc_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-11-29 17:51:00.662 Z] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 943.4961 MBytes, peak memory used: 943.4961 MBytes {"jobid": "46", "hostname": "r2d2", "processid": 24431, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 15, "logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log"}
+\o [2026-11-29 17:51:00.662 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 15, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+\o [2026-11-29 17:51:01.665 Z] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "46", "history": "ExplorerRun.0", "point": 16, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "ExplorerRun.0", "logFile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log", "logFileSize": "48546", "category": "point-netlist"}
+\o [2026-11-29 17:51:01.665 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 16, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+\o [2026-11-29 17:51:01.675 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "46", "history": "ExplorerRun.0", "point": 16, "testname": "RingOsc_TBRingOsc_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var temperature = "80"
+\o Setting temp(T) = 80
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/16/RingOsc_TBRingOsc_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/16/RingOsc_TBRingOsc_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-11-29 17:51:02.098 Z] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 943.4961 MBytes, peak memory used: 943.4961 MBytes {"jobid": "46", "hostname": "r2d2", "processid": 24431, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 16, "logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log"}
+\o [2026-11-29 17:51:02.098 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 16, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+\o [2026-11-29 17:51:03.101 Z] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "46", "history": "ExplorerRun.0", "point": 17, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "ExplorerRun.0", "logFile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log", "logFileSize": "50959", "category": "point-netlist"}
+\o [2026-11-29 17:51:03.101 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 17, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+\o [2026-11-29 17:51:03.109 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "46", "history": "ExplorerRun.0", "point": 17, "testname": "RingOsc_TBRingOsc_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var VDD = "1.98"
+\o Setting var temperature = "-40"
+\o Setting temp(T) = -40
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/17/RingOsc_TBRingOsc_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/17/RingOsc_TBRingOsc_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-11-29 17:51:03.595 Z] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 943.4961 MBytes, peak memory used: 943.4961 MBytes {"jobid": "46", "hostname": "r2d2", "processid": 24431, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 17, "logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log"}
+\o [2026-11-29 17:51:03.596 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 17, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+\o [2026-11-29 17:51:04.598 Z] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "46", "history": "ExplorerRun.0", "point": 18, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "ExplorerRun.0", "logFile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log", "logFileSize": "53402", "category": "point-netlist"}
+\o [2026-11-29 17:51:04.599 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 18, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+\o [2026-11-29 17:51:04.609 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "46", "history": "ExplorerRun.0", "point": 18, "testname": "RingOsc_TBRingOsc_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var temperature = "25"
+\o Setting temp(T) = 25
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/18/RingOsc_TBRingOsc_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/18/RingOsc_TBRingOsc_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-11-29 17:51:05.035 Z] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 943.4961 MBytes, peak memory used: 943.4961 MBytes {"jobid": "46", "hostname": "r2d2", "processid": 24431, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 18, "logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log"}
+\o [2026-11-29 17:51:05.036 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 18, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+\o [2026-11-29 17:51:06.039 Z] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "46", "history": "ExplorerRun.0", "point": 19, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "ExplorerRun.0", "logFile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log", "logFileSize": "55815", "category": "point-netlist"}
+\o [2026-11-29 17:51:06.039 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 19, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+\o [2026-11-29 17:51:06.048 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "46", "history": "ExplorerRun.0", "point": 19, "testname": "RingOsc_TBRingOsc_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var temperature = "80"
+\o Setting temp(T) = 80
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/19/RingOsc_TBRingOsc_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/19/RingOsc_TBRingOsc_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-11-29 17:51:06.497 Z] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 943.4961 MBytes, peak memory used: 943.4961 MBytes {"jobid": "46", "hostname": "r2d2", "processid": 24431, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 19, "logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log"}
+\o [2026-11-29 17:51:06.498 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 19, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+\o [2026-11-29 17:51:07.502 Z] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "46", "history": "ExplorerRun.0", "point": 20, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "ExplorerRun.0", "logFile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log", "logFileSize": "58228", "category": "point-netlist"}
+\o [2026-11-29 17:51:07.502 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 20, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+\o [2026-11-29 17:51:07.511 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "46", "history": "ExplorerRun.0", "point": 20, "testname": "RingOsc_TBRingOsc_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var VDD = "1.62"
+\o Setting var temperature = "-40"
+\o Setting temp(T) = -40
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/20/RingOsc_TBRingOsc_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/20/RingOsc_TBRingOsc_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-11-29 17:51:07.954 Z] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 943.4961 MBytes, peak memory used: 943.4961 MBytes {"jobid": "46", "hostname": "r2d2", "processid": 24431, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 20, "logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log"}
+\o [2026-11-29 17:51:07.957 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 20, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+\o [2026-11-29 17:51:08.960 Z] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "46", "history": "ExplorerRun.0", "point": 21, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "ExplorerRun.0", "logFile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log", "logFileSize": "60671", "category": "point-netlist"}
+\o [2026-11-29 17:51:08.960 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 21, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+\o [2026-11-29 17:51:08.970 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "46", "history": "ExplorerRun.0", "point": 21, "testname": "RingOsc_TBRingOsc_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var temperature = "25"
+\o Setting temp(T) = 25
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/21/RingOsc_TBRingOsc_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/21/RingOsc_TBRingOsc_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-11-29 17:51:09.388 Z] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 943.4961 MBytes, peak memory used: 943.4961 MBytes {"jobid": "46", "hostname": "r2d2", "processid": 24431, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 21, "logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log"}
+\o [2026-11-29 17:51:09.389 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 21, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+\o [2026-11-29 17:51:10.391 Z] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "46", "history": "ExplorerRun.0", "point": 22, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "ExplorerRun.0", "logFile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log", "logFileSize": "63084", "category": "point-netlist"}
+\o [2026-11-29 17:51:10.392 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 22, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+\o [2026-11-29 17:51:10.402 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "46", "history": "ExplorerRun.0", "point": 22, "testname": "RingOsc_TBRingOsc_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var temperature = "80"
+\o Setting temp(T) = 80
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/22/RingOsc_TBRingOsc_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/22/RingOsc_TBRingOsc_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-11-29 17:51:10.846 Z] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 943.4961 MBytes, peak memory used: 943.4961 MBytes {"jobid": "46", "hostname": "r2d2", "processid": 24431, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 22, "logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log"}
+\o [2026-11-29 17:51:10.847 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 22, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+\o [2026-11-29 17:51:11.850 Z] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "46", "history": "ExplorerRun.0", "point": 23, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "ExplorerRun.0", "logFile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log", "logFileSize": "65497", "category": "point-netlist"}
+\o [2026-11-29 17:51:11.850 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 23, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+\o [2026-11-29 17:51:11.863 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "46", "history": "ExplorerRun.0", "point": 23, "testname": "RingOsc_TBRingOsc_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var VDD = "1.8"
+\o Setting var temperature = "-40"
+\o Setting temp(T) = -40
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/23/RingOsc_TBRingOsc_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/23/RingOsc_TBRingOsc_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-11-29 17:51:12.294 Z] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 943.4961 MBytes, peak memory used: 943.4961 MBytes {"jobid": "46", "hostname": "r2d2", "processid": 24431, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 23, "logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log"}
+\o [2026-11-29 17:51:12.295 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 23, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+\o [2026-11-29 17:51:13.297 Z] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "46", "history": "ExplorerRun.0", "point": 24, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "ExplorerRun.0", "logFile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log", "logFileSize": "67939", "category": "point-netlist"}
+\o [2026-11-29 17:51:13.297 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 24, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+\o [2026-11-29 17:51:13.305 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "46", "history": "ExplorerRun.0", "point": 24, "testname": "RingOsc_TBRingOsc_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var temperature = "25"
+\o Setting temp(T) = 25
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/24/RingOsc_TBRingOsc_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/24/RingOsc_TBRingOsc_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-11-29 17:51:13.741 Z] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 943.4961 MBytes, peak memory used: 943.4961 MBytes {"jobid": "46", "hostname": "r2d2", "processid": 24431, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 24, "logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log"}
+\o [2026-11-29 17:51:13.742 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 24, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+\o [2026-11-29 17:51:14.744 Z] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "46", "history": "ExplorerRun.0", "point": 25, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "ExplorerRun.0", "logFile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log", "logFileSize": "70352", "category": "point-netlist"}
+\o [2026-11-29 17:51:14.745 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 25, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+\o [2026-11-29 17:51:14.753 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "46", "history": "ExplorerRun.0", "point": 25, "testname": "RingOsc_TBRingOsc_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var temperature = "80"
+\o Setting temp(T) = 80
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/25/RingOsc_TBRingOsc_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/25/RingOsc_TBRingOsc_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-11-29 17:51:15.177 Z] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 945.5000 MBytes, peak memory used: 945.5000 MBytes {"jobid": "46", "hostname": "r2d2", "processid": 24431, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 25, "logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log"}
+\o [2026-11-29 17:51:15.178 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 25, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+\o [2026-11-29 17:51:16.181 Z] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "46", "history": "ExplorerRun.0", "point": 26, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "ExplorerRun.0", "logFile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log", "logFileSize": "72765", "category": "point-netlist"}
+\o [2026-11-29 17:51:16.181 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 26, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+\o [2026-11-29 17:51:16.190 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "46", "history": "ExplorerRun.0", "point": 26, "testname": "RingOsc_TBRingOsc_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var VDD = "1.98"
+\o Setting var temperature = "-40"
+\o Setting temp(T) = -40
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/26/RingOsc_TBRingOsc_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/26/RingOsc_TBRingOsc_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-11-29 17:51:16.655 Z] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 945.5039 MBytes, peak memory used: 945.5039 MBytes {"jobid": "46", "hostname": "r2d2", "processid": 24431, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 26, "logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log"}
+\o [2026-11-29 17:51:16.731 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 26, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+\o [2026-11-29 17:51:17.741 Z] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "46", "history": "ExplorerRun.0", "point": 27, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "ExplorerRun.0", "logFile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log", "logFileSize": "75208", "category": "point-netlist"}
+\o [2026-11-29 17:51:17.741 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 27, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+\o [2026-11-29 17:51:17.751 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "46", "history": "ExplorerRun.0", "point": 27, "testname": "RingOsc_TBRingOsc_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var temperature = "25"
+\o Setting temp(T) = 25
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/27/RingOsc_TBRingOsc_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/27/RingOsc_TBRingOsc_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-11-29 17:51:18.202 Z] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 945.5078 MBytes, peak memory used: 945.5078 MBytes {"jobid": "46", "hostname": "r2d2", "processid": 24431, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 27, "logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log"}
+\o [2026-11-29 17:51:18.202 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 27, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+\o [2026-11-29 17:51:19.205 Z] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "46", "history": "ExplorerRun.0", "point": 28, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "ExplorerRun.0", "logFile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log", "logFileSize": "77621", "category": "point-netlist"}
+\o [2026-11-29 17:51:19.205 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 28, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+\o [2026-11-29 17:51:19.216 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "46", "history": "ExplorerRun.0", "point": 28, "testname": "RingOsc_TBRingOsc_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var temperature = "80"
+\o Setting temp(T) = 80
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/28/RingOsc_TBRingOsc_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/28/RingOsc_TBRingOsc_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-11-29 17:51:19.660 Z] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 945.5078 MBytes, peak memory used: 945.5078 MBytes {"jobid": "46", "hostname": "r2d2", "processid": 24431, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 28, "logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log"}
+\o [2026-11-29 17:51:19.661 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 28, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+\o [2026-11-29 17:51:20.663 Z] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "46", "history": "ExplorerRun.0", "point": 29, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "ExplorerRun.0", "logFile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log", "logFileSize": "80034", "category": "point-netlist"}
+\o [2026-11-29 17:51:20.663 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 29, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+\o [2026-11-29 17:51:20.672 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "46", "history": "ExplorerRun.0", "point": 29, "testname": "RingOsc_TBRingOsc_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var VDD = "1.62"
+\o Setting var temperature = "-40"
+\o Setting temp(T) = -40
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/29/RingOsc_TBRingOsc_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/29/RingOsc_TBRingOsc_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-11-29 17:51:21.095 Z] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 945.5078 MBytes, peak memory used: 945.5078 MBytes {"jobid": "46", "hostname": "r2d2", "processid": 24431, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 29, "logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log"}
+\o [2026-11-29 17:51:21.095 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 29, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+\o [2026-11-29 17:51:22.098 Z] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "46", "history": "ExplorerRun.0", "point": 30, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "ExplorerRun.0", "logFile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log", "logFileSize": "82477", "category": "point-netlist"}
+\o [2026-11-29 17:51:22.098 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 30, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+\o [2026-11-29 17:51:22.107 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "46", "history": "ExplorerRun.0", "point": 30, "testname": "RingOsc_TBRingOsc_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var temperature = "25"
+\o Setting temp(T) = 25
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/30/RingOsc_TBRingOsc_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/30/RingOsc_TBRingOsc_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-11-29 17:51:22.571 Z] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 945.5078 MBytes, peak memory used: 945.5078 MBytes {"jobid": "46", "hostname": "r2d2", "processid": 24431, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 30, "logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log"}
+\o [2026-11-29 17:51:22.572 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 30, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+\o [2026-11-29 17:51:23.574 Z] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "46", "history": "ExplorerRun.0", "point": 31, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "ExplorerRun.0", "logFile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log", "logFileSize": "84890", "category": "point-netlist"}
+\o [2026-11-29 17:51:23.574 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 31, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+\o [2026-11-29 17:51:23.584 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "46", "history": "ExplorerRun.0", "point": 31, "testname": "RingOsc_TBRingOsc_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var temperature = "80"
+\o Setting temp(T) = 80
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/31/RingOsc_TBRingOsc_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/31/RingOsc_TBRingOsc_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-11-29 17:51:23.999 Z] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 945.5078 MBytes, peak memory used: 945.5078 MBytes {"jobid": "46", "hostname": "r2d2", "processid": 24431, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 31, "logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log"}
+\o [2026-11-29 17:51:23.999 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 31, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+\o [2026-11-29 17:51:25.002 Z] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "46", "history": "ExplorerRun.0", "point": 32, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "ExplorerRun.0", "logFile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log", "logFileSize": "87303", "category": "point-netlist"}
+\o [2026-11-29 17:51:25.002 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 32, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+\o [2026-11-29 17:51:25.015 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "46", "history": "ExplorerRun.0", "point": 32, "testname": "RingOsc_TBRingOsc_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var VDD = "1.8"
+\o Setting var temperature = "-40"
+\o Setting temp(T) = -40
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/32/RingOsc_TBRingOsc_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/32/RingOsc_TBRingOsc_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-11-29 17:51:25.457 Z] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 945.5078 MBytes, peak memory used: 945.5078 MBytes {"jobid": "46", "hostname": "r2d2", "processid": 24431, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 32, "logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log"}
+\o [2026-11-29 17:51:25.457 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 32, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+\o [2026-11-29 17:51:26.460 Z] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "46", "history": "ExplorerRun.0", "point": 33, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "ExplorerRun.0", "logFile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log", "logFileSize": "89745", "category": "point-netlist"}
+\o [2026-11-29 17:51:26.460 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 33, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+\o [2026-11-29 17:51:26.468 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "46", "history": "ExplorerRun.0", "point": 33, "testname": "RingOsc_TBRingOsc_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var temperature = "25"
+\o Setting temp(T) = 25
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/33/RingOsc_TBRingOsc_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/33/RingOsc_TBRingOsc_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-11-29 17:51:26.898 Z] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 945.5078 MBytes, peak memory used: 945.5078 MBytes {"jobid": "46", "hostname": "r2d2", "processid": 24431, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 33, "logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log"}
+\o [2026-11-29 17:51:26.898 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 33, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+\o [2026-11-29 17:51:27.901 Z] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "46", "history": "ExplorerRun.0", "point": 34, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "ExplorerRun.0", "logFile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log", "logFileSize": "92158", "category": "point-netlist"}
+\o [2026-11-29 17:51:27.901 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 34, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+\o [2026-11-29 17:51:27.909 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "46", "history": "ExplorerRun.0", "point": 34, "testname": "RingOsc_TBRingOsc_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var temperature = "80"
+\o Setting temp(T) = 80
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/34/RingOsc_TBRingOsc_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/34/RingOsc_TBRingOsc_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-11-29 17:51:28.332 Z] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 945.5078 MBytes, peak memory used: 945.5078 MBytes {"jobid": "46", "hostname": "r2d2", "processid": 24431, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 34, "logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log"}
+\o [2026-11-29 17:51:28.333 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 34, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+\o [2026-11-29 17:51:29.336 Z] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "46", "history": "ExplorerRun.0", "point": 35, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "ExplorerRun.0", "logFile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log", "logFileSize": "94571", "category": "point-netlist"}
+\o [2026-11-29 17:51:29.336 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 35, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+\o [2026-11-29 17:51:29.346 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "46", "history": "ExplorerRun.0", "point": 35, "testname": "RingOsc_TBRingOsc_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var VDD = "1.98"
+\o Setting var temperature = "-40"
+\o Setting temp(T) = -40
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/35/RingOsc_TBRingOsc_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/35/RingOsc_TBRingOsc_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-11-29 17:51:29.811 Z] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 945.5078 MBytes, peak memory used: 945.5078 MBytes {"jobid": "46", "hostname": "r2d2", "processid": 24431, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 35, "logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log"}
+\o [2026-11-29 17:51:29.812 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 35, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+\o [2026-11-29 17:51:30.815 Z] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "46", "history": "ExplorerRun.0", "point": 36, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "ExplorerRun.0", "logFile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log", "logFileSize": "97014", "category": "point-netlist"}
+\o [2026-11-29 17:51:30.815 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 36, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+\o [2026-11-29 17:51:30.823 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "46", "history": "ExplorerRun.0", "point": 36, "testname": "RingOsc_TBRingOsc_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var temperature = "25"
+\o Setting temp(T) = 25
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/36/RingOsc_TBRingOsc_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/36/RingOsc_TBRingOsc_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-11-29 17:51:31.272 Z] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 945.5078 MBytes, peak memory used: 945.5078 MBytes {"jobid": "46", "hostname": "r2d2", "processid": 24431, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 36, "logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log"}
+\o [2026-11-29 17:51:31.273 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 36, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+\o [2026-11-29 17:51:32.276 Z] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "46", "history": "ExplorerRun.0", "point": 37, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "ExplorerRun.0", "logFile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log", "logFileSize": "99427", "category": "point-netlist"}
+\o [2026-11-29 17:51:32.276 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 37, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+\o [2026-11-29 17:51:32.289 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "46", "history": "ExplorerRun.0", "point": 37, "testname": "RingOsc_TBRingOsc_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var temperature = "80"
+\o Setting temp(T) = 80
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/37/RingOsc_TBRingOsc_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/37/RingOsc_TBRingOsc_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-11-29 17:51:32.728 Z] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 945.5117 MBytes, peak memory used: 945.5117 MBytes {"jobid": "46", "hostname": "r2d2", "processid": 24431, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 37, "logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log"}
+\o [2026-11-29 17:51:32.729 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 37, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+\o [2026-11-29 17:51:33.732 Z] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "46", "history": "ExplorerRun.0", "point": 38, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "ExplorerRun.0", "logFile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log", "logFileSize": "101840", "category": "point-netlist"}
+\o [2026-11-29 17:51:33.732 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 38, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+\o [2026-11-29 17:51:33.740 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "46", "history": "ExplorerRun.0", "point": 38, "testname": "RingOsc_TBRingOsc_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var VDD = "1.62"
+\o Setting var temperature = "-40"
+\o Setting temp(T) = -40
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/38/RingOsc_TBRingOsc_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/38/RingOsc_TBRingOsc_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-11-29 17:51:34.263 Z] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 945.5156 MBytes, peak memory used: 945.5156 MBytes {"jobid": "46", "hostname": "r2d2", "processid": 24431, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 38, "logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log"}
+\o [2026-11-29 17:51:34.264 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 38, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+\o [2026-11-29 17:51:35.267 Z] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "46", "history": "ExplorerRun.0", "point": 39, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "ExplorerRun.0", "logFile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log", "logFileSize": "104284", "category": "point-netlist"}
+\o [2026-11-29 17:51:35.268 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 39, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+\o [2026-11-29 17:51:35.278 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "46", "history": "ExplorerRun.0", "point": 39, "testname": "RingOsc_TBRingOsc_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var temperature = "25"
+\o Setting temp(T) = 25
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/39/RingOsc_TBRingOsc_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/39/RingOsc_TBRingOsc_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-11-29 17:51:35.743 Z] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 945.5156 MBytes, peak memory used: 945.5156 MBytes {"jobid": "46", "hostname": "r2d2", "processid": 24431, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 39, "logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log"}
+\o [2026-11-29 17:51:35.744 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 39, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+\o [2026-11-29 17:51:36.747 Z] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "46", "history": "ExplorerRun.0", "point": 40, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "ExplorerRun.0", "logFile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log", "logFileSize": "106698", "category": "point-netlist"}
+\o [2026-11-29 17:51:36.747 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 40, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+\o [2026-11-29 17:51:36.757 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "46", "history": "ExplorerRun.0", "point": 40, "testname": "RingOsc_TBRingOsc_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var temperature = "80"
+\o Setting temp(T) = 80
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/40/RingOsc_TBRingOsc_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/40/RingOsc_TBRingOsc_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-11-29 17:51:37.203 Z] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 945.5156 MBytes, peak memory used: 945.5156 MBytes {"jobid": "46", "hostname": "r2d2", "processid": 24431, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 40, "logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log"}
+\o [2026-11-29 17:51:37.204 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 40, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+\o [2026-11-29 17:51:38.208 Z] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "46", "history": "ExplorerRun.0", "point": 41, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "ExplorerRun.0", "logFile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log", "logFileSize": "109112", "category": "point-netlist"}
+\o [2026-11-29 17:51:38.209 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 41, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+\o [2026-11-29 17:51:38.219 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "46", "history": "ExplorerRun.0", "point": 41, "testname": "RingOsc_TBRingOsc_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var VDD = "1.8"
+\o Setting var temperature = "-40"
+\o Setting temp(T) = -40
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/41/RingOsc_TBRingOsc_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/41/RingOsc_TBRingOsc_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-11-29 17:51:38.629 Z] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 945.5156 MBytes, peak memory used: 945.5156 MBytes {"jobid": "46", "hostname": "r2d2", "processid": 24431, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 41, "logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log"}
+\o [2026-11-29 17:51:38.630 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 41, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+\o [2026-11-29 17:51:39.632 Z] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "46", "history": "ExplorerRun.0", "point": 42, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "ExplorerRun.0", "logFile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log", "logFileSize": "111555", "category": "point-netlist"}
+\o [2026-11-29 17:51:39.632 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 42, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+\o [2026-11-29 17:51:39.643 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "46", "history": "ExplorerRun.0", "point": 42, "testname": "RingOsc_TBRingOsc_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var temperature = "25"
+\o Setting temp(T) = 25
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/42/RingOsc_TBRingOsc_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/42/RingOsc_TBRingOsc_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-11-29 17:51:40.059 Z] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 945.5156 MBytes, peak memory used: 945.5156 MBytes {"jobid": "46", "hostname": "r2d2", "processid": 24431, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 42, "logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log"}
+\o [2026-11-29 17:51:40.060 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 42, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+\o [2026-11-29 17:51:41.063 Z] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "46", "history": "ExplorerRun.0", "point": 43, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "ExplorerRun.0", "logFile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log", "logFileSize": "113969", "category": "point-netlist"}
+\o [2026-11-29 17:51:41.063 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 43, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+\o [2026-11-29 17:51:41.074 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "46", "history": "ExplorerRun.0", "point": 43, "testname": "RingOsc_TBRingOsc_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var temperature = "80"
+\o Setting temp(T) = 80
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/43/RingOsc_TBRingOsc_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/43/RingOsc_TBRingOsc_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-11-29 17:51:41.501 Z] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 945.5156 MBytes, peak memory used: 945.5156 MBytes {"jobid": "46", "hostname": "r2d2", "processid": 24431, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 43, "logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log"}
+\o [2026-11-29 17:51:41.502 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 43, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+\o [2026-11-29 17:51:42.505 Z] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "46", "history": "ExplorerRun.0", "point": 44, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "ExplorerRun.0", "logFile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log", "logFileSize": "116383", "category": "point-netlist"}
+\o [2026-11-29 17:51:42.506 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 44, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+\o [2026-11-29 17:51:42.516 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "46", "history": "ExplorerRun.0", "point": 44, "testname": "RingOsc_TBRingOsc_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var VDD = "1.98"
+\o Setting var temperature = "-40"
+\o Setting temp(T) = -40
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/44/RingOsc_TBRingOsc_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/44/RingOsc_TBRingOsc_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-11-29 17:51:42.948 Z] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 945.5156 MBytes, peak memory used: 945.5156 MBytes {"jobid": "46", "hostname": "r2d2", "processid": 24431, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 44, "logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log"}
+\o [2026-11-29 17:51:42.950 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 44, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+\o [2026-11-29 17:51:43.953 Z] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "46", "history": "ExplorerRun.0", "point": 45, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "ExplorerRun.0", "logFile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log", "logFileSize": "118827", "category": "point-netlist"}
+\o [2026-11-29 17:51:43.953 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 45, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+\o [2026-11-29 17:51:43.964 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "46", "history": "ExplorerRun.0", "point": 45, "testname": "RingOsc_TBRingOsc_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var temperature = "25"
+\o Setting temp(T) = 25
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/45/RingOsc_TBRingOsc_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/45/RingOsc_TBRingOsc_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-11-29 17:51:44.372 Z] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 945.5156 MBytes, peak memory used: 945.5156 MBytes {"jobid": "46", "hostname": "r2d2", "processid": 24431, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 45, "logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log"}
+\o [2026-11-29 17:51:44.373 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 45, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+\o [2026-11-29 17:51:45.376 Z] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "46", "history": "ExplorerRun.0", "point": 46, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "ExplorerRun.0", "logFile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log", "logFileSize": "121241", "category": "point-netlist"}
+\o [2026-11-29 17:51:45.376 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 46, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+\o [2026-11-29 17:51:45.388 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "46", "history": "ExplorerRun.0", "point": 46, "testname": "RingOsc_TBRingOsc_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var temperature = "80"
+\o Setting temp(T) = 80
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/46/RingOsc_TBRingOsc_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/46/RingOsc_TBRingOsc_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-11-29 17:51:45.811 Z] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 945.5156 MBytes, peak memory used: 945.5156 MBytes {"jobid": "46", "hostname": "r2d2", "processid": 24431, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 46, "logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log"}
+\o [2026-11-29 17:51:45.812 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 46, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+\o [2026-11-29 17:51:46.815 Z] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "46", "history": "ExplorerRun.0", "point": 47, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "ExplorerRun.0", "logFile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log", "logFileSize": "123655", "category": "point-netlist"}
+\o [2026-11-29 17:51:46.815 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 47, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+\o [2026-11-29 17:51:46.823 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "46", "history": "ExplorerRun.0", "point": 47, "testname": "RingOsc_TBRingOsc_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var VDD = "1.8"
+\o Setting var temperature = "25"
+\o Setting temp(T) = 25
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/47/RingOsc_TBRingOsc_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/47/RingOsc_TBRingOsc_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-11-29 17:51:47.256 Z] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 945.5156 MBytes, peak memory used: 945.5156 MBytes {"jobid": "46", "hostname": "r2d2", "processid": 24431, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 47, "logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log"}
+\o [2026-11-29 17:51:47.256 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 47, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+\o [2026-11-29 17:51:48.259 Z] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "46", "history": "ExplorerRun.0", "point": 48, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "ExplorerRun.0", "logFile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log", "logFileSize": "126096", "category": "point-netlist"}
+\o [2026-11-29 17:51:48.259 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 48, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+\o [2026-11-29 17:51:48.267 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "46", "history": "ExplorerRun.0", "point": 48, "testname": "RingOsc_TBRingOsc_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/48/RingOsc_TBRingOsc_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/48/RingOsc_TBRingOsc_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-11-29 17:51:48.691 Z] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 947.5195 MBytes, peak memory used: 947.5195 MBytes {"jobid": "46", "hostname": "r2d2", "processid": 24431, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 48, "logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log"}
+\o [2026-11-29 17:51:48.692 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 48, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+\o [2026-11-29 17:51:49.695 Z] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "46", "history": "ExplorerRun.0", "point": 49, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "ExplorerRun.0", "logFile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log", "logFileSize": "128452", "category": "point-netlist"}
+\o [2026-11-29 17:51:49.695 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 49, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+\o [2026-11-29 17:51:49.704 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "46", "history": "ExplorerRun.0", "point": 49, "testname": "RingOsc_TBRingOsc_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/49/RingOsc_TBRingOsc_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/49/RingOsc_TBRingOsc_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-11-29 17:51:50.123 Z] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 947.5234 MBytes, peak memory used: 947.5234 MBytes {"jobid": "46", "hostname": "r2d2", "processid": 24431, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 49, "logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log"}
+\o [2026-11-29 17:51:50.124 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 49, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+\o [2026-11-29 17:51:51.126 Z] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "46", "history": "ExplorerRun.0", "point": 50, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "ExplorerRun.0", "logFile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log", "logFileSize": "130808", "category": "point-netlist"}
+\o [2026-11-29 17:51:51.126 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 50, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+\o [2026-11-29 17:51:51.135 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "46", "history": "ExplorerRun.0", "point": 50, "testname": "RingOsc_TBRingOsc_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/50/RingOsc_TBRingOsc_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/50/RingOsc_TBRingOsc_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-11-29 17:51:51.746 Z] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 947.5273 MBytes, peak memory used: 947.5273 MBytes {"jobid": "46", "hostname": "r2d2", "processid": 24431, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 50, "logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log"}
+\o [2026-11-29 17:51:51.747 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 50, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+\o [2026-11-29 17:51:52.749 Z] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "46", "history": "ExplorerRun.0", "point": 51, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "ExplorerRun.0", "logFile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log", "logFileSize": "133164", "category": "point-netlist"}
+\o [2026-11-29 17:51:52.750 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 51, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+\o [2026-11-29 17:51:52.758 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "46", "history": "ExplorerRun.0", "point": 51, "testname": "RingOsc_TBRingOsc_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/51/RingOsc_TBRingOsc_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/51/RingOsc_TBRingOsc_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-11-29 17:51:53.230 Z] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 947.5273 MBytes, peak memory used: 947.5273 MBytes {"jobid": "46", "hostname": "r2d2", "processid": 24431, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 51, "logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log"}
+\o [2026-11-29 17:51:53.231 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 51, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+\o [2026-11-29 17:51:54.234 Z] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "46", "history": "ExplorerRun.0", "point": 52, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "ExplorerRun.0", "logFile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log", "logFileSize": "135520", "category": "point-netlist"}
+\o [2026-11-29 17:51:54.234 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 52, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+\o [2026-11-29 17:51:54.244 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "46", "history": "ExplorerRun.0", "point": 52, "testname": "RingOsc_TBRingOsc_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var VDD = "1.98"
+\o Setting var temperature = "80"
+\o Setting temp(T) = 80
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/52/RingOsc_TBRingOsc_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/52/RingOsc_TBRingOsc_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-11-29 17:51:54.653 Z] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 947.5273 MBytes, peak memory used: 947.5273 MBytes {"jobid": "46", "hostname": "r2d2", "processid": 24431, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 52, "logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log"}
+\o [2026-11-29 17:51:54.654 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 52, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+\o [2026-11-29 17:51:55.656 Z] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "46", "history": "ExplorerRun.0", "point": 53, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "ExplorerRun.0", "logFile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log", "logFileSize": "137962", "category": "point-netlist"}
+\o [2026-11-29 17:51:55.656 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 53, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+\o [2026-11-29 17:51:55.664 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "46", "history": "ExplorerRun.0", "point": 53, "testname": "RingOsc_TBRingOsc_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/53/RingOsc_TBRingOsc_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/53/RingOsc_TBRingOsc_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-11-29 17:51:56.105 Z] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 947.5273 MBytes, peak memory used: 947.5273 MBytes {"jobid": "46", "hostname": "r2d2", "processid": 24431, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 53, "logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log"}
+\o [2026-11-29 17:51:56.106 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 53, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+\o [2026-11-29 17:51:57.108 Z] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "46", "history": "ExplorerRun.0", "point": 54, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "ExplorerRun.0", "logFile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log", "logFileSize": "140318", "category": "point-netlist"}
+\o [2026-11-29 17:51:57.108 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 54, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+\o [2026-11-29 17:51:57.117 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "46", "history": "ExplorerRun.0", "point": 54, "testname": "RingOsc_TBRingOsc_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/54/RingOsc_TBRingOsc_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/54/RingOsc_TBRingOsc_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-11-29 17:51:57.555 Z] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 947.5312 MBytes, peak memory used: 947.5312 MBytes {"jobid": "46", "hostname": "r2d2", "processid": 24431, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 54, "logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log"}
+\o [2026-11-29 17:51:57.555 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 54, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+\o [2026-11-29 17:51:58.558 Z] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "46", "history": "ExplorerRun.0", "point": 55, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "ExplorerRun.0", "logFile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log", "logFileSize": "142674", "category": "point-netlist"}
+\o [2026-11-29 17:51:58.558 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 55, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+\o [2026-11-29 17:51:58.568 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "46", "history": "ExplorerRun.0", "point": 55, "testname": "RingOsc_TBRingOsc_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/55/RingOsc_TBRingOsc_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/55/RingOsc_TBRingOsc_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-11-29 17:51:59.014 Z] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 947.5312 MBytes, peak memory used: 947.5312 MBytes {"jobid": "46", "hostname": "r2d2", "processid": 24431, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 55, "logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log"}
+\o [2026-11-29 17:51:59.014 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 55, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+\o [2026-11-29 17:52:00.017 Z] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "46", "history": "ExplorerRun.0", "point": 56, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "ExplorerRun.0", "logFile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log", "logFileSize": "145030", "category": "point-netlist"}
+\o [2026-11-29 17:52:00.017 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 56, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+\o [2026-11-29 17:52:00.025 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "46", "history": "ExplorerRun.0", "point": 56, "testname": "RingOsc_TBRingOsc_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/56/RingOsc_TBRingOsc_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/RingOsc_sim_post/maestro/results/maestro/ExplorerRun.0/56/RingOsc_TBRingOsc_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-11-29 17:52:00.433 Z] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 947.5312 MBytes, peak memory used: 947.5312 MBytes {"jobid": "46", "hostname": "r2d2", "processid": 24431, "history": "ExplorerRun.0", "testname": "RingOsc_TBRingOsc_1", "point": 56, "logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log"}
+\o [2026-11-29 17:52:00.433 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "46", "history": "ExplorerRun.0", "point": 56, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+\o [2026-11-29 17:57:01.630 Z] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Netlist Service process exits. {"jobid": "46", "hostname": "r2d2", "processid": 24431, "history": "ExplorerRun.0", "logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service46.log"}
+\o Simulation design variables differ from those on the cellView,
+\o they have been saved in the file "/tmp/saved-design-variables5".
+\o To save future changes, copy variables to cellView before exiting.
+\# Lic Summary:
+\# [17:57:02.122888] Cdslmd servers:53419@136.206.217.125
+\# [17:57:02.647187] Feature usage summary:
+\# Memory report: on exit            562 MB, process size 2,407 MB at UTC 2026.11.29 17:57:02.647
+\# Memory report: peak usage         570 MB, process size 2,415 MB

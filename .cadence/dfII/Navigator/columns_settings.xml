@@ -1,0 +1,12 @@
+<Columns_settings>
+ <View type="Schematic">
+  <Set name="Nets">
+   <Column name="Design Intent" visible="false"/>
+  </Set>
+ </View>
+ <View type="Layout">
+  <Set name="Nets_lay_opcExpr">
+   <Column name="XL Status" visible="true"/>
+  </Set>
+ </View>
+</Columns_settings>

@@ -1,0 +1,6 @@
+# SVDB: Port Table (ports)
+# SVDB: Layout Primary 1xBuffer
+GND 3 GND 5640 80 metal1_conn
+IN 1 IN 60 6250 metal1_conn
+VDD 2 VDD 5640 11220 metal1_conn
+OUT 5 OUT 11220 5610 metal1_conn

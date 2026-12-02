@@ -1,0 +1,32 @@
+# SVDB: Layout Netlist Names (lnn)
+# SVDB: Layout Primary RingOscTop
+% M2_M1_CDNS_795865177390 1
+% M2_M1_CDNS_795865177391 1
+% M2_M1_CDNS_795865177392 1
+% M2_M1_CDNS_795865177393 1
+% nmos1v_CDNS_795865177390 4
+1 S_source_0
+2 D_drain_1
+3 B_botTap
+% pmos1v_CDNS_795865177391 5
+1 S_source_0
+2 D_drain_1
+3 B_topTap
+% inverter 4
+1 VDD
+2 GND
+3 A
+4 OUT
+% 1xBuffer 4
+1 IN
+2 VDD
+3 GND
+4 OUT
+% RingOscTop 7
+2 S9
+4 GND
+5 osc_out
+7 S1
+9 VDD
+10 S5
+20 S10

@@ -1,0 +1,9 @@
+# SVDB: Port Table (ports)
+# SVDB: Layout Primary RingOscTop
+VDD 9 VDD 4160 65230 metal1_conn
+S1 7 S1 65220 42210 metal1_conn
+GND 4 GND 31670 150 metal1_conn
+S5 10 S5 65220 52840 metal1_conn
+S9 2 S9 65220 52060 metal1_conn
+osc_out 5 osc_out 65220 33800 metal1_conn
+S10 20 S10 65220 12430 metal1_conn

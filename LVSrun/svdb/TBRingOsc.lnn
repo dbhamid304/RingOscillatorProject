@@ -1,0 +1,27 @@
+# SVDB: Layout Netlist Names (lnn)
+# SVDB: Layout Primary TBRingOsc
+% M2_M1_CDNS_795805254680 1
+% M2_M1_CDNS_795805254681 1
+% nmos1v_CDNS_795805254680 5
+1 S_source_0
+2 D_drain_1
+3 B_botTap
+% pmos1v_CDNS_795805254681 5
+1 S_source_0
+2 D_drain_1
+3 B_topTap
+% inverter 5
+1 VDD
+2 GND
+3 A
+4 OUT
+% 1xBuffer 4
+1 IN
+2 VDD
+3 GND
+4 OUT
+% TBRingOsc 7
+1 IN
+4 gnd!
+5 vdd!
+15 OUT

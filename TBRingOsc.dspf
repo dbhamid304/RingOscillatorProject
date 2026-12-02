@@ -1,0 +1,1683 @@
+*
+*
+*
+*                       LINUX           Sun Nov 29 11:15:48 2026
+*
+*
+*
+*  PROGRAM  advgen
+*
+*  Name           : advgen - Quantus - (64-bit)
+*  Version        : 24.1.0-p089
+*  Build Date     : Wed Dec 18 09:06:09 PST 2024
+*
+*  HSPICE LIBRARY
+*
+*  OPERATING_TEMPERATURE 25
+*  QRC_TECH_DIR /eda/pdks/GPDK045/qrc/rcworst 
+*
+*
+*
+
+*
+.SUBCKT TBRingOsc net3 net15 gnd! vdd! net9 net13 net8
+*
+*
+*  caps2d version: 10
+*
+*
+*       TRANSISTOR CARDS
+*
+*
+MXI12[7:0]/XI1/MNM0	net13#2	XI12[7:0]/net2#4	gnd!#28
++ gnd!	g45n1svt	L=4.5e-08	W=1.2e-07
++ AD=1.68e-14	AS=1.68e-14	PD=5.2e-07	PS=5.2e-07
++ fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=4.14969 scb=0.000260916 scc=3.61036e-08
+MXI12[7:0]/XI0/MNM0	XI12[7:0]/net2#7	net12#4	gnd!#30
++ gnd!	g45n1svt	L=4.5e-08	W=1.2e-07
++ AD=1.68e-14	AS=1.68e-14	PD=5.2e-07	PS=5.2e-07
++ fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=4.14969 scb=0.000260916 scc=3.61036e-08
+MXI11[3:0]/XI1/MNM0	net12#7	XI11[3:0]/net2#4	gnd!#46
++ gnd!	g45n1svt	L=4.5e-08	W=1.2e-07
++ AD=1.68e-14	AS=1.68e-14	PD=5.2e-07	PS=5.2e-07
++ fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=4.14969 scb=0.000260916 scc=3.61036e-08
+MXI11[3:0]/XI0/MNM0	XI11[3:0]/net2#7	net14#4	gnd!#33
++ gnd!	g45n1svt	L=4.5e-08	W=1.2e-07
++ AD=1.68e-14	AS=1.68e-14	PD=5.2e-07	PS=5.2e-07
++ fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=4.14969 scb=0.000260916 scc=3.61036e-08
+MXI10[1:0]/XI1/MNM0	net14#7	XI10[1:0]/net2#4	gnd!#49
++ gnd!	g45n1svt	L=4.5e-08	W=1.2e-07
++ AD=1.68e-14	AS=1.68e-14	PD=5.2e-07	PS=5.2e-07
++ fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=4.14969 scb=0.000260916 scc=3.61036e-08
+MXI10[1:0]/XI0/MNM0	XI10[1:0]/net2#7	net11#4	gnd!#36
++ gnd!	g45n1svt	L=4.5e-08	W=1.2e-07
++ AD=1.68e-14	AS=1.68e-14	PD=5.2e-07	PS=5.2e-07
++ fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=4.14969 scb=0.000260916 scc=3.61036e-08
+MXI5/XI1/MNM0	net9#2	XI5/net2#4	gnd!#14	gnd!	g45n1svt
++ L=4.5e-08	W=1.2e-07
++ AD=1.68e-14	AS=1.68e-14	PD=5.2e-07	PS=5.2e-07
++ fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=4.14969 scb=0.000260916 scc=3.61036e-08
+MXI5/XI0/MNM0	XI5/net2#7	net4#8	gnd!#13	gnd!	g45n1svt
++ L=4.5e-08	W=1.2e-07
++ AD=1.68e-14	AS=1.68e-14	PD=5.2e-07	PS=5.2e-07
++ fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=4.14969 scb=0.000260916 scc=3.61036e-08
+MXI9/XI1/MNM0	net11#7	XI9/net2#4	gnd!#52	gnd!
++ g45n1svt	L=4.5e-08	W=1.2e-07
++ AD=1.68e-14	AS=1.68e-14	PD=5.2e-07	PS=5.2e-07
++ fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=4.14969 scb=0.000260916 scc=3.61036e-08
+MXI9/XI0/MNM0	XI9/net2#7	net2#8	gnd!#40	gnd!	g45n1svt
++ L=4.5e-08	W=1.2e-07
++ AD=1.68e-14	AS=1.68e-14	PD=5.2e-07	PS=5.2e-07
++ fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=4.14969 scb=0.000260916 scc=3.61036e-08
+MXI3/XI1/MNM0	net8#2	XI3/net2#4	gnd!#6	gnd!	g45n1svt
++ L=4.5e-08	W=1.2e-07
++ AD=1.68e-14	AS=1.68e-14	PD=5.2e-07	PS=5.2e-07
++ fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=4.14969 scb=0.000260916 scc=3.61036e-08
+MXI3/XI0/MNM0	XI3/net2#7	net5#8	gnd!#5	gnd!	g45n1svt
++ L=4.5e-08	W=1.2e-07
++ AD=1.68e-14	AS=1.68e-14	PD=5.2e-07	PS=5.2e-07
++ fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=4.14969 scb=0.000260916 scc=3.61036e-08
+MXI7/XI1/MNM0	net15#2	XI7/net2#4	gnd!#42	gnd!
++ g45n1svt	L=4.5e-08	W=1.2e-07
++ AD=1.68e-14	AS=1.68e-14	PD=5.2e-07	PS=5.2e-07
++ fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=4.14969 scb=0.000260916 scc=3.61036e-08
+MXI7/XI0/MNM0	XI7/net2#7	net3#4	gnd!#27	gnd!	g45n1svt
++ L=4.5e-08	W=1.2e-07
++ AD=1.68e-14	AS=1.68e-14	PD=5.2e-07	PS=5.2e-07
++ fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=4.14969 scb=0.000260916 scc=3.61036e-08
+MXI0/XI5/MNM0	XI0/net8#8	net4#4	gnd!@1	gnd!	g45n1svt
++ L=4.5e-08	W=1.2e-07
++ AD=1.68e-14	AS=1.68e-14	PD=5.2e-07	PS=5.2e-07
++ fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=4.14969 scb=0.000260916 scc=3.61036e-08
+MXI0/XI4/MNM0	net4#11	XI0/net5#4	gnd!@1#16	gnd!
++ g45n1svt	L=4.5e-08	W=1.2e-07
++ AD=1.68e-14	AS=1.68e-14	PD=5.2e-07	PS=5.2e-07
++ fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=4.14969 scb=0.000260916 scc=3.61036e-08
+MXI0/XI3/MNM0	XI0/net5#7	XI0/net4#4	gnd!@1#18	gnd!
++ g45n1svt	L=4.5e-08	W=1.2e-07
++ AD=1.68e-14	AS=1.68e-14	PD=5.2e-07	PS=5.2e-07
++ fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=4.14969 scb=0.000260916 scc=3.61036e-08
+MXI0/XI2/MNM0	XI0/net4#7	XI0/net3#4	gnd!@1#20	gnd!
++ g45n1svt	L=4.5e-08	W=1.2e-07
++ AD=1.68e-14	AS=1.68e-14	PD=5.2e-07	PS=5.2e-07
++ fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=4.14969 scb=0.000260916 scc=3.61036e-08
+MXI0/XI1/MNM0	XI0/net3#7	net5#4	gnd!@1#22	gnd!	g45n1svt
++ L=4.5e-08	W=1.2e-07
++ AD=1.68e-14	AS=1.68e-14	PD=5.2e-07	PS=5.2e-07
++ fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=4.14969 scb=0.000260916 scc=3.61036e-08
+MXI0/XI0/MNM0	net5#11	net1#4	gnd!@1#24	gnd!	g45n1svt
++ L=4.5e-08	W=1.2e-07
++ AD=1.68e-14	AS=1.68e-14	PD=5.2e-07	PS=5.2e-07
++ fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=4.14969 scb=0.000260916 scc=3.61036e-08
+MXI0/XI10/MNM0	net1#7	net2#4	gnd!@1#26	gnd!	g45n1svt
++ L=4.5e-08	W=1.2e-07
++ AD=1.68e-14	AS=1.68e-14	PD=5.2e-07	PS=5.2e-07
++ fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=4.14969 scb=0.000260916 scc=3.61036e-08
+MXI0/XI9/MNM0	net2#11	net3#8	gnd!@1#28	gnd!	g45n1svt
++ L=4.5e-08	W=1.2e-07
++ AD=1.68e-14	AS=1.68e-14	PD=5.2e-07	PS=5.2e-07
++ fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=4.14969 scb=0.000260916 scc=3.61036e-08
+MXI0/XI8/MNM0	net3#13	XI0/net11#4	gnd!@1#30	gnd!
++ g45n1svt	L=4.5e-08	W=1.2e-07
++ AD=1.68e-14	AS=1.68e-14	PD=5.2e-07	PS=5.2e-07
++ fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=4.14969 scb=0.000260916 scc=3.61036e-08
+MXI0/XI7/MNM0	XI0/net11#7	XI0/net9#4	gnd!@1#32	gnd!
++ g45n1svt	L=4.5e-08	W=1.2e-07
++ AD=1.68e-14	AS=1.68e-14	PD=5.2e-07	PS=5.2e-07
++ fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=4.14969 scb=0.000260916 scc=3.61036e-08
+MXI0/XI6/MNM0	XI0/net9#7	XI0/net8#4	gnd!@1#13	gnd!
++ g45n1svt	L=4.5e-08	W=1.2e-07
++ AD=1.68e-14	AS=1.68e-14	PD=5.2e-07	PS=5.2e-07
++ fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=4.14969 scb=0.000260916 scc=3.61036e-08
+MXI12[7:0]/XI1/MPM0	net13#3	XI12[7:0]/net2	vdd!#59	vdd!
++ g45p1svt	L=4.5e-08	W=2.4e-07
++ AD=3.36e-14	AS=3.36e-14	PD=7.6e-07	PS=7.6e-07
++ fw=2.4e-07 sa=1.4e-07 sb=1.4e-07 sca=101.688 scb=0.082094 scc=0.0121216
+MXI12[7:0]/XI0/MPM0	XI12[7:0]/net2#5	net12	vdd!#61	vdd!
++ g45p1svt	L=4.5e-08	W=2.4e-07
++ AD=3.36e-14	AS=3.36e-14	PD=7.6e-07	PS=7.6e-07
++ fw=2.4e-07 sa=1.4e-07 sb=1.4e-07 sca=101.688 scb=0.082094 scc=0.0121216
+MXI11[3:0]/XI1/MPM0	net12#5	XI11[3:0]/net2	vdd!#82	vdd!
++ g45p1svt	L=4.5e-08	W=2.4e-07
++ AD=3.36e-14	AS=3.36e-14	PD=7.6e-07	PS=7.6e-07
++ fw=2.4e-07 sa=1.4e-07 sb=1.4e-07 sca=101.688 scb=0.082094 scc=0.0121216
+MXI11[3:0]/XI0/MPM0	XI11[3:0]/net2#5	net14	vdd!#64	vdd!
++ g45p1svt	L=4.5e-08	W=2.4e-07
++ AD=3.36e-14	AS=3.36e-14	PD=7.6e-07	PS=7.6e-07
++ fw=2.4e-07 sa=1.4e-07 sb=1.4e-07 sca=101.688 scb=0.082094 scc=0.0121216
+MXI10[1:0]/XI1/MPM0	net14#5	XI10[1:0]/net2	vdd!#85	vdd!
++ g45p1svt	L=4.5e-08	W=2.4e-07
++ AD=3.36e-14	AS=3.36e-14	PD=7.6e-07	PS=7.6e-07
++ fw=2.4e-07 sa=1.4e-07 sb=1.4e-07 sca=101.688 scb=0.082094 scc=0.0121216
+MXI10[1:0]/XI0/MPM0	XI10[1:0]/net2#5	net11	vdd!#67	vdd!
++ g45p1svt	L=4.5e-08	W=2.4e-07
++ AD=3.36e-14	AS=3.36e-14	PD=7.6e-07	PS=7.6e-07
++ fw=2.4e-07 sa=1.4e-07 sb=1.4e-07 sca=101.688 scb=0.082094 scc=0.0121216
+MXI5/XI1/MPM0	net9#3	XI5/net2	vdd!#91	vdd!	g45p1svt
++ L=4.5e-08	W=2.4e-07
++ AD=3.36e-14	AS=3.36e-14	PD=7.6e-07	PS=7.6e-07
++ fw=2.4e-07 sa=1.4e-07 sb=1.4e-07 sca=101.688 scb=0.082094 scc=0.0121216
+MXI5/XI0/MPM0	XI5/net2#5	net4#5	vdd!#73	vdd!	g45p1svt
++ L=4.5e-08	W=2.4e-07
++ AD=3.36e-14	AS=3.36e-14	PD=7.6e-07	PS=7.6e-07
++ fw=2.4e-07 sa=1.4e-07 sb=1.4e-07 sca=101.688 scb=0.082094 scc=0.0121216
+MXI9/XI1/MPM0	net11#5	XI9/net2	vdd!#88	vdd!
++ g45p1svt	L=4.5e-08	W=2.4e-07
++ AD=3.36e-14	AS=3.36e-14	PD=7.6e-07	PS=7.6e-07
++ fw=2.4e-07 sa=1.4e-07 sb=1.4e-07 sca=101.688 scb=0.082094 scc=0.0121216
+MXI9/XI0/MPM0	XI9/net2#5	net2#5	vdd!#70	vdd!	g45p1svt
++ L=4.5e-08	W=2.4e-07
++ AD=3.36e-14	AS=3.36e-14	PD=7.6e-07	PS=7.6e-07
++ fw=2.4e-07 sa=1.4e-07 sb=1.4e-07 sca=101.688 scb=0.082094 scc=0.0121216
+MXI3/XI1/MPM0	net8#3	XI3/net2	vdd!#94	vdd!	g45p1svt
++ L=4.5e-08	W=2.4e-07
++ AD=3.36e-14	AS=3.36e-14	PD=7.6e-07	PS=7.6e-07
++ fw=2.4e-07 sa=1.4e-07 sb=1.4e-07 sca=101.688 scb=0.082094 scc=0.0121216
+MXI3/XI0/MPM0	XI3/net2#5	net5#5	vdd!#76	vdd!	g45p1svt
++ L=4.5e-08	W=2.4e-07
++ AD=3.36e-14	AS=3.36e-14	PD=7.6e-07	PS=7.6e-07
++ fw=2.4e-07 sa=1.4e-07 sb=1.4e-07 sca=101.688 scb=0.082094 scc=0.0121216
+MXI7/XI1/MPM0	net15#3	XI7/net2	vdd!#97	vdd!
++ g45p1svt	L=4.5e-08	W=2.4e-07
++ AD=3.36e-14	AS=3.36e-14	PD=7.6e-07	PS=7.6e-07
++ fw=2.4e-07 sa=1.4e-07 sb=1.4e-07 sca=101.688 scb=0.082094 scc=0.0121216
+MXI7/XI0/MPM0	XI7/net2#5	net3#1	vdd!#79	vdd!	g45p1svt
++ L=4.5e-08	W=2.4e-07
++ AD=3.36e-14	AS=3.36e-14	PD=7.6e-07	PS=7.6e-07
++ fw=2.4e-07 sa=1.4e-07 sb=1.4e-07 sca=101.688 scb=0.082094 scc=0.0121216
+MXI0/XI5/MPM0	XI0/net8#5	net4	vdd!#18	vdd!	g45p1svt
++ L=4.5e-08	W=2.4e-07
++ AD=3.36e-14	AS=3.36e-14	PD=7.6e-07	PS=7.6e-07
++ fw=2.4e-07 sa=1.4e-07 sb=1.4e-07 sca=101.688 scb=0.082094 scc=0.0121216
+MXI0/XI4/MPM0	net4#9	XI0/net5	vdd!#20	vdd!	g45p1svt
++ L=4.5e-08	W=2.4e-07
++ AD=3.36e-14	AS=3.36e-14	PD=7.6e-07	PS=7.6e-07
++ fw=2.4e-07 sa=1.4e-07 sb=1.4e-07 sca=101.688 scb=0.082094 scc=0.0121216
+MXI0/XI3/MPM0	XI0/net5#5	XI0/net4	vdd!#22	vdd!
++ g45p1svt	L=4.5e-08	W=2.4e-07
++ AD=3.36e-14	AS=3.36e-14	PD=7.6e-07	PS=7.6e-07
++ fw=2.4e-07 sa=1.4e-07 sb=1.4e-07 sca=101.688 scb=0.082094 scc=0.0121216
+MXI0/XI2/MPM0	XI0/net4#5	XI0/net3	vdd!#24	vdd!
++ g45p1svt	L=4.5e-08	W=2.4e-07
++ AD=3.36e-14	AS=3.36e-14	PD=7.6e-07	PS=7.6e-07
++ fw=2.4e-07 sa=1.4e-07 sb=1.4e-07 sca=101.688 scb=0.082094 scc=0.0121216
+MXI0/XI1/MPM0	XI0/net3#5	net5	vdd!#26	vdd!	g45p1svt
++ L=4.5e-08	W=2.4e-07
++ AD=3.36e-14	AS=3.36e-14	PD=7.6e-07	PS=7.6e-07
++ fw=2.4e-07 sa=1.4e-07 sb=1.4e-07 sca=101.688 scb=0.082094 scc=0.0121216
+MXI0/XI0/MPM0	net5#9	net1	vdd!#28	vdd!	g45p1svt
++ L=4.5e-08	W=2.4e-07
++ AD=3.36e-14	AS=3.36e-14	PD=7.6e-07	PS=7.6e-07
++ fw=2.4e-07 sa=1.4e-07 sb=1.4e-07 sca=101.688 scb=0.082094 scc=0.0121216
+MXI0/XI10/MPM0	net1#5	net2	vdd!#30	vdd!	g45p1svt
++ L=4.5e-08	W=2.4e-07
++ AD=3.36e-14	AS=3.36e-14	PD=7.6e-07	PS=7.6e-07
++ fw=2.4e-07 sa=1.4e-07 sb=1.4e-07 sca=101.688 scb=0.082094 scc=0.0121216
+MXI0/XI9/MPM0	net2#9	net3#5	vdd!#32	vdd!	g45p1svt
++ L=4.5e-08	W=2.4e-07
++ AD=3.36e-14	AS=3.36e-14	PD=7.6e-07	PS=7.6e-07
++ fw=2.4e-07 sa=1.4e-07 sb=1.4e-07 sca=101.688 scb=0.082094 scc=0.0121216
+MXI0/XI8/MPM0	net3#11	XI0/net11	vdd!#34	vdd!
++ g45p1svt	L=4.5e-08	W=2.4e-07
++ AD=3.36e-14	AS=3.36e-14	PD=7.6e-07	PS=7.6e-07
++ fw=2.4e-07 sa=1.4e-07 sb=1.4e-07 sca=101.688 scb=0.082094 scc=0.0121216
+MXI0/XI7/MPM0	XI0/net11#5	XI0/net9	vdd!#36	vdd!
++ g45p1svt	L=4.5e-08	W=2.4e-07
++ AD=3.36e-14	AS=3.36e-14	PD=7.6e-07	PS=7.6e-07
++ fw=2.4e-07 sa=1.4e-07 sb=1.4e-07 sca=101.688 scb=0.082094 scc=0.0121216
+MXI0/XI6/MPM0	XI0/net9#5	XI0/net8	vdd!#16	vdd!
++ g45p1svt	L=4.5e-08	W=2.4e-07
++ AD=3.36e-14	AS=3.36e-14	PD=7.6e-07	PS=7.6e-07
++ fw=2.4e-07 sa=1.4e-07 sb=1.4e-07 sca=101.688 scb=0.082094 scc=0.0121216
+*
+*
+*       RESISTOR AND CAP/DIODE CARDS
+*
+Rl1	XI0/net8	XI0/net8#2	157.521530	$poly_conn
+Rl2	XI0/net8#2	XI0/net8#3	197.450195	$poly_conn
+Rl3	XI0/net8#2	XI0/net8#4	247.521530	$poly_conn
+Rl4	XI0/net9	XI0/net9#2	157.521530	$poly_conn
+Rl5	XI0/net9#2	XI0/net9#3	197.450195	$poly_conn
+Rl6	XI0/net9#2	XI0/net9#4	247.521530	$poly_conn
+Rl7	net3#1	net3#2	157.521530	$poly_conn
+Rl8	net3#2	net3#3	197.450195	$poly_conn
+Rl9	net3#2	net3#4	247.521530	$poly_conn
+Rl10	XI0/net11	XI0/net11#2	157.521530	$poly_conn
+Rl11	XI0/net11#2	XI0/net11#3	197.450195	$poly_conn
+Rl12	XI0/net11#2	XI0/net11#4	247.521530	$poly_conn
+Rl13	net3#5	net3#6	157.521530	$poly_conn
+Rl14	net3#6	net3#7	197.450195	$poly_conn
+Rl15	net3#6	net3#8	247.521530	$poly_conn
+Rl16	XI7/net2	XI7/net2#2	157.521530	$poly_conn
+Rl17	XI7/net2#2	XI7/net2#3	197.450195	$poly_conn
+Rl18	XI7/net2#2	XI7/net2#4	247.521530	$poly_conn
+Rl19	net2	net2#2	157.521530	$poly_conn
+Rl20	net2#2	net2#3	197.450195	$poly_conn
+Rl21	net2#2	net2#4	247.521530	$poly_conn
+Rl22	net1	net1#2	157.521530	$poly_conn
+Rl23	net1#2	net1#3	197.450195	$poly_conn
+Rl24	net1#2	net1#4	247.521530	$poly_conn
+Rl25	net5	net5#2	157.521530	$poly_conn
+Rl26	net5#2	net5#3	197.450195	$poly_conn
+Rl27	net5#2	net5#4	247.521530	$poly_conn
+Rl28	net5#5	net5#6	157.521530	$poly_conn
+Rl29	net5#6	net5#7	197.450195	$poly_conn
+Rl30	net5#6	net5#8	247.521530	$poly_conn
+Rl31	net2#5	net2#6	157.521530	$poly_conn
+Rl32	net2#6	net2#7	197.450195	$poly_conn
+Rl33	net2#6	net2#8	247.521530	$poly_conn
+Rl34	XI0/net3	XI0/net3#2	157.521530	$poly_conn
+Rl35	XI0/net3#2	XI0/net3#3	197.450195	$poly_conn
+Rl36	XI0/net3#2	XI0/net3#4	247.521530	$poly_conn
+Rl37	XI3/net2	XI3/net2#2	157.521530	$poly_conn
+Rl38	XI3/net2#2	XI3/net2#3	197.450195	$poly_conn
+Rl39	XI3/net2#2	XI3/net2#4	247.521530	$poly_conn
+Rl40	XI9/net2	XI9/net2#2	157.521530	$poly_conn
+Rl41	XI9/net2#2	XI9/net2#3	197.450195	$poly_conn
+Rl42	XI9/net2#2	XI9/net2#4	247.521530	$poly_conn
+Rl43	XI0/net4	XI0/net4#2	157.521530	$poly_conn
+Rl44	XI0/net4#2	XI0/net4#3	197.450195	$poly_conn
+Rl45	XI0/net4#2	XI0/net4#4	247.521530	$poly_conn
+Rl46	XI0/net5	XI0/net5#2	157.521530	$poly_conn
+Rl47	XI0/net5#2	XI0/net5#3	197.450195	$poly_conn
+Rl48	XI0/net5#2	XI0/net5#4	247.521530	$poly_conn
+Rl49	net4	net4#2	157.521530	$poly_conn
+Rl50	net4#2	net4#3	197.450195	$poly_conn
+Rl51	net4#2	net4#4	247.521530	$poly_conn
+Rl52	net4#5	net4#6	157.521530	$poly_conn
+Rl53	net4#6	net4#7	197.450195	$poly_conn
+Rl54	net4#6	net4#8	247.521530	$poly_conn
+Rl55	net11	net11#2	157.521530	$poly_conn
+Rl56	net11#2	net11#3	197.450195	$poly_conn
+Rl57	net11#2	net11#4	247.521530	$poly_conn
+Rl58	XI5/net2	XI5/net2#2	157.521530	$poly_conn
+Rl59	XI5/net2#2	XI5/net2#3	197.450195	$poly_conn
+Rl60	XI5/net2#2	XI5/net2#4	247.521530	$poly_conn
+Rl61	XI10[1:0]/net2	XI10[1:0]/net2#2	157.521530	$poly_conn
+Rl62	XI10[1:0]/net2#2	XI10[1:0]/net2#3	197.450195
++ $poly_conn
+Rl63	XI10[1:0]/net2#2	XI10[1:0]/net2#4	247.521530
++ $poly_conn
+Rl64	net14	net14#2	157.521530	$poly_conn
+Rl65	net14#2	net14#3	197.450195	$poly_conn
+Rl66	net14#2	net14#4	247.521530	$poly_conn
+Rl67	XI11[3:0]/net2	XI11[3:0]/net2#2	157.521530	$poly_conn
+Rl68	XI11[3:0]/net2#2	XI11[3:0]/net2#3	197.450195
++ $poly_conn
+Rl69	XI11[3:0]/net2#2	XI11[3:0]/net2#4	247.521530
++ $poly_conn
+Rl70	net12	net12#2	157.521530	$poly_conn
+Rl71	net12#2	net12#3	197.450195	$poly_conn
+Rl72	net12#2	net12#4	247.521530	$poly_conn
+Rl73	XI12[7:0]/net2	XI12[7:0]/net2#2	157.521530	$poly_conn
+Rl74	XI12[7:0]/net2#2	XI12[7:0]/net2#3	197.450195
++ $poly_conn
+Rl75	XI12[7:0]/net2#2	XI12[7:0]/net2#4	247.521530
++ $poly_conn
+Rk1	vdd!#1	vdd!#2	0.580142	$metal1_conn
+Rk2	XI0/net9#5	XI0/net9#6	37.638664	$metal1_conn
+Rk3	XI0/net9#6	XI0/net9#7	90.301552	$metal1_conn
+Rk4	XI0/net9#6	XI0/net9#3	54.968472	$metal1_conn
+Rk5	XI0/net11#5	XI0/net11#6	37.638664	$metal1_conn
+Rk6	XI0/net11#6	XI0/net11#7	90.301552	$metal1_conn
+Rk7	XI0/net11#6	XI0/net11#3	54.843487	$metal1_conn
+Rk8	net3#9	net3	3.486225	$metal1_conn
+Rk9	net3	net3#3	55.739220	$metal1_conn
+Rk10	net3#11	net3#12	37.638664	$metal1_conn
+Rk11	net3#12	net3#13	90.301552	$metal1_conn
+Rk12	net3#12	net3#14	0.316491	$metal1_conn
+Rk13	net3#14	net3#15	0.546839	$metal1_conn
+Rk14	net3#14	net3#7	54.555237	$metal1_conn
+Rk15	XI7/net2#5	XI7/net2#6	37.638664	$metal1_conn
+Rk16	XI7/net2#6	XI7/net2#7	90.301552	$metal1_conn
+Rk17	XI7/net2#6	XI7/net2#3	55.559612	$metal1_conn
+Rk18	net2#9	net2#10	37.638664	$metal1_conn
+Rk19	net2#10	net2#11	90.301552	$metal1_conn
+Rk20	net2#10	net2#12	0.343515	$metal1_conn
+Rk21	net2#12	net2#13	1.216099	$metal1_conn
+Rk22	net2#12	net2#3	54.494434	$metal1_conn
+Rk23	net15	net15#1	1.185702	$metal1_conn
+Rk24	net15#1	net15#2	90.301552	$metal1_conn
+Rk25	net15#1	net15#3	37.638664	$metal1_conn
+Rk26	net1#5	net1#6	37.638664	$metal1_conn
+Rk27	net1#6	net1#7	90.301552	$metal1_conn
+Rk28	net1#6	net1#3	54.887402	$metal1_conn
+Rk29	net5#9	net5#10	37.638664	$metal1_conn
+Rk30	net5#10	net5#11	90.301552	$metal1_conn
+Rk31	net5#10	net5#12	0.394184	$metal1_conn
+Rk32	net5#12	net5#13	0.340784	$metal1_conn
+Rk33	net5#12	net5#3	54.612663	$metal1_conn
+Rk34	net5#7	net5#16	57.573631	$metal1_conn
+Rk35	net2#7	net2#16	65.171120	$metal1_conn
+Rk36	XI0/net3#5	XI0/net3#6	37.638664	$metal1_conn
+Rk37	XI0/net3#6	XI0/net3#7	90.301552	$metal1_conn
+Rk38	XI0/net3#6	XI0/net3#3	55.049541	$metal1_conn
+Rk39	XI3/net2#5	XI3/net2#6	37.638664	$metal1_conn
+Rk40	XI3/net2#6	XI3/net2#7	90.301552	$metal1_conn
+Rk41	XI3/net2#6	XI3/net2#3	55.559612	$metal1_conn
+Rk42	XI9/net2#5	XI9/net2#6	37.638664	$metal1_conn
+Rk43	XI9/net2#6	XI9/net2#7	90.301552	$metal1_conn
+Rk44	XI9/net2#6	XI9/net2#3	55.559612	$metal1_conn
+Rk45	XI0/net4#5	XI0/net4#6	37.638664	$metal1_conn
+Rk46	XI0/net4#6	XI0/net4#7	90.301552	$metal1_conn
+Rk47	XI0/net4#6	XI0/net4#3	54.941448	$metal1_conn
+Rk49	net8#1	net8#2	90.301552	$metal1_conn
+Rk50	net8#1	net8#3	37.638664	$metal1_conn
+Rk52	gnd!#2	gnd!#3	2.323511	$metal1_conn
+Rk53	gnd!#3	gnd!#4	2.570101	$metal1_conn
+Rk54	gnd!#4	gnd!#5	90.197708	$metal1_conn
+Rk55	gnd!#2	gnd!#6	90.197708	$metal1_conn
+Rk56	gnd!#3	gnd!#7	2.800548	$metal1_conn
+Rk58	XI0/net5#5	XI0/net5#6	37.638664	$metal1_conn
+Rk59	XI0/net5#6	XI0/net5#7	90.301552	$metal1_conn
+Rk60	XI0/net5#6	XI0/net5#3	54.978603	$metal1_conn
+Rk61	net4#9	net4#10	37.638664	$metal1_conn
+Rk62	net4#10	net4#11	90.301552	$metal1_conn
+Rk63	net4#10	net4#12	0.282712	$metal1_conn
+Rk64	net4#12	net4#13	0.546839	$metal1_conn
+Rk65	net4#12	net4#3	54.670090	$metal1_conn
+Rk66	net4#7	net4#16	57.184547	$metal1_conn
+Rk67	net11#5	net11#6	37.638664	$metal1_conn
+Rk68	net11#6	net11#7	90.301552	$metal1_conn
+Rk69	net11#6	net11#3	57.319519	$metal1_conn
+Rk71	vdd!#4	vdd!#5	1.362529	$metal1_conn
+Rk72	vdd!#5	vdd!#6	1.406442	$metal1_conn
+Rk73	vdd!#6	vdd!	0.752201	$metal1_conn
+Rk74	vdd!	vdd!#7	0.617084	$metal1_conn
+Rk75	vdd!#7	vdd!#8	1.477379	$metal1_conn
+Rk76	vdd!#8	vdd!#9	1.416576	$metal1_conn
+Rk77	vdd!#9	vdd!#10	1.315238	$metal1_conn
+Rk78	vdd!#10	vdd!#11	1.247679	$metal1_conn
+Rk79	vdd!#11	vdd!#12	1.281458	$metal1_conn
+Rk80	vdd!#12	vdd!#13	1.271325	$metal1_conn
+Rk81	vdd!#13	vdd!#14	0.659917	$metal1_conn
+Rk82	vdd!#14	vdd!#15	1.332548	$metal1_conn
+Rk83	vdd!#15	vdd!#16	37.436634	$metal1_conn
+Rk84	vdd!#4	vdd!#17	1.650576	$metal1_conn
+Rk85	vdd!#17	vdd!#18	37.436634	$metal1_conn
+Rk86	vdd!#5	vdd!#19	1.542482	$metal1_conn
+Rk87	vdd!#19	vdd!#20	37.436634	$metal1_conn
+Rk88	vdd!#6	vdd!#21	1.434388	$metal1_conn
+Rk89	vdd!#21	vdd!#22	37.436634	$metal1_conn
+Rk90	vdd!#7	vdd!#23	1.326294	$metal1_conn
+Rk91	vdd!#23	vdd!#24	37.436634	$metal1_conn
+Rk92	vdd!#8	vdd!#25	1.218200	$metal1_conn
+Rk93	vdd!#25	vdd!#26	37.436634	$metal1_conn
+Rk94	vdd!#9	vdd!#27	1.110106	$metal1_conn
+Rk95	vdd!#27	vdd!#28	37.436634	$metal1_conn
+Rk96	vdd!#10	vdd!#29	1.002012	$metal1_conn
+Rk97	vdd!#29	vdd!#30	37.436634	$metal1_conn
+Rk98	vdd!#11	vdd!#31	0.893918	$metal1_conn
+Rk99	vdd!#31	vdd!#32	37.436634	$metal1_conn
+Rk100	vdd!#12	vdd!#33	0.785824	$metal1_conn
+Rk101	vdd!#33	vdd!#34	37.436634	$metal1_conn
+Rk102	vdd!#13	vdd!#35	0.677729	$metal1_conn
+Rk103	vdd!#35	vdd!#36	37.436634	$metal1_conn
+Rk104	vdd!#14	vdd!#37	0.671823	$metal1_conn
+Rk117	gnd!@1#2	gnd!@1#3	1.962072	$metal1_conn
+Rk118	gnd!@1#3	gnd!@1#4	1.406442	$metal1_conn
+Rk119	gnd!@1#4	gnd!@1#5	1.369285	$metal1_conn
+Rk120	gnd!@1#5	gnd!@1#6	1.477379	$metal1_conn
+Rk121	gnd!@1#6	gnd!@1#7	1.416576	$metal1_conn
+Rk122	gnd!@1#7	gnd!@1#8	1.315238	$metal1_conn
+Rk123	gnd!@1#8	gnd!@1#9	1.247679	$metal1_conn
+Rk124	gnd!@1#9	gnd!@1#10	1.281458	$metal1_conn
+Rk125	gnd!@1#10	gnd!@1#11	1.271325	$metal1_conn
+Rk126	gnd!@1#11	gnd!@1#12	3.076792	$metal1_conn
+Rk127	gnd!@1#12	gnd!@1#13	90.197708	$metal1_conn
+Rk128	gnd!@1#2	gnd!@1	90.197708	$metal1_conn
+Rk129	gnd!@1#3	gnd!@1#15	0.699224	$metal1_conn
+Rk130	gnd!@1#15	gnd!@1#16	90.197708	$metal1_conn
+Rk131	gnd!@1#4	gnd!@1#17	0.807318	$metal1_conn
+Rk132	gnd!@1#17	gnd!@1#18	90.197708	$metal1_conn
+Rk133	gnd!@1#5	gnd!@1#19	0.915412	$metal1_conn
+Rk134	gnd!@1#19	gnd!@1#20	90.197708	$metal1_conn
+Rk135	gnd!@1#6	gnd!@1#21	1.023506	$metal1_conn
+Rk136	gnd!@1#21	gnd!@1#22	90.197708	$metal1_conn
+Rk137	gnd!@1#7	gnd!@1#23	1.131600	$metal1_conn
+Rk138	gnd!@1#23	gnd!@1#24	90.197708	$metal1_conn
+Rk139	gnd!@1#8	gnd!@1#25	1.239694	$metal1_conn
+Rk140	gnd!@1#25	gnd!@1#26	90.197708	$metal1_conn
+Rk141	gnd!@1#9	gnd!@1#27	1.347788	$metal1_conn
+Rk142	gnd!@1#27	gnd!@1#28	90.197708	$metal1_conn
+Rk143	gnd!@1#10	gnd!@1#29	1.455883	$metal1_conn
+Rk144	gnd!@1#29	gnd!@1#30	90.197708	$metal1_conn
+Rk145	gnd!@1#11	gnd!@1#31	1.563977	$metal1_conn
+Rk146	gnd!@1#31	gnd!@1#32	90.197708	$metal1_conn
+Rk157	XI0/net8#5	XI0/net8#6	37.638664	$metal1_conn
+Rk158	XI0/net8#6	XI0/net8#3	74.934593	$metal1_conn
+Rk159	XI0/net8#6	XI0/net8#8	90.301552	$metal1_conn
+Rk160	XI5/net2#5	XI5/net2#6	37.638664	$metal1_conn
+Rk161	XI5/net2#6	XI5/net2#7	90.301552	$metal1_conn
+Rk162	XI5/net2#6	XI5/net2#3	55.559612	$metal1_conn
+Rk163	XI10[1:0]/net2#5	XI10[1:0]/net2#6	37.638664
++ $metal1_conn
+Rk164	XI10[1:0]/net2#6	XI10[1:0]/net2#7	90.301552
++ $metal1_conn
+Rk165	XI10[1:0]/net2#6	XI10[1:0]/net2#3	55.559612
++ $metal1_conn
+Rk167	gnd!#10	gnd!#11	2.323511	$metal1_conn
+Rk168	gnd!#11	gnd!#12	2.570101	$metal1_conn
+Rk169	gnd!#12	gnd!#13	90.197708	$metal1_conn
+Rk170	gnd!#10	gnd!#14	90.197708	$metal1_conn
+Rk171	gnd!#11	gnd!#15	0.428611	$metal1_conn
+Rk174	net9#1	net9#2	90.301552	$metal1_conn
+Rk175	net9#1	net9#3	37.638664	$metal1_conn
+Rk176	net14#5	net14#6	37.638664	$metal1_conn
+Rk177	net14#6	net14#7	90.301552	$metal1_conn
+Rk178	net14#6	net14#3	56.407475	$metal1_conn
+Rk179	XI11[3:0]/net2#5	XI11[3:0]/net2#6	37.638664
++ $metal1_conn
+Rk180	XI11[3:0]/net2#6	XI11[3:0]/net2#7	90.301552
++ $metal1_conn
+Rk181	XI11[3:0]/net2#6	XI11[3:0]/net2#3	55.559612
++ $metal1_conn
+Rk182	net12#5	net12#6	37.638664	$metal1_conn
+Rk183	net12#6	net12#7	90.301552	$metal1_conn
+Rk184	net12#6	net12#3	56.718246	$metal1_conn
+Rk185	XI12[7:0]/net2#5	XI12[7:0]/net2#6	37.638664
++ $metal1_conn
+Rk186	XI12[7:0]/net2#6	XI12[7:0]/net2#7	90.301552
++ $metal1_conn
+Rk187	XI12[7:0]/net2#6	XI12[7:0]/net2#3	55.559612
++ $metal1_conn
+Rk189	vdd!#50	vdd!#51	2.183789	$metal1_conn
+Rk190	vdd!#51	vdd!#52	6.434566	$metal1_conn
+Rk191	vdd!#52	vdd!#53	4.804652	$metal1_conn
+Rk192	vdd!#53	vdd!#54	3.007587	$metal1_conn
+Rk193	vdd!#54	vdd!#55	5.178473	$metal1_conn
+Rk194	vdd!#55	vdd!#56	2.843311	$metal1_conn
+Rk195	vdd!#56	vdd!#57	6.637449	$metal1_conn
+Rk196	vdd!#57	vdd!#58	2.025253	$metal1_conn
+Rk197	vdd!#50	vdd!#59	37.436634	$metal1_conn
+Rk198	vdd!#51	vdd!#60	2.551985	$metal1_conn
+Rk199	vdd!#60	vdd!#61	37.436634	$metal1_conn
+Rk200	vdd!#52	vdd!#62	1.094542	$metal1_conn
+Rk201	vdd!#62	vdd!#63	2.551985	$metal1_conn
+Rk202	vdd!#63	vdd!#64	37.436634	$metal1_conn
+Rk203	vdd!#53	vdd!#65	0.878353	$metal1_conn
+Rk204	vdd!#65	vdd!#66	2.551985	$metal1_conn
+Rk205	vdd!#66	vdd!#67	37.436634	$metal1_conn
+Rk206	vdd!#54	vdd!#68	3.397796	$metal1_conn
+Rk207	vdd!#68	vdd!#69	2.551985	$metal1_conn
+Rk208	vdd!#69	vdd!#70	37.436634	$metal1_conn
+Rk209	vdd!#55	vdd!#71	3.555242	$metal1_conn
+Rk210	vdd!#71	vdd!#72	2.551985	$metal1_conn
+Rk211	vdd!#72	vdd!#73	37.436634	$metal1_conn
+Rk212	vdd!#56	vdd!#74	0.554071	$metal1_conn
+Rk213	vdd!#74	vdd!#75	2.551985	$metal1_conn
+Rk214	vdd!#75	vdd!#76	37.436634	$metal1_conn
+Rk215	vdd!#57	vdd!#77	0.192631	$metal1_conn
+Rk216	vdd!#77	vdd!#78	2.551985	$metal1_conn
+Rk217	vdd!#78	vdd!#79	37.436634	$metal1_conn
+Rk219	vdd!#62	vdd!#81	2.183789	$metal1_conn
+Rk220	vdd!#81	vdd!#82	37.436634	$metal1_conn
+Rk222	vdd!#65	vdd!#84	2.183789	$metal1_conn
+Rk223	vdd!#84	vdd!#85	37.436634	$metal1_conn
+Rk225	vdd!#68	vdd!#87	2.183789	$metal1_conn
+Rk226	vdd!#87	vdd!#88	37.436634	$metal1_conn
+Rk228	vdd!#71	vdd!#90	2.183789	$metal1_conn
+Rk229	vdd!#90	vdd!#91	37.436634	$metal1_conn
+Rk231	vdd!#74	vdd!#93	2.183789	$metal1_conn
+Rk232	vdd!#93	vdd!#94	37.436634	$metal1_conn
+Rk234	vdd!#77	vdd!#96	2.183789	$metal1_conn
+Rk235	vdd!#96	vdd!#97	37.436634	$metal1_conn
+Rk244	gnd!#18	gnd!#19	2.323511	$metal1_conn
+Rk245	gnd!#19	gnd!#20	5.495498	$metal1_conn
+Rk246	gnd!#20	gnd!#21	4.804652	$metal1_conn
+Rk247	gnd!#21	gnd!#22	3.375782	$metal1_conn
+Rk248	gnd!#22	gnd!#23	2.329745	$metal1_conn
+Rk249	gnd!#23	gnd!#24	0.247808	$metal1_conn
+Rk250	gnd!#24	gnd!#25	12.340330	$metal1_conn
+Rk251	gnd!#25	gnd!#26	2.570101	$metal1_conn
+Rk252	gnd!#26	gnd!#27	90.197708	$metal1_conn
+Rk253	gnd!#18	gnd!#28	90.197708	$metal1_conn
+Rk254	gnd!#19	gnd!#29	2.570101	$metal1_conn
+Rk255	gnd!#29	gnd!#30	90.197708	$metal1_conn
+Rk256	gnd!#20	gnd!#31	0.587851	$metal1_conn
+Rk257	gnd!#31	gnd!#32	2.570101	$metal1_conn
+Rk258	gnd!#32	gnd!#33	90.197708	$metal1_conn
+Rk259	gnd!#21	gnd!#34	0.804039	$metal1_conn
+Rk260	gnd!#34	gnd!#35	2.570101	$metal1_conn
+Rk261	gnd!#35	gnd!#36	90.197708	$metal1_conn
+Rk262	gnd!#22	gnd!#37	1.202159	$metal1_conn
+Rk263	gnd!#23	gnd!#38	1.049505	$metal1_conn
+Rk264	gnd!#38	gnd!#39	2.570101	$metal1_conn
+Rk265	gnd!#39	gnd!#40	90.197708	$metal1_conn
+Rk266	gnd!#24	gnd!	8.221452	$metal1_conn
+Rk267	gnd!#25	gnd!#41	2.323511	$metal1_conn
+Rk268	gnd!#41	gnd!#42	90.197708	$metal1_conn
+Rk271	gnd!#31	gnd!#45	2.323511	$metal1_conn
+Rk272	gnd!#45	gnd!#46	90.197708	$metal1_conn
+Rk274	gnd!#34	gnd!#48	2.323511	$metal1_conn
+Rk275	gnd!#48	gnd!#49	90.197708	$metal1_conn
+Rk277	gnd!#38	gnd!#51	2.323511	$metal1_conn
+Rk278	gnd!#51	gnd!#52	90.197708	$metal1_conn
+Rk285	net13#1	net13#2	90.301552	$metal1_conn
+Rk286	net13#1	net13#3	37.638664	$metal1_conn
+Rj1	vdd!#37	vdd!#1	3.375881	$metal2_conn
+Rj2	vdd!#58	vdd!#2	1.648215	$metal2_conn
+Rj3	net3#15	net3#9	2.764678	$metal2_conn
+Rj4	net2#13	net2#16	2.156193	$metal2_conn
+Rj5	net5#13	net5#16	2.656021	$metal2_conn
+Rj6	net4#13	net4#16	1.955175	$metal2_conn
+Rj7	gnd!#15	gnd!#59	3.632817	$metal2_conn
+Rj8	gnd!#59	gnd!#37	3.882825	$metal2_conn
+Rj9	gnd!#59	gnd!#7	1.041412	$metal2_conn
+*
+*       CAPACITOR CARDS
+*
+*
+C1	vdd!#82	XI11[3:0]/net2	4.75079e-18
+C2	vdd!#94	XI3/net2#2	2.25894e-18
+C3	vdd!#79	net3#2	2.25894e-18
+C4	net14#7	XI10[1:0]/net2#4	6.36378e-18
+C5	gnd!#40	XI9/net2#7	1.7551e-17
+C6	vdd!#32	net2#9	2.87836e-17
+C7	XI0/net3#5	net5#2	1.73559e-18
+C8	vdd!#56	gnd!@1#4	4.59629e-17
+C9	vdd!#28	net1	4.18637e-18
+C10	net12#5	XI11[3:0]/net2	7.8692e-18
+C11	vdd!#12	XI0/net11	1.63376e-18
+C12	gnd!#6	vdd!#94	1.17483e-18
+C13	gnd!#14	XI5/net2#2	2.66869e-18
+C14	gnd!#52	XI9/net2#2	2.66869e-18
+C15	net11#6	XI9/net2#4	2.79387e-18
+C16	net3#11	XI0/net11#2	1.73559e-18
+C17	vdd!#94	net8#3	2.87836e-17
+C18	vdd!#26	XI0/net3#5	2.87836e-17
+C19	gnd!#28	XI12[7:0]/net2#2	2.66869e-18
+C20	XI9/net2#6	net2#8	2.79387e-18
+C21	gnd!#52	net11#7	1.7551e-17
+C22	net5#9	net1	7.84098e-18
+C23	net11#5	XI9/net2#2	1.73559e-18
+C24	vdd!#2	gnd!@1#11	5.115e-18
+C25	gnd!@1#18	XI0/net4#2	2.86495e-18
+C26	gnd!#27	net3#2	2.66869e-18
+C27	vdd!#61	net12	4.75079e-18
+C28	vdd!#73	net4#6	2.25894e-18
+C29	gnd!@1#24	net5#11	1.7551e-17
+C30	net2#3	net2#2	4.44229e-18
+C31	gnd!#27	net3#4	4.17666e-18
+C32	vdd!#37	XI0/net9#3	2.19109e-18
+C33	vdd!#82	net12#5	2.87836e-17
+C34	net5#13	net1#4	3.52268e-18
+C35	XI12[7:0]/net2#5	net12	7.8692e-18
+C36	XI0/net4#6	XI0/net3#4	2.79387e-18
+C37	XI7/net2#7	net3#4	6.36378e-18
+C38	net3#3	XI7/net2#6	9.04026e-18
+C39	gnd!@1#20	XI0/net3#4	4.17666e-18
+C40	gnd!#33	net14#4	4.17666e-18
+C41	vdd!#26	net5	4.18637e-18
+C42	vdd!#54	gnd!#7	1.02399e-16
+C43	vdd!#55	gnd!@1#4	8.3785e-17
+C44	XI11[3:0]/net2#7	net14#4	6.36378e-18
+C45	XI0/net4#7	XI0/net3#4	6.36378e-18
+C46	XI10[1:0]/net2#5	net11#2	1.73559e-18
+C47	gnd!#5	net5#6	2.66869e-18
+C48	vdd!#59	XI12[7:0]/net2	4.75079e-18
+C49	net8#1	XI3/net2#4	2.79387e-18
+C50	gnd!#52	vdd!#88	1.17483e-18
+C51	XI0/net3#5	net5	7.84098e-18
+C52	vdd!#73	XI5/net2#5	2.87836e-17
+C53	net13#3	XI12[7:0]/net2	7.8692e-18
+C54	vdd!#1	gnd!@1#11	4.69422e-17
+C55	vdd!#74	vdd!#56	6.3987e-17
+C56	gnd!#28	vdd!#59	1.17483e-18
+C57	gnd!@1	XI0/net8#8	1.7551e-17
+C58	vdd!#37	XI0/net9#2	9.54309e-19
+C59	gnd!#14	net9#2	1.7551e-17
+C60	vdd!#88	net11#5	2.87836e-17
+C61	XI9/net2#3	net11#6	9.04026e-18
+C62	gnd!#5	vdd!#76	1.17483e-18
+C63	vdd!#82	XI11[3:0]/net2#2	2.25894e-18
+C64	net4#10	XI0/net5#2	9.26849e-18
+C65	XI0/net8#3	XI0/net9#6	9.04026e-18
+C66	net4#16	vdd!#55	9.56506e-17
+C67	XI7/net2#3	net15#1	9.04026e-18
+C68	XI0/net9#3	XI0/net11#6	9.04026e-18
+C69	XI0/net4#6	XI0/net3#2	9.5763e-18
+C70	vdd!#76	net5#5	4.75079e-18
+C71	XI3/net2#6	net5#6	9.7806e-18
+C72	net3#7	net2#10	9.04026e-18
+C73	net4#7	net4#6	4.46753e-18
+C74	gnd!#46	XI11[3:0]/net2#4	4.17666e-18
+C75	gnd!@1#30	XI0/net11#4	4.03303e-18
+C76	vdd!#88	XI9/net2#2	2.25894e-18
+C77	net5#3	XI0/net3#6	9.04026e-18
+C78	gnd!#49	XI10[1:0]/net2#2	2.66869e-18
+C79	vdd!#76	net5#6	2.25894e-18
+C80	vdd!#55	gnd!@1#3	1.52916e-16
+C81	gnd!#15	vdd!#65	2.52309e-17
+C82	gnd!#27	XI7/net2#7	1.7551e-17
+C83	net12#7	XI11[3:0]/net2#4	6.36378e-18
+C84	gnd!#6	XI3/net2#4	4.17666e-18
+C85	vdd!#36	XI0/net11#5	2.87836e-17
+C86	vdd!#32	net3#6	2.25894e-18
+C87	XI0/net5#6	XI0/net4#4	2.79387e-18
+C88	net3#13	XI0/net11#4	5.57369e-18
+C89	XI3/net2#5	net5#5	7.8692e-18
+C90	gnd!@1#28	net3#6	2.96308e-18
+C91	XI0/net11#6	XI0/net9#2	9.57647e-18
+C92	XI12[7:0]/net2#5	net12#2	1.73559e-18
+C93	gnd!@1#16	net4#13	1.78595e-18
+C94	net5#7	XI3/net2#6	9.04026e-18
+C95	net2#3	net1#6	9.04026e-18
+C96	net15#3	XI7/net2#2	1.76381e-18
+C97	net3#14	XI0/net11#2	5.33622e-19
+C98	vdd!#70	net2#5	4.75079e-18
+C99	vdd!#67	XI10[1:0]/net2#5	2.87836e-17
+C100	vdd!#22	XI0/net4#2	2.25894e-18
+C101	XI9/net2#5	net2#6	1.73559e-18
+C102	gnd!#33	net14#2	2.66869e-18
+C103	net4#12	XI0/net5#4	2.73463e-18
+C104	XI0/net11#3	net3#12	9.04026e-18
+C105	net8#2	XI3/net2#4	6.36378e-18
+C106	gnd!@1	net4#2	2.66869e-18
+C107	net4#10	net4#12	7.29942e-18
+C108	net1#3	net5#10	9.04026e-18
+C109	net4#11	net4#13	6.06716e-18
+C110	net2#7	XI9/net2#6	9.04026e-18
+C111	vdd!#37	XI0/net11#6	1.68567e-18
+C112	vdd!#67	net11#2	2.25894e-18
+C113	net4#10	XI0/net5#4	2.41532e-18
+C114	gnd!#40	vdd!#70	1.17483e-18
+C115	XI0/net9#5	XI0/net8#2	1.73559e-18
+C116	vdd!#61	XI12[7:0]/net2#5	2.87836e-17
+C117	net4#16	gnd!@1#3	1.93516e-17
+C118	gnd!#40	net2#6	2.66869e-18
+C119	XI9/net2#5	net2#5	7.8692e-18
+C120	XI0/net3#3	XI0/net4#6	9.04026e-18
+C121	net4#9	XI0/net5#2	1.73559e-18
+C122	gnd!#52	XI9/net2#4	4.17666e-18
+C123	net3#14	net3#7	1.66614e-18
+C124	gnd!#30	net12#4	4.17666e-18
+C125	vdd!#97	net15#3	2.87836e-17
+C126	net9#1	XI5/net2#2	9.75238e-18
+C127	gnd!@1#20	XI0/net3#2	2.96308e-18
+C128	net5#12	net5#3	1.50302e-18
+C129	XI12[7:0]/net2#7	net12#4	6.36378e-18
+C130	vdd!#91	XI5/net2#2	2.25894e-18
+C131	XI3/net2#3	net8#1	9.04026e-18
+C132	gnd!#30	XI12[7:0]/net2#7	1.7551e-17
+C133	gnd!#49	net14#7	1.7551e-17
+C134	vdd!#37	XI0/net9#6	3.14118e-17
+C135	gnd!@1#28	net3#8	4.04677e-18
+C136	net2#10	net3#6	9.21245e-18
+C137	net3#3	net3#2	4.46753e-18
+C138	net1#6	net2#2	9.60452e-18
+C139	vdd!#24	XI0/net3	4.18637e-18
+C140	net11#7	XI9/net2#4	6.36378e-18
+C141	net2#11	net3#8	5.52489e-18
+C142	vdd!#76	XI3/net2#5	2.87836e-17
+C143	gnd!#42	net15#2	1.7551e-17
+C144	XI0/net4#5	XI0/net3	7.84098e-18
+C145	gnd!@1#3	net4#13	8.32896e-18
+C146	net14#5	XI10[1:0]/net2#2	1.73559e-18
+C147	gnd!@1#24	net5#13	1.98403e-18
+C148	net4#13	XI0/net5#4	2.46452e-18
+C149	XI0/net4#3	XI0/net5#6	9.04026e-18
+C150	vdd!#37	XI0/net9#7	5.42642e-18
+C151	net4#11	net4#12	8.8627e-18
+C152	gnd!#28	XI12[7:0]/net2#4	4.17666e-18
+C153	gnd!@1#26	net2#2	2.96308e-18
+C154	vdd!#70	net2#6	2.25894e-18
+C155	vdd!#57	net3#9	1.31074e-16
+C156	net13#2	XI12[7:0]/net2#4	6.36378e-18
+C157	net5#11	net5#13	1.06071e-17
+C158	net3#9	gnd!@1#11	2.04704e-17
+C159	XI0/net5#3	net4#10	9.04026e-18
+C160	net13#1	XI12[7:0]/net2#4	2.79387e-18
+C161	net2#16	net5#7	1.76716e-17
+C162	vdd!#94	XI3/net2	4.75079e-18
+C163	vdd!#30	net2#2	2.25894e-18
+C164	vdd!#59	XI12[7:0]/net2#2	2.25894e-18
+C165	XI12[7:0]/net2#6	net12#2	9.7806e-18
+C166	gnd!#15	vdd!#53	8.09645e-17
+C167	gnd!#13	vdd!#73	1.17483e-18
+C168	vdd!#24	XI0/net3#2	2.25894e-18
+C169	net4#3	XI0/net8#6	9.04026e-18
+C170	gnd!@1#18	XI0/net4#4	4.17666e-18
+C171	net3#9	gnd!@1#10	6.96441e-17
+C172	net8#3	XI3/net2	7.8692e-18
+C173	gnd!@1#13	XI0/net9#7	1.7551e-17
+C174	net5#9	net1#2	1.73559e-18
+C175	vdd!#36	XI0/net9#2	2.32339e-18
+C176	gnd!#42	XI7/net2#4	4.17666e-18
+C177	gnd!@1#22	XI0/net3#7	1.7551e-17
+C178	XI0/net5#7	XI0/net4#4	6.36378e-18
+C179	gnd!#33	vdd!#64	1.17483e-18
+C180	net5#13	gnd!@1#22	3.35213e-18
+C181	gnd!#30	net12#2	2.66869e-18
+C182	vdd!#59	net13#3	2.87836e-17
+C183	vdd!#88	XI9/net2	4.75079e-18
+C184	net4#12	net4#3	1.30851e-18
+C185	net3#12	XI0/net11#2	9.26849e-18
+C186	XI7/net2#5	net3#2	1.73559e-18
+C187	net15#2	XI7/net2#4	6.36378e-18
+C188	net3#9	gnd!@1#9	6.16902e-18
+C189	net11#6	XI9/net2#2	9.7806e-18
+C190	vdd!#37	XI0/net11#7	7.73456e-19
+C191	net5#3	net5#2	4.46753e-18
+C192	vdd!#22	XI0/net5#5	2.87836e-17
+C193	vdd!#70	XI9/net2#5	2.87836e-17
+C194	vdd!#18	net4#2	2.25894e-18
+C195	XI11[3:0]/net2#6	net14#2	9.7806e-18
+C196	XI10[1:0]/net2#6	net11#2	9.7806e-18
+C197	net4#7	XI5/net2#6	9.04026e-18
+C198	vdd!#16	XI0/net8	4.69554e-18
+C199	net2#11	net2#12	1.23112e-17
+C200	net5#13	XI0/net3#7	5.17309e-19
+C201	vdd!#37	XI0/net8	5.06231e-18
+C202	vdd!#79	XI7/net2#5	2.87836e-17
+C203	net11#5	XI9/net2	7.8692e-18
+C204	gnd!@1#20	XI0/net4#7	1.7551e-17
+C205	XI0/net9#5	XI0/net8	7.69434e-18
+C206	vdd!#57	gnd!@1#9	7.45953e-17
+C207	vdd!#85	XI10[1:0]/net2#2	2.25894e-18
+C208	XI5/net2#3	net9#1	9.04026e-18
+C209	gnd!@1#32	XI0/net9#2	2.66869e-18
+C210	gnd!#36	vdd!#67	1.17483e-18
+C211	XI0/net8#6	net4#2	9.7874e-18
+C212	net3#12	net3#14	6.49315e-18
+C213	gnd!@1#18	XI0/net5#7	1.7551e-17
+C214	vdd!#37	XI0/net9	1.11684e-18
+C215	net3#15	gnd!@1#10	8.83407e-18
+C216	net11#3	XI10[1:0]/net2#6	9.04026e-18
+C217	gnd!@1#16	XI0/net5#4	4.01584e-18
+C218	gnd!#13	XI5/net2#7	1.7551e-17
+C219	net3#15	gnd!@1#9	4.81991e-18
+C220	vdd!#22	XI0/net4	4.18637e-18
+C221	net4#11	XI0/net5#4	5.57369e-18
+C222	XI0/net9#5	vdd!#37	1.64726e-17
+C223	gnd!@1#22	net5#2	2.96308e-18
+C224	vdd!#91	net9#3	2.87836e-17
+C225	vdd!#64	net14#2	2.25894e-18
+C226	vdd!#30	net1#5	2.87836e-17
+C227	gnd!@1#26	net2#4	4.17666e-18
+C228	vdd!#36	XI0/net9	4.18637e-18
+C229	XI0/net5#5	XI0/net4	7.84098e-18
+C230	XI10[1:0]/net2#3	net14#6	9.04026e-18
+C231	net1#7	net2#4	6.36378e-18
+C232	net2#16	vdd!#57	3.04022e-16
+C233	XI0/net11#5	XI0/net9	7.84098e-18
+C234	XI0/net8#6	net4#4	2.79387e-18
+C235	net3#13	net3#14	7.88332e-18
+C236	vdd!#57	gnd!@1#8	7.57225e-17
+C237	vdd!	XI0/net8#6	7.20964e-17
+C238	gnd!@1#30	net3#13	1.7551e-17
+C239	gnd!#28	net13#2	1.7551e-17
+C240	net12#5	XI11[3:0]/net2#2	1.73559e-18
+C241	vdd!#20	XI0/net5	4.18637e-18
+C242	vdd!#26	net5#2	2.25894e-18
+C243	net15#1	XI7/net2#2	9.75238e-18
+C244	net14#3	XI11[3:0]/net2#6	9.04026e-18
+C245	net5#12	net1#2	4.90906e-19
+C246	vdd!#34	XI0/net11#2	2.35561e-18
+C247	net2#16	gnd!@1#9	2.10587e-17
+C248	net4#9	XI0/net5	7.84098e-18
+C249	gnd!@1	net4#4	4.17666e-18
+C250	vdd!#37	XI0/net11#5	1.17384e-18
+C251	vdd!#79	net3#1	4.75079e-18
+C252	net13#1	XI12[7:0]/net2#2	9.75238e-18
+C253	XI5/net2#6	net4#8	2.79387e-18
+C254	XI0/net8#8	net4#4	6.33556e-18
+C255	net2#9	net3#6	1.73559e-18
+C256	vdd!#85	net14#5	2.87836e-17
+C257	gnd!@1#30	XI0/net11#2	2.66869e-18
+C258	net5#7	net5#6	4.46753e-18
+C259	gnd!@1#16	XI0/net5#2	2.86495e-18
+C260	XI11[3:0]/net2#3	net12#6	9.04026e-18
+C261	XI7/net2#5	net3#1	7.8692e-18
+C262	gnd!@1#24	net1#4	4.07203e-18
+C263	vdd!#18	net4	4.75079e-18
+C264	net8#3	XI3/net2#2	1.76381e-18
+C265	XI0/net5#5	XI0/net4#2	1.73559e-18
+C266	XI0/net5#6	XI0/net4#2	9.5763e-18
+C267	vdd!#57	gnd!@1#7	8.21006e-18
+C268	vdd!#20	net4#9	2.87836e-17
+C269	gnd!#46	vdd!#82	1.17483e-18
+C270	net5#11	net1#4	5.96874e-18
+C271	net8#1	XI3/net2#2	9.75238e-18
+C272	XI0/net8#5	net4	7.84098e-18
+C273	XI9/net2#6	net2#6	9.7806e-18
+C274	XI0/net3#6	net5#2	9.5763e-18
+C275	gnd!#36	XI10[1:0]/net2#7	1.7551e-17
+C276	XI10[1:0]/net2#6	net11#4	2.79387e-18
+C277	net3#7	net3#6	4.44229e-18
+C278	gnd!@1#9	net2#13	2.29433e-17
+C279	net9#1	XI5/net2#4	2.79387e-18
+C280	net12#3	XI12[7:0]/net2#6	9.04026e-18
+C281	gnd!@1#26	net1#7	1.7551e-17
+C282	gnd!#21	gnd!#34	4.14399e-17
+C283	XI0/net9#6	XI0/net8#2	9.60452e-18
+C284	gnd!#33	XI11[3:0]/net2#7	1.7551e-17
+C285	vdd!#34	XI0/net11	4.18637e-18
+C286	gnd!#13	net4#8	4.17666e-18
+C287	XI5/net2#5	net4#6	1.73559e-18
+C288	net5#11	net5#12	1.27074e-18
+C289	vdd!#73	net4#5	4.75079e-18
+C290	vdd!#8	XI0/net8#6	6.85082e-17
+C291	net2#13	gnd!@1#8	7.01865e-18
+C292	net3#11	XI0/net11	7.84098e-18
+C293	net15	vdd!#55	4.80343e-18
+C294	vdd!#68	gnd!#3	6.01178e-17
+C295	XI5/net2#7	net4#8	6.36378e-18
+C296	XI5/net2#5	net4#5	7.8692e-18
+C297	vdd!#56	gnd!@1#7	7.71275e-17
+C298	vdd!#34	net3#11	2.87836e-17
+C299	vdd!#58	net3#9	7.98162e-17
+C300	vdd!#67	net11	4.75079e-18
+C301	vdd!#24	XI0/net4#5	2.87836e-17
+C302	gnd!@1#22	net5#4	4.17666e-18
+C303	net14#6	XI10[1:0]/net2#4	2.79387e-18
+C304	vdd!#16	vdd!	1.01129e-17
+C305	net5#16	vdd!#56	5.61137e-17
+C306	XI0/net9#5	vdd!	1.70612e-18
+C307	vdd!#61	net12#2	2.25894e-18
+C308	gnd!@1#30	net3#15	1.61737e-18
+C309	XI0/net11#5	vdd!	1.05637e-17
+C310	gnd!@1#3	XI0/net5#4	1.55333e-18
+C311	vdd!#79	vdd!	1.00033e-17
+C312	gnd!#36	net11#4	4.17666e-18
+C313	XI7/net2#5	vdd!	1.06799e-17
+C314	vdd!#37	XI0/net9#4	1.91083e-18
+C315	XI0/net3#7	net5#4	5.68648e-18
+C316	net3#11	vdd!	1.05646e-17
+C317	XI7/net2#6	net3#4	2.79387e-18
+C318	gnd!#42	XI7/net2#2	2.66869e-18
+C319	vdd!#32	net3#5	4.18637e-18
+C320	net2#9	vdd!	1.05615e-17
+C321	vdd!#28	net5#9	2.87836e-17
+C322	gnd!#37	net11#6	2.95897e-17
+C323	net15#3	vdd!	1.04096e-17
+C324	net1#5	vdd!	1.05676e-17
+C325	XI10[1:0]/net2#5	net11	7.8692e-18
+C326	vdd!#97	XI7/net2#2	2.25894e-18
+C327	net5#9	vdd!	1.05754e-17
+C328	net2#12	gnd!@1#26	3.98139e-18
+C329	XI0/net3#5	vdd!	1.05795e-17
+C330	vdd!#7	XI0/net8#6	1.14959e-16
+C331	vdd!#76	vdd!	1.00198e-17
+C332	XI0/net9#6	XI0/net8#4	2.79387e-18
+C333	net3#13	net3#15	5.4291e-18
+C334	XI3/net2#5	vdd!	1.04096e-17
+C335	XI9/net2#5	vdd!	1.04096e-17
+C336	gnd!@1#32	XI0/net11#7	1.7551e-17
+C337	net2#9	net3#5	7.84098e-18
+C338	net2#10	net2#12	5.95677e-18
+C339	XI0/net4#5	vdd!	1.05719e-17
+C340	net5#10	net1#2	9.4224e-18
+C341	net8#3	vdd!	1.04096e-17
+C342	net11#5	vdd!	1.04096e-17
+C343	gnd!@1#16	net4#11	1.7551e-17
+C344	net1#5	net2#2	1.73559e-18
+C345	XI10[1:0]/net2#7	net11#4	6.36378e-18
+C346	gnd!@1#13	XI0/net8#4	4.17666e-18
+C347	XI0/net5#5	vdd!	1.05747e-17
+C348	net2#7	net2#6	4.46753e-18
+C349	net5#16	gnd!@1#7	2.71477e-17
+C350	net4#9	vdd!	1.05714e-17
+C351	XI11[3:0]/net2#6	net14#4	2.79387e-18
+C352	XI12[7:0]/net2#3	net13#1	9.04026e-18
+C353	XI0/net11#6	XI0/net9#4	2.79387e-18
+C354	XI0/net8#5	vdd!	1.04399e-17
+C355	gnd!#46	XI11[3:0]/net2#2	2.66869e-18
+C356	vdd!#73	vdd!	1.00049e-17
+C357	gnd!#13	net4#6	2.66869e-18
+C358	XI0/net4#5	XI0/net3#2	1.73559e-18
+C359	net13#3	XI12[7:0]/net2#2	1.76381e-18
+C360	XI5/net2#5	vdd!	1.04096e-17
+C361	gnd!#59	vdd!#54	8.09884e-17
+C362	vdd!#20	XI0/net5#2	2.25894e-18
+C363	vdd!#14	XI0/net8#3	1.01355e-16
+C364	vdd!#91	XI5/net2	4.75079e-18
+C365	vdd!#56	gnd!@1#6	9.40878e-17
+C366	gnd!#5	XI3/net2#7	1.7551e-17
+C367	XI3/net2#5	net5#6	1.73559e-18
+C368	XI10[1:0]/net2#5	vdd!	1.04096e-17
+C369	net3	gnd!@1#11	1.61158e-17
+C370	XI0/net9#7	XI0/net8#4	6.36378e-18
+C371	net9#3	vdd!	1.04096e-17
+C372	net14#5	vdd!	1.04096e-17
+C373	XI0/net11#5	XI0/net9#2	1.73559e-18
+C374	XI11[3:0]/net2#5	vdd!	1.04096e-17
+C375	net12#5	vdd!	1.04096e-17
+C376	net5#16	gnd!@1#6	4.97966e-18
+C377	vdd!#77	vdd!#57	1.18363e-16
+C378	vdd!#13	XI0/net9	1.97144e-18
+C379	XI12[7:0]/net2#5	vdd!	1.04096e-17
+C380	net3#15	gnd!@1#28	3.61312e-18
+C381	net13#3	vdd!	1.04096e-17
+C382	vdd!#13	XI0/net8#3	1.0188e-16
+C383	net9#3	XI5/net2	7.8692e-18
+C384	vdd!#68	gnd!#7	5.35786e-18
+C385	net2#12	net3#8	4.96202e-18
+C386	XI7/net2#6	net3#2	9.7806e-18
+C387	vdd!#97	XI7/net2	4.75079e-18
+C388	gnd!#6	XI3/net2#2	2.66869e-18
+C389	gnd!#5	net5#8	4.17666e-18
+C390	gnd!#6	net8#2	1.7551e-17
+C391	vdd!#18	XI0/net8#5	2.87836e-17
+C392	vdd!#85	XI10[1:0]/net2	4.75079e-18
+C393	XI0/net8#5	net4#2	1.73559e-18
+C394	net2#10	net3#8	2.41532e-18
+C395	vdd!#64	XI11[3:0]/net2#5	2.87836e-17
+C396	vdd!#12	XI0/net8#3	1.36025e-16
+C397	vdd!#6	XI0/net8#6	1.18453e-16
+C398	net12#6	XI11[3:0]/net2#4	2.79387e-18
+C399	net3#14	XI0/net11#4	2.69332e-18
+C400	net15#3	XI7/net2	7.8692e-18
+C401	net3#15	XI0/net11#4	2.396e-18
+C402	net15#1	XI7/net2#4	2.79387e-18
+C403	gnd!#14	XI5/net2#4	4.17666e-18
+C404	gnd!#30	vdd!#61	1.17483e-18
+C405	net3#12	XI0/net11#4	2.41532e-18
+C406	XI3/net2#7	net5#8	6.36378e-18
+C407	net5#13	gnd!@1#7	5.37186e-18
+C408	net14#5	XI10[1:0]/net2	7.8692e-18
+C409	vdd!#11	XI0/net8#3	1.34828e-16
+C410	gnd!#42	vdd!#97	1.17483e-18
+C411	vdd!#16	XI0/net9#5	2.87836e-17
+C412	gnd!#14	vdd!#91	1.17483e-18
+C413	net12#6	XI11[3:0]/net2#2	9.7806e-18
+C414	vdd!#56	gnd!@1#5	1.08841e-16
+C415	net9#2	XI5/net2#4	6.36378e-18
+C416	net5#13	gnd!@1#6	2.73287e-18
+C417	vdd!#10	XI0/net8#3	1.3677e-16
+C418	net4#12	XI0/net5#2	5.41841e-19
+C419	vdd!#13	XI0/net9#3	1.09296e-18
+C420	XI0/net8	vdd!	1.22844e-17
+C421	vdd!#77	vdd!#58	2.51886e-17
+C422	XI0/net9	vdd!	1.08677e-17
+C423	net3#1	vdd!	1.31311e-17
+C424	gnd!#27	vdd!#79	1.17483e-18
+C425	net9#3	XI5/net2#2	1.76381e-18
+C426	XI0/net11	vdd!	1.10809e-17
+C427	gnd!@1#32	XI0/net9#4	4.17666e-18
+C428	net3#5	vdd!	1.10809e-17
+C429	vdd!#30	net2	4.17453e-18
+C430	gnd!@1#24	net1#2	2.96308e-18
+C431	net2#16	net5#16	3.88851e-17
+C432	XI7/net2	vdd!	1.31311e-17
+C433	net2	vdd!	1.10809e-17
+C434	vdd!#2	net3	2.07562e-17
+C435	net1#6	net2#4	2.79387e-18
+C436	net1	vdd!	1.10809e-17
+C437	gnd!#40	net2#8	4.17666e-18
+C438	vdd!#58	net3	6.39442e-17
+C439	net5	vdd!	1.10809e-17
+C440	net5#5	vdd!	1.31311e-17
+C441	XI12[7:0]/net2#6	net12#4	2.79387e-18
+C442	vdd!#64	net14	4.75079e-18
+C443	net2#5	vdd!	1.31311e-17
+C444	XI0/net3	vdd!	1.10809e-17
+C445	XI3/net2	vdd!	1.31311e-17
+C446	gnd!@1#28	net2#11	1.7551e-17
+C447	XI9/net2	vdd!	1.31311e-17
+C448	XI0/net4	vdd!	1.10809e-17
+C449	XI0/net5	vdd!	1.10809e-17
+C450	net4	vdd!	1.3106e-17
+C451	net4#5	vdd!	1.31311e-17
+C452	net11	vdd!	1.31311e-17
+C453	vdd!#9	XI0/net8#3	1.48424e-16
+C454	XI5/net2	vdd!	1.31311e-17
+C455	XI0/net11#7	XI0/net9#4	6.36378e-18
+C456	XI10[1:0]/net2	vdd!	1.31311e-17
+C457	net5#12	net1#4	1.17818e-18
+C458	XI11[3:0]/net2#5	net14#2	1.73559e-18
+C459	XI0/net3#6	net5#4	2.79387e-18
+C460	net14	vdd!	1.31311e-17
+C461	XI11[3:0]/net2	vdd!	1.31311e-17
+C462	XI11[3:0]/net2#5	net14	7.8692e-18
+C463	net12	vdd!	1.31311e-17
+C464	net1#5	net2	7.84098e-18
+C465	gnd!#49	XI10[1:0]/net2#4	4.17666e-18
+C466	XI12[7:0]/net2	vdd!	1.31311e-17
+C467	XI5/net2#6	net4#6	9.7806e-18
+C468	net14#6	XI10[1:0]/net2#2	9.7806e-18
+C469	vdd!#5	XI0/net8#6	1.50442e-16
+C470	vdd!#53	gnd!#11	4.63235e-17
+C471	net5#10	net5#12	5.13183e-18
+C472	net5#10	net1#4	2.6046e-18
+C473	net4#3	net4#2	4.46753e-18
+C474	vdd!#8	XI0/net8#3	8.84732e-17
+C475	vdd!#28	net1#2	2.25894e-18
+C476	gnd!#20	gnd!#31	6.06084e-17
+C477	gnd!#36	net11#2	2.66869e-18
+C478	XI9/net2#7	net2#8	6.36378e-18
+C479	net2#12	net2#4	3.44835e-18
+C480	gnd!#46	net12#7	1.7551e-17
+C481	XI3/net2#6	net5#8	2.79387e-18
+C482	vdd!#55	net4#7	2.12899e-17
+C483	gnd!#49	vdd!#85	1.17483e-18
+C484	gnd!#51	XI9/net2#4	7.40817e-18
+C485	XI9/net2#5	vdd!#69	1.09678e-17
+C486	gnd!@1#15	XI0/net5#4	7.26987e-18
+C487	gnd!@1#17	XI0/net5#6	1.72338e-18
+C488	gnd!@1#19	XI0/net4#7	1.12031e-17
+C489	vdd!#50	vdd!	2.86668e-17
+C490	vdd!#84	XI10[1:0]/net2#2	1.44872e-18
+C491	gnd!#2	net8#2	1.12031e-17
+C492	vdd!#27	net1#3	2.14954e-18
+C493	vdd!#72	net4#7	2.09965e-18
+C494	XI11[3:0]/net2#6	vdd!#63	1.20512e-18
+C495	gnd!#45	net12#7	1.12031e-17
+C496	gnd!@1#15	XI0/net5#2	9.12975e-19
+C497	vdd!#17	net4	8.25119e-18
+C498	gnd!#10	XI5/net2#2	8.93411e-19
+C499	gnd!#41	XI7/net2#4	7.40817e-18
+C500	vdd!#60	vdd!	2.85093e-17
+C501	vdd!#96	XI7/net2#2	1.44872e-18
+C502	gnd!#51	XI9/net2#2	9.12975e-19
+C503	net11#6	vdd!#87	1.20512e-18
+C504	XI0/net8#5	vdd!#17	1.09653e-17
+C505	gnd!#32	XI11[3:0]/net2#7	1.12031e-17
+C506	net3#11	vdd!#33	1.04619e-17
+C507	vdd!#63	vdd!	2.85093e-17
+C508	vdd!#21	XI0/net4#2	1.4774e-18
+C509	gnd!@1#19	XI0/net4#6	1.67983e-18
+C510	gnd!#26	net3#4	7.40817e-18
+C511	gnd!@1#27	net2#13	2.97536e-17
+C512	vdd!#66	vdd!	2.85093e-17
+C513	gnd!#48	XI10[1:0]/net2#4	7.40817e-18
+C514	XI0/net5#6	vdd!#21	1.20512e-18
+C515	vdd!#69	vdd!	2.85093e-17
+C516	gnd!@1#25	net1#6	1.67983e-18
+C517	gnd!#51	net11#7	1.12031e-17
+C518	vdd!#35	XI0/net9#2	1.41055e-18
+C519	vdd!#72	vdd!	2.85217e-17
+C520	XI0/net9#5	vdd!#15	1.04619e-17
+C521	vdd!#4	XI0/net8#6	1.02184e-16
+C522	vdd!#75	vdd!	2.85464e-17
+C523	gnd!#10	net9#1	1.67983e-18
+C524	vdd!#19	XI0/net5#3	2.13832e-18
+C525	net2#9	vdd!#31	1.04619e-17
+C526	vdd!#78	vdd!	2.87772e-17
+C527	vdd!#93	XI3/net2	8.2548e-18
+C528	gnd!@1#21	XI0/net3#6	1.67983e-18
+C529	vdd!#81	vdd!	2.84775e-17
+C530	vdd!#50	XI12[7:0]/net2	8.2548e-18
+C531	vdd!#19	XI0/net5#2	1.4774e-18
+C532	vdd!#60	net12#3	2.08971e-18
+C533	vdd!#84	vdd!	2.84775e-17
+C534	vdd!#93	XI3/net2#2	1.44169e-18
+C535	vdd!#60	net12	8.2548e-18
+C536	vdd!#1	gnd!@1#12	2.29383e-17
+C537	vdd!#87	vdd!	2.84775e-17
+C538	vdd!#27	net1	6.54743e-18
+C539	vdd!#78	net3#3	2.09302e-18
+C540	vdd!#90	vdd!	2.84742e-17
+C541	gnd!#12	XI5/net2#6	1.67983e-18
+C542	vdd!#75	net5#6	1.4774e-18
+C543	gnd!#39	XI9/net2#6	1.67983e-18
+C544	gnd!#10	XI5/net2#4	7.40817e-18
+C545	vdd!#93	vdd!	2.84742e-17
+C546	gnd!#4	XI3/net2#7	1.12031e-17
+C547	vdd!#63	net14#2	1.44872e-18
+C548	vdd!#96	vdd!	2.87223e-17
+C549	XI12[7:0]/net2#5	vdd!#60	1.09678e-17
+C550	vdd!#31	vdd!#11	1.06153e-17
+C551	vdd!#78	net3#1	8.2548e-18
+C552	XI10[1:0]/net2#6	vdd!#66	1.20512e-18
+C553	gnd!#29	XI12[7:0]/net2#6	1.67983e-18
+C554	vdd!#66	net11#2	1.44872e-18
+C555	XI0/net9#6	vdd!#15	1.24183e-18
+C556	net13#1	vdd!#50	1.20473e-18
+C557	vdd!#21	XI0/net4	6.54743e-18
+C558	gnd!#29	net12#4	7.40817e-18
+C559	net3#15	gnd!@1#27	1.59504e-17
+C560	vdd!#96	XI7/net2#3	2.08971e-18
+C561	gnd!#41	net15#2	1.12031e-17
+C562	gnd!#28	gnd!	7.91728e-18
+C563	vdd!#17	net4#2	1.47027e-18
+C564	vdd!#90	XI5/net2#2	1.44169e-18
+C565	gnd!@1#29	XI0/net11#2	9.12975e-19
+C566	net4#16	gnd!@1#2	1.62173e-18
+C567	gnd!@1#23	net1#2	9.12975e-19
+C568	gnd!#30	gnd!	7.91728e-18
+C569	gnd!@1#21	net5#4	7.40817e-18
+C570	vdd!#33	vdd!#12	1.39228e-17
+C571	gnd!#46	gnd!	7.91728e-18
+C572	gnd!@1#2	net4#4	7.40456e-18
+C573	gnd!#10	net9#2	1.12031e-17
+C574	gnd!#2	net8#1	1.67983e-18
+C575	XI5/net2#6	vdd!#72	1.20512e-18
+C576	gnd!@1#12	XI0/net8#4	7.40817e-18
+C577	gnd!#45	XI11[3:0]/net2#2	9.12975e-19
+C578	XI3/net2#5	vdd!#75	1.09678e-17
+C579	gnd!#33	gnd!	7.91728e-18
+C580	gnd!#10	gnd!	1.30064e-16
+C581	gnd!#4	XI3/net2#6	1.67983e-18
+C582	gnd!#11	gnd!	2.28104e-16
+C583	gnd!#12	gnd!	1.42067e-16
+C584	gnd!#29	net12#2	9.12975e-19
+C585	XI12[7:0]/net2#6	vdd!#60	1.20512e-18
+C586	vdd!#25	net5#3	2.1483e-18
+C587	gnd!#41	XI7/net2#2	9.12975e-19
+C588	vdd!#37	gnd!@1#31	9.13679e-18
+C589	gnd!#49	gnd!	7.91728e-18
+C590	vdd!#35	vdd!#13	1.82714e-17
+C591	gnd!#14	gnd!	7.91728e-18
+C592	net8#3	vdd!#93	1.09679e-17
+C593	XI11[3:0]/net2#5	vdd!#63	1.09678e-17
+C594	gnd!@1#12	XI0/net9#7	1.12031e-17
+C595	XI3/net2#6	vdd!#75	1.20512e-18
+C596	vdd!#55	gnd!@1#2	4.64069e-17
+C597	gnd!#59	gnd!	2.61714e-16
+C598	gnd!#36	gnd!	7.91728e-18
+C599	vdd!#72	net4#5	8.2548e-18
+C600	vdd!#87	XI9/net2	8.2548e-18
+C601	gnd!#13	gnd!	7.91728e-18
+C602	vdd!#72	net4#6	1.44872e-18
+C603	gnd!#48	XI10[1:0]/net2#2	9.12975e-19
+C604	XI0/net4#6	vdd!#23	1.20512e-18
+C605	vdd!#75	net5#7	2.14825e-18
+C606	net2#12	gnd!@1#25	3.14276e-18
+C607	XI10[1:0]/net2#5	vdd!#66	1.09678e-17
+C608	net5#13	gnd!@1#21	1.03275e-17
+C609	gnd!#29	XI12[7:0]/net2#7	1.12031e-17
+C610	vdd!#15	XI0/net8	8.1208e-18
+C611	gnd!@1#29	net3#15	3.33456e-17
+C612	gnd!#4	net5#8	7.40817e-18
+C613	gnd!@1#19	XI0/net3#4	7.40817e-18
+C614	gnd!#48	net14#7	1.12031e-17
+C615	net9#1	vdd!#90	1.20512e-18
+C616	gnd!@1#15	net4#11	1.03634e-17
+C617	vdd!#17	net4#3	2.13832e-18
+C618	gnd!#52	gnd!	7.91728e-18
+C619	vdd!#81	XI11[3:0]/net2	8.2548e-18
+C620	gnd!@1#12	XI0/net9#6	1.67983e-18
+C621	gnd!@1#21	XI0/net3#7	1.12031e-17
+C622	gnd!#6	gnd!	7.91728e-18
+C623	vdd!#50	XI12[7:0]/net2#2	1.42764e-18
+C624	vdd!#50	XI12[7:0]/net2#3	2.08971e-18
+C625	vdd!#66	net11	8.2548e-18
+C626	gnd!#12	XI5/net2#7	1.12031e-17
+C627	gnd!@1#17	XI0/net5#7	1.03634e-17
+C628	vdd!#63	net14	8.2548e-18
+C629	net9#3	vdd!#90	1.09679e-17
+C630	gnd!@1#31	XI0/net9#2	9.12975e-19
+C631	vdd!#81	XI11[3:0]/net2#3	2.08971e-18
+C632	gnd!#40	gnd!	7.91728e-18
+C633	vdd!#60	net12#2	1.44872e-18
+C634	gnd!#18	net13#2	1.12031e-17
+C635	gnd!#26	XI7/net2#6	1.67983e-18
+C636	gnd!#5	gnd!	7.91728e-18
+C637	vdd!#93	XI3/net2#3	2.08971e-18
+C638	gnd!@1#27	net2#11	1.12031e-17
+C639	net11#5	vdd!#87	1.09678e-17
+C640	gnd!#41	net15#1	1.67983e-18
+C641	gnd!#39	net2#8	7.40817e-18
+C642	gnd!@1#31	XI0/net11#7	1.12031e-17
+C643	gnd!#18	gnd!	1.30064e-16
+C644	gnd!#19	gnd!	4.54979e-16
+C645	vdd!#23	XI0/net3#3	2.09965e-18
+C646	vdd!#90	XI5/net2	8.2548e-18
+C647	gnd!#35	XI10[1:0]/net2#6	1.67983e-18
+C648	XI5/net2#5	vdd!#72	1.09678e-17
+C649	gnd!#12	net4#8	7.40817e-18
+C650	vdd!#25	net5	6.54743e-18
+C651	gnd!#48	net14#6	1.67983e-18
+C652	gnd!#20	gnd!	4.79139e-16
+C653	vdd!#33	XI0/net11	6.54743e-18
+C654	gnd!#21	gnd!	3.97573e-16
+C655	gnd!@1#23	net5#11	1.12031e-17
+C656	net5#13	gnd!@1#23	1.84317e-17
+C657	gnd!#22	gnd!	3.25965e-16
+C658	vdd!#75	net5#5	8.2548e-18
+C659	gnd!@1#31	XI0/net11#6	1.67983e-18
+C660	vdd!#15	vdd!	1.45754e-17
+C661	gnd!#23	gnd!	1.67937e-16
+C662	vdd!#87	XI9/net2#3	2.08971e-18
+C663	gnd!@1#29	XI0/net11#4	7.28465e-18
+C664	vdd!#17	vdd!	2.82218e-17
+C665	gnd!#24	gnd!	9.99256e-16
+C666	net8#1	vdd!#93	1.20512e-18
+C667	gnd!#2	XI3/net2#2	8.93411e-19
+C668	gnd!#25	gnd!	8.32618e-16
+C669	vdd!#19	vdd!	2.74223e-17
+C670	gnd!@1#15	net4#10	1.72338e-18
+C671	gnd!#26	gnd!	1.42314e-16
+C672	gnd!#42	gnd!	7.91728e-18
+C673	vdd!#37	gnd!@1#12	1.51296e-17
+C674	gnd!@1#15	net4#13	2.54527e-17
+C675	vdd!#21	vdd!	2.74171e-17
+C676	gnd!#29	gnd!	1.42067e-16
+C677	vdd!#23	vdd!	2.73291e-17
+C678	vdd!#15	vdd!#14	2.75578e-17
+C679	gnd!#31	gnd!	2.29901e-16
+C680	XI0/net11#5	vdd!#35	1.04619e-17
+C681	net1#5	vdd!#29	1.04619e-17
+C682	vdd!#25	vdd!	2.74022e-17
+C683	gnd!#32	gnd!	1.42067e-16
+C684	vdd!#19	XI0/net5	6.54743e-18
+C685	gnd!@1#25	net2#4	7.40817e-18
+C686	gnd!#34	gnd!	2.50317e-16
+C687	gnd!#45	XI11[3:0]/net2#4	7.40817e-18
+C688	vdd!#27	vdd!	2.73896e-17
+C689	gnd!#15	gnd!	1.13371e-16
+C690	gnd!#35	gnd!	1.42067e-16
+C691	gnd!@1#17	XI0/net4#4	7.40817e-18
+C692	vdd!#27	net1#2	1.4774e-18
+C693	vdd!#29	vdd!	2.00708e-17
+C694	gnd!#38	gnd!	2.89627e-16
+C695	vdd!#31	vdd!	2.00688e-17
+C696	vdd!#33	XI0/net11#3	2.08813e-18
+C697	gnd!#39	gnd!	1.42067e-16
+C698	gnd!#7	gnd!	1.24333e-16
+C699	net4#10	vdd!#19	1.20512e-18
+C700	gnd!#51	net11#6	1.67983e-18
+C701	XI0/net3#6	vdd!#25	1.20512e-18
+C702	vdd!#69	net2#5	8.2548e-18
+C703	gnd!@1#19	XI0/net3#2	9.12975e-19
+C704	vdd!#33	vdd!	2.00752e-17
+C705	gnd!#41	gnd!	1.30235e-16
+C706	gnd!#37	gnd!	2.16244e-16
+C707	gnd!#45	gnd!	1.30174e-16
+C708	gnd!#27	gnd!	7.91728e-18
+C709	vdd!#35	vdd!	1.31722e-17
+C710	gnd!#48	gnd!	1.30174e-16
+C711	vdd!#63	net14#3	2.08971e-18
+C712	gnd!@1#29	net3#13	1.12031e-17
+C713	gnd!#18	net13#1	1.67983e-18
+C714	gnd!#51	gnd!	1.30174e-16
+C715	gnd!#45	net12#6	1.67983e-18
+C716	gnd!#39	XI9/net2#7	1.12031e-17
+C717	gnd!@1#25	net1#7	1.12031e-17
+C718	net15#1	vdd!#96	1.20512e-18
+C719	net4#13	gnd!@1#2	8.81271e-18
+C720	XI9/net2#6	vdd!#69	1.20512e-18
+C721	XI0/net11#6	vdd!#35	1.24183e-18
+C722	XI0/net5#5	vdd!#21	1.09678e-17
+C723	XI7/net2#6	vdd!#78	1.20512e-18
+C724	net5#9	vdd!#27	1.09678e-17
+C725	net12#5	vdd!#81	1.09678e-17
+C726	gnd!#2	XI3/net2#4	7.40817e-18
+C727	vdd!#35	XI0/net9	6.52946e-18
+C728	gnd!#32	net14#4	7.40817e-18
+C729	vdd!#25	net5#2	1.4774e-18
+C730	gnd!#32	XI11[3:0]/net2#6	1.67983e-18
+C731	XI0/net8#3	vdd!#15	3.10426e-17
+C732	gnd!#18	XI12[7:0]/net2#4	7.40817e-18
+C733	vdd!#96	XI7/net2	8.2548e-18
+C734	vdd!#33	XI0/net11#2	1.4472e-18
+C735	XI0/net4#5	vdd!#23	1.09678e-17
+C736	net13#3	vdd!#50	1.09679e-17
+C737	gnd!@1#23	net5#10	1.67983e-18
+C738	gnd!#35	net11#2	9.12975e-19
+C739	gnd!#35	XI10[1:0]/net2#7	1.12031e-17
+C740	vdd!#29	net2	6.54743e-18
+C741	net14#5	vdd!#84	1.09678e-17
+C742	vdd!#84	XI10[1:0]/net2	8.2548e-18
+C743	vdd!#21	XI0/net4#3	2.13832e-18
+C744	vdd!#81	XI11[3:0]/net2#2	1.44872e-18
+C745	gnd!@1#2	XI0/net8#8	1.03634e-17
+C746	vdd!#66	net11#3	2.08971e-18
+C747	net1#6	vdd!#29	1.24183e-18
+C748	XI0/net3#5	vdd!#25	1.09678e-17
+C749	gnd!@1#27	net2#12	1.19232e-17
+C750	gnd!#18	XI12[7:0]/net2#2	8.93411e-19
+C751	vdd!#90	XI5/net2#3	2.08971e-18
+C752	gnd!@1#29	net3#12	1.67983e-18
+C753	gnd!@1#31	XI0/net9#4	7.40817e-18
+C754	net15#3	vdd!#96	1.09679e-17
+C755	net12#6	vdd!#81	1.20512e-18
+C756	net4#9	vdd!#19	1.09678e-17
+C757	gnd!#32	net14#2	9.12975e-19
+C758	vdd!#23	XI0/net3	6.54743e-18
+C759	XI7/net2#5	vdd!#78	1.09678e-17
+C760	gnd!@1#27	net3#8	7.29647e-18
+C761	net2#13	gnd!@1#25	1.66133e-17
+C762	vdd!#1	gnd!@1#31	6.27604e-18
+C763	vdd!#35	XI0/net9#3	7.03337e-19
+C764	gnd!#26	XI7/net2#7	1.12031e-17
+C765	gnd!#2	gnd!	1.30064e-16
+C766	net14#6	vdd!#84	1.20512e-18
+C767	vdd!#23	XI0/net3#2	1.44872e-18
+C768	gnd!@1#17	XI0/net4#2	9.12975e-19
+C769	gnd!#3	gnd!	3.08241e-16
+C770	gnd!#4	gnd!	1.42067e-16
+C771	vdd!#87	XI9/net2#2	1.44872e-18
+C772	vdd!#84	XI10[1:0]/net2#3	2.08971e-18
+C773	gnd!@1#23	net1#4	7.31819e-18
+C774	vdd!#31	net3#7	2.09617e-18
+C775	vdd!#31	net3#5	6.54743e-18
+C776	gnd!#35	net11#4	7.40817e-18
+C777	net3#12	vdd!#33	1.24183e-18
+C778	vdd!#31	net3#6	1.4472e-18
+C779	vdd!#78	net3#2	1.44872e-18
+C780	vdd!#11	net3#5	1.53507e-18
+C781	gnd!#4	vdd!#76	3.6326e-19
+C782	gnd!#12	vdd!#73	3.6326e-19
+C783	gnd!#26	vdd!#79	3.6326e-19
+C784	gnd!#29	vdd!#61	3.6326e-19
+C785	gnd!#32	vdd!#64	3.6326e-19
+C786	gnd!#35	vdd!#67	3.6326e-19
+C787	gnd!#39	vdd!#70	3.6326e-19
+C788	gnd!#41	vdd!#97	3.6326e-19
+C789	gnd!#45	vdd!#82	3.6326e-19
+C790	gnd!#48	vdd!#85	3.6326e-19
+C791	gnd!#51	vdd!#88	3.6326e-19
+C792	gnd!#59	vdd!#53	6.42014e-19
+C793	vdd!#69	net2#6	1.44872e-18
+C794	vdd!#29	net2#2	1.47721e-18
+C795	vdd!#69	net2#7	2.08971e-18
+C796	vdd!#29	net2#3	2.15116e-18
+C797	net5#10	vdd!#27	1.20512e-18
+C798	gnd!@1#31	vdd!#36	3.6326e-19
+C799	gnd!@1	vdd!#18	1.17483e-18
+C800	gnd!@1#16	vdd!#20	1.17483e-18
+C801	gnd!@1#18	vdd!#22	1.17483e-18
+C802	gnd!@1#20	vdd!#24	1.17483e-18
+C803	gnd!@1#22	vdd!#26	1.17483e-18
+C804	gnd!@1#24	vdd!#28	1.17483e-18
+C805	gnd!@1#26	vdd!#30	1.17483e-18
+C806	gnd!@1#28	vdd!#32	1.17483e-18
+C807	gnd!@1#30	vdd!#34	1.17483e-18
+C808	gnd!@1#32	vdd!#36	1.17483e-18
+C809	gnd!@1#13	vdd!#16	1.17483e-18
+C810	vdd!#37	gnd!@1#13	1.513e-18
+C811	vdd!#37	gnd!@1#32	2.20364e-18
+C812	vdd!#57	gnd!@1#10	2.67281e-18
+C813	vdd!#58	gnd!@1#11	3.26365e-18
+C814	vdd!#37	XI0/net8#3	1.87582e-18
+C815	vdd!#37	XI0/net8#2	2.04926e-18
+C816	vdd!#14	XI0/net8	2.28015e-18
+C817	vdd!#16	XI0/net8#2	2.32339e-18
+C818	vdd!#37	XI0/net8#4	2.3644e-18
+C819	gnd!@1#28	net2#12	1.4994e-18
+C820	gnd!@1#27	net2#10	1.67983e-18
+C821	net2#16	gnd!@1#8	1.89748e-18
+C822	gnd!@1#13	XI0/net8#2	2.66869e-18
+C823	net3	gnd!	2.23332e-16
+C824	net15	gnd!	3.0275e-16
+C825	vdd!	gnd!	4.12786e-17
+C826	XI12[7:0]/net2	gnd!	6.28542e-18
+C827	net12	gnd!	6.28542e-18
+C828	XI11[3:0]/net2	gnd!	6.28542e-18
+C829	net14	gnd!	6.28542e-18
+C830	XI10[1:0]/net2	gnd!	6.28542e-18
+C831	XI5/net2	gnd!	6.28542e-18
+C832	net11	gnd!	6.28542e-18
+C833	net4#5	gnd!	6.28542e-18
+C834	net4	gnd!	6.28542e-18
+C835	XI0/net5	gnd!	6.28542e-18
+C836	XI0/net4	gnd!	6.28542e-18
+C837	XI9/net2	gnd!	6.28542e-18
+C838	XI3/net2	gnd!	6.28542e-18
+C839	XI0/net3	gnd!	6.28542e-18
+C840	net2#5	gnd!	6.28542e-18
+C841	net5#5	gnd!	6.28542e-18
+C842	net5	gnd!	6.28542e-18
+C843	net1	gnd!	6.28542e-18
+C844	net2	gnd!	6.23022e-18
+C845	XI7/net2	gnd!	6.28542e-18
+C846	net3#5	gnd!	6.28542e-18
+C847	XI0/net11	gnd!	6.28542e-18
+C848	net3#1	gnd!	6.28542e-18
+C849	XI0/net9	gnd!	5.32872e-18
+C850	XI0/net8	gnd!	6.28542e-18
+C851	XI12[7:0]/net2#4	gnd!	2.58123e-17
+C852	net12#4	gnd!	2.58123e-17
+C853	XI11[3:0]/net2#4	gnd!	2.58123e-17
+C854	net14#4	gnd!	2.58123e-17
+C855	XI10[1:0]/net2#4	gnd!	2.58123e-17
+C856	XI5/net2#4	gnd!	2.58123e-17
+C857	net11#4	gnd!	2.58123e-17
+C858	net4#8	gnd!	2.58123e-17
+C859	net4#4	gnd!	2.57872e-17
+C860	XI0/net5#4	gnd!	2.48093e-17
+C861	XI0/net4#4	gnd!	2.58123e-17
+C862	XI9/net2#4	gnd!	2.58123e-17
+C863	XI3/net2#4	gnd!	2.58123e-17
+C864	XI0/net3#4	gnd!	2.58123e-17
+C865	net2#8	gnd!	2.58123e-17
+C866	net5#8	gnd!	2.58123e-17
+C867	net5#4	gnd!	2.50364e-17
+C868	net1#4	gnd!	2.4599e-17
+C869	net2#4	gnd!	2.43576e-17
+C870	XI7/net2#4	gnd!	2.58123e-17
+C871	net3#8	gnd!	2.48128e-17
+C872	XI0/net11#4	gnd!	2.48392e-17
+C873	net3#4	gnd!	2.58123e-17
+C874	XI0/net9#4	gnd!	2.49116e-17
+C875	XI0/net8#4	gnd!	2.32713e-17
+C876	XI12[7:0]/net2#3	gnd!	1.157e-16
+C877	net12#3	gnd!	1.71385e-16
+C878	XI11[3:0]/net2#3	gnd!	1.157e-16
+C879	net14#3	gnd!	1.56449e-16
+C880	XI10[1:0]/net2#3	gnd!	1.157e-16
+C881	XI5/net2#3	gnd!	1.157e-16
+C882	net11#3	gnd!	2.00283e-16
+C883	net4#7	gnd!	1.82079e-16
+C884	net4#3	gnd!	6.88383e-17
+C885	XI0/net5#3	gnd!	8.7579e-17
+C886	XI0/net4#3	gnd!	8.57931e-17
+C887	XI9/net2#3	gnd!	1.157e-16
+C888	XI3/net2#3	gnd!	1.157e-16
+C889	XI0/net3#3	gnd!	9.0976e-17
+C890	net2#7	gnd!	5.69527e-16
+C891	net5#7	gnd!	2.00832e-16
+C892	net5#3	gnd!	6.66706e-17
+C893	net1#3	gnd!	8.33972e-17
+C894	net2#3	gnd!	5.92344e-17
+C895	XI7/net2#3	gnd!	1.157e-16
+C896	net3#7	gnd!	6.38648e-17
+C897	XI0/net11#3	gnd!	8.04404e-17
+C898	net3#3	gnd!	1.22486e-16
+C899	XI0/net9#3	gnd!	8.21162e-17
+C900	XI0/net8#3	gnd!	7.85755e-16
+C901	net4#13	gnd!	4.61913e-17
+C902	net4#16	gnd!	1.52379e-16
+C903	net5#13	gnd!	5.30944e-17
+C904	net5#16	gnd!	2.00034e-16
+C905	net2#13	gnd!	7.88044e-17
+C906	net2#16	gnd!	4.91883e-16
+C907	net3#15	gnd!	6.19387e-17
+C908	net3#9	gnd!	1.30612e-16
+C909	vdd!#58	gnd!	8.17543e-17
+C910	vdd!#37	gnd!	6.16675e-17
+C911	vdd!#1	gnd!	9.2148e-17
+C912	vdd!#2	gnd!	5.68099e-17
+C913	net13#3	gnd!	6.96275e-18
+C914	vdd!#59	gnd!	3.57584e-19
+C915	XI12[7:0]/net2#5	gnd!	6.91922e-18
+C916	net12#5	gnd!	6.91922e-18
+C917	XI11[3:0]/net2#5	gnd!	6.91922e-18
+C918	net14#5	gnd!	6.91922e-18
+C919	net9#3	gnd!	6.96275e-18
+C920	vdd!#91	gnd!	3.57584e-19
+C921	XI10[1:0]/net2#5	gnd!	6.91922e-18
+C922	XI5/net2#5	gnd!	6.91922e-18
+C923	XI0/net8#5	gnd!	6.91922e-18
+C924	vdd!#18	gnd!	3.57132e-19
+C925	net4#9	gnd!	6.91922e-18
+C926	vdd!#20	gnd!	3.6326e-19
+C927	XI0/net5#5	gnd!	6.91922e-18
+C928	vdd!#22	gnd!	3.6326e-19
+C929	net11#5	gnd!	6.91922e-18
+C930	net8#3	gnd!	6.96275e-18
+C931	vdd!#94	gnd!	3.57584e-19
+C932	XI0/net4#5	gnd!	6.91922e-18
+C933	vdd!#24	gnd!	3.6326e-19
+C934	XI9/net2#5	gnd!	6.91922e-18
+C935	XI3/net2#5	gnd!	6.91922e-18
+C936	XI0/net3#5	gnd!	6.91922e-18
+C937	vdd!#26	gnd!	3.6326e-19
+C938	net5#9	gnd!	6.91922e-18
+C939	vdd!#28	gnd!	3.6326e-19
+C940	net1#5	gnd!	6.91922e-18
+C941	vdd!#30	gnd!	3.6326e-19
+C942	net15#3	gnd!	6.96275e-18
+C943	net2#9	gnd!	6.91922e-18
+C944	vdd!#32	gnd!	3.6326e-19
+C945	net3#11	gnd!	6.91922e-18
+C946	vdd!#34	gnd!	3.6326e-19
+C947	XI7/net2#5	gnd!	6.91922e-18
+C948	XI0/net11#5	gnd!	6.91148e-18
+C949	XI0/net9#5	gnd!	5.03838e-18
+C950	vdd!#16	gnd!	3.6326e-19
+C951	net13#2	gnd!	1.13379e-17
+C952	XI12[7:0]/net2#7	gnd!	1.13379e-17
+C953	net12#7	gnd!	1.13379e-17
+C954	XI11[3:0]/net2#7	gnd!	1.13379e-17
+C955	net14#7	gnd!	1.13379e-17
+C956	net9#2	gnd!	1.13379e-17
+C957	XI10[1:0]/net2#7	gnd!	1.13379e-17
+C958	XI5/net2#7	gnd!	1.13379e-17
+C959	XI0/net8#8	gnd!	1.1328e-17
+C960	gnd!@1	gnd!	8.08566e-18
+C961	net4#11	gnd!	3.61677e-18
+C962	gnd!@1#16	gnd!	7.45341e-18
+C963	XI0/net5#7	gnd!	1.15054e-17
+C964	gnd!@1#18	gnd!	7.28216e-18
+C965	net11#7	gnd!	1.13379e-17
+C966	net8#2	gnd!	1.13379e-17
+C967	XI0/net4#7	gnd!	1.15041e-17
+C968	gnd!@1#20	gnd!	7.28411e-18
+C969	XI9/net2#7	gnd!	1.13379e-17
+C970	XI3/net2#7	gnd!	1.13379e-17
+C971	XI0/net3#7	gnd!	1.12715e-17
+C972	gnd!@1#22	gnd!	2.1335e-18
+C973	net5#11	gnd!	3.97898e-18
+C974	gnd!@1#24	gnd!	7.48727e-18
+C975	net1#7	gnd!	1.1502e-17
+C976	gnd!@1#26	gnd!	2.34041e-18
+C977	net15#2	gnd!	1.13379e-17
+C978	net2#11	gnd!	3.83381e-18
+C979	gnd!@1#28	gnd!	2.60515e-18
+C980	net3#13	gnd!	3.75205e-18
+C981	gnd!@1#30	gnd!	7.46691e-18
+C982	XI7/net2#7	gnd!	1.15007e-17
+C983	XI0/net11#7	gnd!	1.15002e-17
+C984	gnd!@1#32	gnd!	2.11896e-18
+C985	XI0/net9#7	gnd!	4.8232e-18
+C986	gnd!@1#13	gnd!	6.59365e-18
+C987	XI0/net9#6	gnd!	5.32501e-17
+C988	XI0/net11#6	gnd!	5.54561e-17
+C989	net3#12	gnd!	2.68459e-17
+C990	net3#14	gnd!	5.41265e-17
+C991	XI7/net2#6	gnd!	8.91458e-17
+C992	net2#10	gnd!	2.93973e-17
+C993	net2#12	gnd!	6.3833e-17
+C994	net15#1	gnd!	7.20882e-17
+C995	net1#6	gnd!	5.77257e-17
+C996	net5#10	gnd!	3.08377e-17
+C997	net5#12	gnd!	5.41514e-17
+C998	XI0/net3#6	gnd!	6.55469e-17
+C999	XI3/net2#6	gnd!	8.91458e-17
+C1000	XI9/net2#6	gnd!	8.91458e-17
+C1001	XI0/net4#6	gnd!	6.03517e-17
+C1002	net8#1	gnd!	6.51072e-17
+C1003	XI0/net5#6	gnd!	6.21296e-17
+C1004	net4#10	gnd!	2.50819e-17
+C1005	net4#12	gnd!	5.8251e-17
+C1006	net11#6	gnd!	1.70402e-16
+C1007	vdd!#4	gnd!	1.32787e-16
+C1008	vdd!#5	gnd!	1.47628e-16
+C1009	vdd!#6	gnd!	1.2451e-16
+C1010	vdd!#7	gnd!	1.17351e-16
+C1011	vdd!#8	gnd!	1.32772e-16
+C1012	vdd!#9	gnd!	1.22066e-16
+C1013	vdd!#10	gnd!	1.1007e-16
+C1014	vdd!#11	gnd!	1.02287e-16
+C1015	vdd!#12	gnd!	9.6965e-17
+C1016	vdd!#13	gnd!	6.99053e-17
+C1017	vdd!#14	gnd!	6.47047e-17
+C1018	vdd!#15	gnd!	3.8643e-17
+C1019	vdd!#17	gnd!	7.82019e-17
+C1020	vdd!#19	gnd!	7.18016e-17
+C1021	vdd!#21	gnd!	6.66065e-17
+C1022	vdd!#23	gnd!	6.13066e-17
+C1023	vdd!#25	gnd!	5.29007e-17
+C1024	vdd!#27	gnd!	4.72172e-17
+C1025	vdd!#29	gnd!	4.14926e-17
+C1026	vdd!#31	gnd!	3.78127e-17
+C1027	vdd!#33	gnd!	3.06893e-17
+C1028	vdd!#35	gnd!	1.98219e-17
+C1029	gnd!@1#2	gnd!	9.06264e-17
+C1030	gnd!@1#3	gnd!	1.19846e-16
+C1031	gnd!@1#4	gnd!	1.15466e-16
+C1032	gnd!@1#5	gnd!	1.33348e-16
+C1033	gnd!@1#6	gnd!	1.33769e-16
+C1034	gnd!@1#7	gnd!	1.30882e-16
+C1035	gnd!@1#8	gnd!	1.34936e-16
+C1036	gnd!@1#9	gnd!	1.19252e-16
+C1037	gnd!@1#10	gnd!	1.4626e-16
+C1038	gnd!@1#11	gnd!	2.36506e-16
+C1039	gnd!@1#12	gnd!	1.3637e-16
+C1040	gnd!@1#15	gnd!	3.3142e-17
+C1041	gnd!@1#17	gnd!	4.97245e-17
+C1042	gnd!@1#19	gnd!	6.41186e-17
+C1043	gnd!@1#21	gnd!	5.76226e-17
+C1044	gnd!@1#23	gnd!	6.01136e-17
+C1045	gnd!@1#25	gnd!	6.51177e-17
+C1046	gnd!@1#27	gnd!	4.994e-17
+C1047	gnd!@1#29	gnd!	7.24254e-17
+C1048	gnd!@1#31	gnd!	7.8401e-17
+C1049	XI0/net8#6	gnd!	8.32129e-16
+C1050	XI5/net2#6	gnd!	8.91458e-17
+C1051	XI10[1:0]/net2#6	gnd!	8.91458e-17
+C1052	net9#1	gnd!	6.88413e-17
+C1053	net14#6	gnd!	1.29825e-16
+C1054	XI11[3:0]/net2#6	gnd!	8.91458e-17
+C1055	net12#6	gnd!	1.44831e-16
+C1056	XI12[7:0]/net2#6	gnd!	8.91458e-17
+C1057	vdd!#50	gnd!	1.01044e-16
+C1058	vdd!#51	gnd!	5.38387e-16
+C1059	vdd!#52	gnd!	5.83649e-16
+C1060	vdd!#53	gnd!	3.46826e-16
+C1061	vdd!#54	gnd!	4.65496e-16
+C1062	vdd!#55	gnd!	3.91534e-16
+C1063	vdd!#56	gnd!	2.81826e-16
+C1064	vdd!#57	gnd!	1.87634e-16
+C1065	vdd!#60	gnd!	1.18804e-16
+C1066	vdd!#62	gnd!	2.77203e-16
+C1067	vdd!#63	gnd!	1.18804e-16
+C1068	vdd!#65	gnd!	2.47714e-16
+C1069	vdd!#66	gnd!	1.18804e-16
+C1070	vdd!#68	gnd!	3.34479e-16
+C1071	vdd!#69	gnd!	1.18804e-16
+C1072	vdd!#71	gnd!	3.56906e-16
+C1073	vdd!#72	gnd!	1.18773e-16
+C1074	vdd!#74	gnd!	2.11652e-16
+C1075	vdd!#75	gnd!	1.18909e-16
+C1076	vdd!#77	gnd!	1.81511e-16
+C1077	vdd!#78	gnd!	1.18804e-16
+C1078	vdd!#81	gnd!	1.01108e-16
+C1079	vdd!#84	gnd!	1.01108e-16
+C1080	vdd!#87	gnd!	1.01108e-16
+C1081	vdd!#90	gnd!	1.01108e-16
+C1082	vdd!#93	gnd!	1.01108e-16
+C1083	vdd!#96	gnd!	1.01108e-16
+C1084	net13#1	gnd!	7.17635e-17
+C1085	XI0/net8#2	gnd!	3.12457e-17
+C1086	XI0/net9#2	gnd!	2.12622e-17
+C1087	net3#2	gnd!	3.00143e-17
+C1088	XI0/net11#2	gnd!	2.89505e-17
+C1089	net3#6	gnd!	3.03622e-17
+C1090	XI7/net2#2	gnd!	2.91013e-17
+C1091	net2#2	gnd!	2.86758e-17
+C1092	net1#2	gnd!	2.89505e-17
+C1093	net5#2	gnd!	2.98635e-17
+C1094	net5#6	gnd!	3.00215e-17
+C1095	net2#6	gnd!	3.00143e-17
+C1096	XI0/net3#2	gnd!	2.89433e-17
+C1097	XI3/net2#2	gnd!	2.91013e-17
+C1098	XI9/net2#2	gnd!	2.91013e-17
+C1099	XI0/net4#2	gnd!	2.89505e-17
+C1100	XI0/net5#2	gnd!	2.89505e-17
+C1101	net4#2	gnd!	3.00018e-17
+C1102	net4#6	gnd!	3.00143e-17
+C1103	net11#2	gnd!	2.91013e-17
+C1104	XI5/net2#2	gnd!	2.91013e-17
+C1105	XI10[1:0]/net2#2	gnd!	2.91013e-17
+C1106	net14#2	gnd!	2.91013e-17
+C1107	XI11[3:0]/net2#2	gnd!	2.91013e-17
+C1108	net12#2	gnd!	2.91013e-17
+C1109	XI12[7:0]/net2#2	gnd!	2.91013e-17
+*
+*
+.ENDS TBRingOsc
+*

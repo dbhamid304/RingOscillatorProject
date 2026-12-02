@@ -1,0 +1,678 @@
+Pegasus 24.12-s023 0OsEhQs5M7Okarr50U12Rg 2026-11-27 12:15:53 22228 r2d2
+Copyright 2025 Cadence Design Systems, Inc.
+All rights reserved worldwide.
+
+INFO:    Command Line Options: -drc -vpid 28684 -log /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/PEGASUS_INT_RUNDIR_VD/inverterDL_layout_RingOsc/PegasusInt.log /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.cadence/pegasus/A22317671aic/presets/pegasusint/snapshot/default.snp
+INFO:    Launch host CPU: Model: Intel(R) Xeon(R) Gold 5218 CPU @ 2.30GHz, OS: SLES release 15-SP7, Logical cores: 10, Physical cores: 10, Cache: 22528 KB, CPU Speed: 2294.61 MHz
+         Launch host Memory: MemTotal: 31686 MB,  MemFree: 449 MB,  SwapTotal: 30719 MB,  SwapFree: 25124 MB,  VmallocTotal: 33554431 MB,  VmallocUsed: 612 MB
+INFO:    Current path: /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/PEGASUS_INT_RUNDIR_VD/inverterDL_layout_RingOsc
+INFO:    Run directory same as current path
+INFO:    Log directory: /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/PEGASUS_INT_RUNDIR_VD/inverterDL_layout_RingOsc/pegasus-1795781753-r2d2-22228
+INFO:    PVL parsing results:
+
+INFO:    See "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/PEGASUS_INT_RUNDIR_VD/inverterDL_layout_RingOsc/pegasus-1795781753-r2d2-22228/pvl.log" for additional details.
+INFO:    Loading ROB file.
+control: cell RingOsc inverterDL layout /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.cadence/pegasus/A22317671aic/presets/pegasusint/snapshot/default.layermap /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.cadence/pegasus/A22317671aic/presets/pegasusint/snapshot/default.objectmap
+control: window 6.725000 -5.575000 7.400000 -4.240000
+control: ascrdb inverterDL_layout_RingOsc_drc.db
+control: virtuoso_host r2d2 44907
+control: display_master 2
+control: max_results 1000
+control: abort_on_layout_error 1
+control: select_check_file /dev/shm/checksfa8684
+control: done
+INFO:    Worker 0 started on host r2d2 with 1 cpu(s)
+         CPU: Model: , OS: 	SUSE Linux Enterprise Server 15 SP7, Logical cores: 0, Physical cores: 0, Cache: 0 KB, CPU Speed: 0 MHz
+         Memory: MemTotal: 31686 MB,  MemFree: 446 MB,  SwapTotal: 30719 MB,  SwapFree: 25124 MB,  VmallocTotal: 33554431 MB,  VmallocUsed: 612 MB
+
+INFO:    DFII input summary
+         Date: Fri Nov 27 12:15:54 2026
+         Protocol: 12
+         Revision: IC23.1-64b.ISR14.32 main:1,send:1,util:1,init:1
+         Hierarchy: RingOsc/inverterDL/layout
+         Window: 6.725:-5.575  7.4:-4.24
+         Layer map: /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.cadence/pegasus/A22317671aic/presets/pegasusint/snapshot/default.layermap
+         Object map: /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.cadence/pegasus/A22317671aic/presets/pegasusint/snapshot/default.objectmap
+         DFII data transfer finished
+
+INFO:    Cell Summary:
+         ----------------------------------------------------------------------------
+             CELL             INSTANCE    GEOMETRY      LABELS        HREF        FREF
+         ----------------------------------------------------------------------------
+         M1_PO_CDNS_1                0           3           0           1           1
+         nmos1v_CDNS_2               0          19           0           1           1
+         pmos1v_CDNS_3               0          22           0           1           1
+         inverterDL                  3           7           0           1           1
+         ----------------------------------------------------------------------------
+         TOTAL CELL = 4;  INSTANCE = 3;  GEOMETRY = 51;  LABEL = 0
+
+INFO:    Layer Summary:
+         ----------------------------------------------------------------------------
+             LAYER                              ID       HPN      HTC        FPN       FTC
+         ----------------------------------------------------------------------------
+         Bondpad                              1000         0         0         0         0
+         CapMetal                             1001         0         0         0         0
+         Cont                                 1002        11         0        11         0
+         ESDdummy                             1003         0         0         0         0
+         INDdummy                             1004         0         0         0         0
+         M1Resdum                             1005         0         0         0         0
+         M2Resdum                             1006         0         0         0         0
+         M3Resdum                             1007         0         0         0         0
+         M4Resdum                             1008         0         0         0         0
+         M5Resdum                             1009         0         0         0         0
+         M6Resdum                             1010         0         0         0         0
+         M7Resdum                             1011         0         0         0         0
+         M8Resdum                             1012         0         0         0         0
+         M9Resdum                             1013         0         0         0         0
+         M10Resdum                            1014         0         0         0         0
+         M11Resdum                            1015         0         0         0         0
+         Metal1                               1016        12         0        12         0
+         Metal2                               1017         0         0         0         0
+         Metal3                               1018         0         0         0         0
+         Metal4                               1019         0         0         0         0
+         Metal5                               1020         0         0         0         0
+         Metal6                               1021         0         0         0         0
+         Metal7                               1022         0         0         0         0
+         Metal8                               1023         0         0         0         0
+         Metal9                               1024         0         0         0         0
+         Metal10                              1025         0         0         0         0
+         Metal11                              1026         0         0         0         0
+         NPNdummy                             1027         0         0         0         0
+         Nburied                              1028         0         0         0         0
+         Nhvt                                 1029         0         0         0         0
+         Nimp                                 1030         3         0         3         0
+         Nlvt                                 1031         0         0         0         0
+         Nwell                                1032         1         0         1         0
+         Nzvt                                 1033         0         0         0         0
+         Oxide                                1034         8         0         8         0
+         Oxide_thk                            1035         0         0         0         0
+         PNPdummy                             1036         0         0         0         0
+         Phvt                                 1037         0         0         0         0
+         Pimp                                 1038         3         0         3         0
+         Plvt                                 1039         0         0         0         0
+         Poly                                 1040        13         0        13         0
+         Psub                                 1041         0         0         0         0
+         ResWdum                              1042         0         0         0         0
+         Resdum                               1043         0         0         0         0
+         SiProt                               1044         0         0         0         0
+         Via1                                 1045         0         0         0         0
+         Via2                                 1046         0         0         0         0
+         Via3                                 1047         0         0         0         0
+         Via4                                 1048         0         0         0         0
+         Via5                                 1049         0         0         0         0
+         Via6                                 1050         0         0         0         0
+         Via7                                 1051         0         0         0         0
+         Via8                                 1052         0         0         0         0
+         Via9                                 1053         0         0         0         0
+         Via10                                1054         0         0         0         0
+         metal1_conn_text                     1055         0         0         0         0
+         metal2_conn_text                     1056         0         0         0         0
+         metal3_conn_text                     1057         0         0         0         0
+         metal4_conn_text                     1058         0         0         0         0
+         metal5_conn_text                     1059         0         0         0         0
+         metal6_conn_text                     1060         0         0         0         0
+         metal7_conn_text                     1061         0         0         0         0
+         metal8_conn_text                     1062         0         0         0         0
+         metal9_conn_text                     1063         0         0         0         0
+         metal10_conn_text                    1064         0         0         0         0
+         metal11_conn_text                    1065         0         0         0         0
+         poly_conn_text                       1066         0         0         0         0
+         ----------------------------------------------------------------------------
+
+INFO:    CHIP EXTENT: 13450 -11050 14800 -8480
+
+
+INFO:    Ports ...
+         ========================================================================
+
+INFO:    Texts For Connectivity ...
+         ========================================================================
+
+INFO:    Texts For SELECT -LABEL ...
+         ========================================================================
+
+INFO:    Texts For EXPAND_TEXT_ORIGIN ...
+         ========================================================================
+
+INFO:    Texts For DFM_TEXT ...
+         ========================================================================
+
+INFO:    Layer Summary(Texts For Connectivity):
+         ----------------------------------------------------------------------------
+             LAYER                              ID       TEXTS
+         ----------------------------------------------------------------------------
+         ----------------------------------------------------------------------------
+
+INFO:    Layer Summary(Texts For SELECT -LABEL):
+         ----------------------------------------------------------------------------
+             LAYER                              ID       TEXTS
+         ----------------------------------------------------------------------------
+         ----------------------------------------------------------------------------
+
+INFO:    Layer Summary(Texts For EXPAND_TEXT_ORIGIN):
+         ----------------------------------------------------------------------------
+             LAYER                              ID       TEXTS
+         ----------------------------------------------------------------------------
+         ----------------------------------------------------------------------------
+
+INFO:    Layer Summary(Texts For DFM_TEXT):
+         ----------------------------------------------------------------------------
+             LAYER                              ID       TEXTS
+         ----------------------------------------------------------------------------
+         ----------------------------------------------------------------------------
+
+INFO:    Expanded Cell Summary
+         M1_PO_CDNS_1 is expanded.
+         nmos1v_CDNS_2 is expanded.
+         pmos1v_CDNS_3 is expanded.
+Pegasus is using 4 child process(es)
+Running jobs in child process...
+Running jobs in child process...
+Running jobs in child process...
+Running jobs in child process...
+Pegasus run completed successfully.
+INFO:    Generating summary in /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/PEGASUS_INT_RUNDIR_VD/inverterDL_layout_RingOsc/result.sum
+INFO:    All selected rules completed
+         Total CPU Time                    : 0(s)
+         Total Real Time                   : 0(s)
+         Total Original Geometry           : 51(51)
+         Total DRC RuleChecks              : 0
+         Total DRC Results                 : 0 (0)
+control: cell RingOsc inverterDL layout /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.cadence/pegasus/A22317671aic/presets/pegasusint/snapshot/default.layermap /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.cadence/pegasus/A22317671aic/presets/pegasusint/snapshot/default.objectmap
+control: window 0.000000 -5.575000 7.400000 0.000000
+control: ascrdb inverterDL_layout_RingOsc_drc.db
+control: virtuoso_host r2d2 58031
+control: display_master 2
+control: max_results 1000
+control: abort_on_layout_error 1
+control: select_check_file /dev/shm/checksia8684
+control: done
+INFO:    Worker 0 started on host r2d2 with 1 cpu(s)
+         CPU: Model: , OS: 	SUSE Linux Enterprise Server 15 SP7, Logical cores: 0, Physical cores: 0, Cache: 0 KB, CPU Speed: 0 MHz
+         Memory: MemTotal: 31686 MB,  MemFree: 420 MB,  SwapTotal: 30719 MB,  SwapFree: 25124 MB,  VmallocTotal: 33554431 MB,  VmallocUsed: 612 MB
+
+INFO:    DFII input summary
+         Date: Fri Nov 27 12:16:25 2026
+         Protocol: 12
+         Revision: IC23.1-64b.ISR14.32 main:1,send:1,util:1,init:1
+         Hierarchy: RingOsc/inverterDL/layout
+         Window: 0:-5.575  7.4:0
+         Layer map: /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.cadence/pegasus/A22317671aic/presets/pegasusint/snapshot/default.layermap
+         Object map: /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.cadence/pegasus/A22317671aic/presets/pegasusint/snapshot/default.objectmap
+         DFII data transfer finished
+
+INFO:    Cell Summary:
+         ----------------------------------------------------------------------------
+             CELL             INSTANCE    GEOMETRY      LABELS        HREF        FREF
+         ----------------------------------------------------------------------------
+         M1_PO_CDNS_1                0           3           0           1           1
+         nmos1v_CDNS_2               0          19           0           1           1
+         pmos1v_CDNS_3               0          22           0           1           1
+         inverterDL                  3           8           0           1           1
+         ----------------------------------------------------------------------------
+         TOTAL CELL = 4;  INSTANCE = 3;  GEOMETRY = 52;  LABEL = 0
+
+INFO:    Layer Summary:
+         ----------------------------------------------------------------------------
+             LAYER                              ID       HPN      HTC        FPN       FTC
+         ----------------------------------------------------------------------------
+         Bondpad                              1000         0         0         0         0
+         CapMetal                             1001         0         0         0         0
+         Cont                                 1002        11         0        11         0
+         ESDdummy                             1003         0         0         0         0
+         INDdummy                             1004         0         0         0         0
+         M1Resdum                             1005         0         0         0         0
+         M2Resdum                             1006         0         0         0         0
+         M3Resdum                             1007         0         0         0         0
+         M4Resdum                             1008         0         0         0         0
+         M5Resdum                             1009         0         0         0         0
+         M6Resdum                             1010         0         0         0         0
+         M7Resdum                             1011         0         0         0         0
+         M8Resdum                             1012         0         0         0         0
+         M9Resdum                             1013         0         0         0         0
+         M10Resdum                            1014         0         0         0         0
+         M11Resdum                            1015         0         0         0         0
+         Metal1                               1016        13         0        13         0
+         Metal2                               1017         0         0         0         0
+         Metal3                               1018         0         0         0         0
+         Metal4                               1019         0         0         0         0
+         Metal5                               1020         0         0         0         0
+         Metal6                               1021         0         0         0         0
+         Metal7                               1022         0         0         0         0
+         Metal8                               1023         0         0         0         0
+         Metal9                               1024         0         0         0         0
+         Metal10                              1025         0         0         0         0
+         Metal11                              1026         0         0         0         0
+         NPNdummy                             1027         0         0         0         0
+         Nburied                              1028         0         0         0         0
+         Nhvt                                 1029         0         0         0         0
+         Nimp                                 1030         3         0         3         0
+         Nlvt                                 1031         0         0         0         0
+         Nwell                                1032         1         0         1         0
+         Nzvt                                 1033         0         0         0         0
+         Oxide                                1034         8         0         8         0
+         Oxide_thk                            1035         0         0         0         0
+         PNPdummy                             1036         0         0         0         0
+         Phvt                                 1037         0         0         0         0
+         Pimp                                 1038         3         0         3         0
+         Plvt                                 1039         0         0         0         0
+         Poly                                 1040        13         0        13         0
+         Psub                                 1041         0         0         0         0
+         ResWdum                              1042         0         0         0         0
+         Resdum                               1043         0         0         0         0
+         SiProt                               1044         0         0         0         0
+         Via1                                 1045         0         0         0         0
+         Via2                                 1046         0         0         0         0
+         Via3                                 1047         0         0         0         0
+         Via4                                 1048         0         0         0         0
+         Via5                                 1049         0         0         0         0
+         Via6                                 1050         0         0         0         0
+         Via7                                 1051         0         0         0         0
+         Via8                                 1052         0         0         0         0
+         Via9                                 1053         0         0         0         0
+         Via10                                1054         0         0         0         0
+         metal1_conn_text                     1055         0         0         0         0
+         metal2_conn_text                     1056         0         0         0         0
+         metal3_conn_text                     1057         0         0         0         0
+         metal4_conn_text                     1058         0         0         0         0
+         metal5_conn_text                     1059         0         0         0         0
+         metal6_conn_text                     1060         0         0         0         0
+         metal7_conn_text                     1061         0         0         0         0
+         metal8_conn_text                     1062         0         0         0         0
+         metal9_conn_text                     1063         0         0         0         0
+         metal10_conn_text                    1064         0         0         0         0
+         metal11_conn_text                    1065         0         0         0         0
+         poly_conn_text                       1066         0         0         0         0
+         ----------------------------------------------------------------------------
+
+INFO:    CHIP EXTENT: 13450 -11050 14800 -8480
+
+
+INFO:    Ports ...
+         ========================================================================
+
+INFO:    Texts For Connectivity ...
+         ========================================================================
+
+INFO:    Texts For SELECT -LABEL ...
+         ========================================================================
+
+INFO:    Texts For EXPAND_TEXT_ORIGIN ...
+         ========================================================================
+
+INFO:    Texts For DFM_TEXT ...
+         ========================================================================
+
+INFO:    Layer Summary(Texts For Connectivity):
+         ----------------------------------------------------------------------------
+             LAYER                              ID       TEXTS
+         ----------------------------------------------------------------------------
+         ----------------------------------------------------------------------------
+
+INFO:    Layer Summary(Texts For SELECT -LABEL):
+         ----------------------------------------------------------------------------
+             LAYER                              ID       TEXTS
+         ----------------------------------------------------------------------------
+         ----------------------------------------------------------------------------
+
+INFO:    Layer Summary(Texts For EXPAND_TEXT_ORIGIN):
+         ----------------------------------------------------------------------------
+             LAYER                              ID       TEXTS
+         ----------------------------------------------------------------------------
+         ----------------------------------------------------------------------------
+
+INFO:    Layer Summary(Texts For DFM_TEXT):
+         ----------------------------------------------------------------------------
+             LAYER                              ID       TEXTS
+         ----------------------------------------------------------------------------
+         ----------------------------------------------------------------------------
+
+INFO:    Expanded Cell Summary
+         M1_PO_CDNS_1 is expanded.
+         nmos1v_CDNS_2 is expanded.
+         pmos1v_CDNS_3 is expanded.
+Pegasus is using 4 child process(es)
+Running jobs in child process...
+Running jobs in child process...
+Running jobs in child process...
+Running jobs in child process...
+Pegasus run completed successfully.
+INFO:    Generating summary in /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/PEGASUS_INT_RUNDIR_VD/inverterDL_layout_RingOsc/result.sum
+INFO:    All selected rules completed
+         Total CPU Time                    : 0(s)
+         Total Real Time                   : 32(s)
+         Total Original Geometry           : 52(52)
+         Total DRC RuleChecks              : 0
+         Total DRC Results                 : 0 (0)
+control: cell RingOsc inverterDL layout /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.cadence/pegasus/A22317671aic/presets/pegasusint/snapshot/default.layermap /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.cadence/pegasus/A22317671aic/presets/pegasusint/snapshot/default.objectmap
+control: window 0.000000 -5.575000 7.400000 0.000000
+control: ascrdb inverterDL_layout_RingOsc_drc.db
+control: virtuoso_host r2d2 47873
+control: display_master 2
+control: max_results 1000
+control: abort_on_layout_error 1
+control: select_check_file /dev/shm/checksla8684
+control: done
+INFO:    Worker 0 started on host r2d2 with 1 cpu(s)
+         CPU: Model: , OS: 	SUSE Linux Enterprise Server 15 SP7, Logical cores: 0, Physical cores: 0, Cache: 0 KB, CPU Speed: 0 MHz
+         Memory: MemTotal: 31686 MB,  MemFree: 422 MB,  SwapTotal: 30719 MB,  SwapFree: 25124 MB,  VmallocTotal: 33554431 MB,  VmallocUsed: 612 MB
+
+INFO:    DFII input summary
+         Date: Fri Nov 27 12:16:34 2026
+         Protocol: 12
+         Revision: IC23.1-64b.ISR14.32 main:1,send:1,util:1,init:1
+         Hierarchy: RingOsc/inverterDL/layout
+         Window: 0:-5.575  7.4:0
+         Layer map: /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.cadence/pegasus/A22317671aic/presets/pegasusint/snapshot/default.layermap
+         Object map: /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.cadence/pegasus/A22317671aic/presets/pegasusint/snapshot/default.objectmap
+         DFII data transfer finished
+
+INFO:    Cell Summary:
+         ----------------------------------------------------------------------------
+             CELL             INSTANCE    GEOMETRY      LABELS        HREF        FREF
+         ----------------------------------------------------------------------------
+         M1_PO_CDNS_1                0           3           0           1           1
+         nmos1v_CDNS_2               0          19           0           1           1
+         pmos1v_CDNS_3               0          22           0           1           1
+         inverterDL                  3           8           0           1           1
+         ----------------------------------------------------------------------------
+         TOTAL CELL = 4;  INSTANCE = 3;  GEOMETRY = 52;  LABEL = 0
+
+INFO:    Layer Summary:
+         ----------------------------------------------------------------------------
+             LAYER                              ID       HPN      HTC        FPN       FTC
+         ----------------------------------------------------------------------------
+         Bondpad                              1000         0         0         0         0
+         CapMetal                             1001         0         0         0         0
+         Cont                                 1002        11         0        11         0
+         ESDdummy                             1003         0         0         0         0
+         INDdummy                             1004         0         0         0         0
+         M1Resdum                             1005         0         0         0         0
+         M2Resdum                             1006         0         0         0         0
+         M3Resdum                             1007         0         0         0         0
+         M4Resdum                             1008         0         0         0         0
+         M5Resdum                             1009         0         0         0         0
+         M6Resdum                             1010         0         0         0         0
+         M7Resdum                             1011         0         0         0         0
+         M8Resdum                             1012         0         0         0         0
+         M9Resdum                             1013         0         0         0         0
+         M10Resdum                            1014         0         0         0         0
+         M11Resdum                            1015         0         0         0         0
+         Metal1                               1016        13         0        13         0
+         Metal2                               1017         0         0         0         0
+         Metal3                               1018         0         0         0         0
+         Metal4                               1019         0         0         0         0
+         Metal5                               1020         0         0         0         0
+         Metal6                               1021         0         0         0         0
+         Metal7                               1022         0         0         0         0
+         Metal8                               1023         0         0         0         0
+         Metal9                               1024         0         0         0         0
+         Metal10                              1025         0         0         0         0
+         Metal11                              1026         0         0         0         0
+         NPNdummy                             1027         0         0         0         0
+         Nburied                              1028         0         0         0         0
+         Nhvt                                 1029         0         0         0         0
+         Nimp                                 1030         3         0         3         0
+         Nlvt                                 1031         0         0         0         0
+         Nwell                                1032         1         0         1         0
+         Nzvt                                 1033         0         0         0         0
+         Oxide                                1034         8         0         8         0
+         Oxide_thk                            1035         0         0         0         0
+         PNPdummy                             1036         0         0         0         0
+         Phvt                                 1037         0         0         0         0
+         Pimp                                 1038         3         0         3         0
+         Plvt                                 1039         0         0         0         0
+         Poly                                 1040        13         0        13         0
+         Psub                                 1041         0         0         0         0
+         ResWdum                              1042         0         0         0         0
+         Resdum                               1043         0         0         0         0
+         SiProt                               1044         0         0         0         0
+         Via1                                 1045         0         0         0         0
+         Via2                                 1046         0         0         0         0
+         Via3                                 1047         0         0         0         0
+         Via4                                 1048         0         0         0         0
+         Via5                                 1049         0         0         0         0
+         Via6                                 1050         0         0         0         0
+         Via7                                 1051         0         0         0         0
+         Via8                                 1052         0         0         0         0
+         Via9                                 1053         0         0         0         0
+         Via10                                1054         0         0         0         0
+         metal1_conn_text                     1055         0         0         0         0
+         metal2_conn_text                     1056         0         0         0         0
+         metal3_conn_text                     1057         0         0         0         0
+         metal4_conn_text                     1058         0         0         0         0
+         metal5_conn_text                     1059         0         0         0         0
+         metal6_conn_text                     1060         0         0         0         0
+         metal7_conn_text                     1061         0         0         0         0
+         metal8_conn_text                     1062         0         0         0         0
+         metal9_conn_text                     1063         0         0         0         0
+         metal10_conn_text                    1064         0         0         0         0
+         metal11_conn_text                    1065         0         0         0         0
+         poly_conn_text                       1066         0         0         0         0
+         ----------------------------------------------------------------------------
+
+INFO:    CHIP EXTENT: 13450 -11050 14800 -8480
+
+
+INFO:    Ports ...
+         ========================================================================
+
+INFO:    Texts For Connectivity ...
+         ========================================================================
+
+INFO:    Texts For SELECT -LABEL ...
+         ========================================================================
+
+INFO:    Texts For EXPAND_TEXT_ORIGIN ...
+         ========================================================================
+
+INFO:    Texts For DFM_TEXT ...
+         ========================================================================
+
+INFO:    Layer Summary(Texts For Connectivity):
+         ----------------------------------------------------------------------------
+             LAYER                              ID       TEXTS
+         ----------------------------------------------------------------------------
+         ----------------------------------------------------------------------------
+
+INFO:    Layer Summary(Texts For SELECT -LABEL):
+         ----------------------------------------------------------------------------
+             LAYER                              ID       TEXTS
+         ----------------------------------------------------------------------------
+         ----------------------------------------------------------------------------
+
+INFO:    Layer Summary(Texts For EXPAND_TEXT_ORIGIN):
+         ----------------------------------------------------------------------------
+             LAYER                              ID       TEXTS
+         ----------------------------------------------------------------------------
+         ----------------------------------------------------------------------------
+
+INFO:    Layer Summary(Texts For DFM_TEXT):
+         ----------------------------------------------------------------------------
+             LAYER                              ID       TEXTS
+         ----------------------------------------------------------------------------
+         ----------------------------------------------------------------------------
+
+INFO:    Expanded Cell Summary
+         M1_PO_CDNS_1 is expanded.
+         nmos1v_CDNS_2 is expanded.
+         pmos1v_CDNS_3 is expanded.
+Pegasus is using 4 child process(es)
+Running jobs in child process...
+Running jobs in child process...
+Running jobs in child process...
+Running jobs in child process...
+Pegasus run completed successfully.
+INFO:    Generating summary in /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/PEGASUS_INT_RUNDIR_VD/inverterDL_layout_RingOsc/result.sum
+INFO:    All selected rules completed
+         Total CPU Time                    : 0(s)
+         Total Real Time                   : 40(s)
+         Total Original Geometry           : 52(52)
+         Total DRC RuleChecks              : 0
+         Total DRC Results                 : 0 (0)
+control: cell RingOsc inverterDL layout /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.cadence/pegasus/A22317671aic/presets/pegasusint/snapshot/default.layermap /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.cadence/pegasus/A22317671aic/presets/pegasusint/snapshot/default.objectmap
+control: window 0.000000 -5.575000 7.400000 0.000000
+control: ascrdb inverterDL_layout_RingOsc_drc.db
+control: virtuoso_host r2d2 36207
+control: display_master 2
+control: max_results 1000
+control: abort_on_layout_error 1
+control: select_check_file /dev/shm/checksoa8684
+control: done
+INFO:    Worker 0 started on host r2d2 with 1 cpu(s)
+         CPU: Model: , OS: 	SUSE Linux Enterprise Server 15 SP7, Logical cores: 0, Physical cores: 0, Cache: 0 KB, CPU Speed: 0 MHz
+         Memory: MemTotal: 31686 MB,  MemFree: 418 MB,  SwapTotal: 30719 MB,  SwapFree: 25124 MB,  VmallocTotal: 33554431 MB,  VmallocUsed: 612 MB
+
+INFO:    DFII input summary
+         Date: Fri Nov 27 12:17:55 2026
+         Protocol: 12
+         Revision: IC23.1-64b.ISR14.32 main:1,send:1,util:1,init:1
+         Hierarchy: RingOsc/inverterDL/layout
+         Window: 0:-5.575  7.4:0
+         Layer map: /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.cadence/pegasus/A22317671aic/presets/pegasusint/snapshot/default.layermap
+         Object map: /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.cadence/pegasus/A22317671aic/presets/pegasusint/snapshot/default.objectmap
+         DFII data transfer finished
+
+INFO:    Cell Summary:
+         ----------------------------------------------------------------------------
+             CELL             INSTANCE    GEOMETRY      LABELS        HREF        FREF
+         ----------------------------------------------------------------------------
+         M1_PO_CDNS_1                0           3           0           1           1
+         nmos1v_CDNS_2               0          19           0           1           1
+         pmos1v_CDNS_3               0          22           0           1           1
+         inverterDL                  3           9           0           1           1
+         ----------------------------------------------------------------------------
+         TOTAL CELL = 4;  INSTANCE = 3;  GEOMETRY = 53;  LABEL = 0
+
+INFO:    Layer Summary:
+         ----------------------------------------------------------------------------
+             LAYER                              ID       HPN      HTC        FPN       FTC
+         ----------------------------------------------------------------------------
+         Bondpad                              1000         0         0         0         0
+         CapMetal                             1001         0         0         0         0
+         Cont                                 1002        11         0        11         0
+         ESDdummy                             1003         0         0         0         0
+         INDdummy                             1004         0         0         0         0
+         M1Resdum                             1005         0         0         0         0
+         M2Resdum                             1006         0         0         0         0
+         M3Resdum                             1007         0         0         0         0
+         M4Resdum                             1008         0         0         0         0
+         M5Resdum                             1009         0         0         0         0
+         M6Resdum                             1010         0         0         0         0
+         M7Resdum                             1011         0         0         0         0
+         M8Resdum                             1012         0         0         0         0
+         M9Resdum                             1013         0         0         0         0
+         M10Resdum                            1014         0         0         0         0
+         M11Resdum                            1015         0         0         0         0
+         Metal1                               1016        14         0        14         0
+         Metal2                               1017         0         0         0         0
+         Metal3                               1018         0         0         0         0
+         Metal4                               1019         0         0         0         0
+         Metal5                               1020         0         0         0         0
+         Metal6                               1021         0         0         0         0
+         Metal7                               1022         0         0         0         0
+         Metal8                               1023         0         0         0         0
+         Metal9                               1024         0         0         0         0
+         Metal10                              1025         0         0         0         0
+         Metal11                              1026         0         0         0         0
+         NPNdummy                             1027         0         0         0         0
+         Nburied                              1028         0         0         0         0
+         Nhvt                                 1029         0         0         0         0
+         Nimp                                 1030         3         0         3         0
+         Nlvt                                 1031         0         0         0         0
+         Nwell                                1032         1         0         1         0
+         Nzvt                                 1033         0         0         0         0
+         Oxide                                1034         8         0         8         0
+         Oxide_thk                            1035         0         0         0         0
+         PNPdummy                             1036         0         0         0         0
+         Phvt                                 1037         0         0         0         0
+         Pimp                                 1038         3         0         3         0
+         Plvt                                 1039         0         0         0         0
+         Poly                                 1040        13         0        13         0
+         Psub                                 1041         0         0         0         0
+         ResWdum                              1042         0         0         0         0
+         Resdum                               1043         0         0         0         0
+         SiProt                               1044         0         0         0         0
+         Via1                                 1045         0         0         0         0
+         Via2                                 1046         0         0         0         0
+         Via3                                 1047         0         0         0         0
+         Via4                                 1048         0         0         0         0
+         Via5                                 1049         0         0         0         0
+         Via6                                 1050         0         0         0         0
+         Via7                                 1051         0         0         0         0
+         Via8                                 1052         0         0         0         0
+         Via9                                 1053         0         0         0         0
+         Via10                                1054         0         0         0         0
+         metal1_conn_text                     1055         0         0         0         0
+         metal2_conn_text                     1056         0         0         0         0
+         metal3_conn_text                     1057         0         0         0         0
+         metal4_conn_text                     1058         0         0         0         0
+         metal5_conn_text                     1059         0         0         0         0
+         metal6_conn_text                     1060         0         0         0         0
+         metal7_conn_text                     1061         0         0         0         0
+         metal8_conn_text                     1062         0         0         0         0
+         metal9_conn_text                     1063         0         0         0         0
+         metal10_conn_text                    1064         0         0         0         0
+         metal11_conn_text                    1065         0         0         0         0
+         poly_conn_text                       1066         0         0         0         0
+         ----------------------------------------------------------------------------
+
+INFO:    CHIP EXTENT: 13350 -11050 14800 -8480
+
+
+INFO:    Ports ...
+         ========================================================================
+
+INFO:    Texts For Connectivity ...
+         ========================================================================
+
+INFO:    Texts For SELECT -LABEL ...
+         ========================================================================
+
+INFO:    Texts For EXPAND_TEXT_ORIGIN ...
+         ========================================================================
+
+INFO:    Texts For DFM_TEXT ...
+         ========================================================================
+
+INFO:    Layer Summary(Texts For Connectivity):
+         ----------------------------------------------------------------------------
+             LAYER                              ID       TEXTS
+         ----------------------------------------------------------------------------
+         ----------------------------------------------------------------------------
+
+INFO:    Layer Summary(Texts For SELECT -LABEL):
+         ----------------------------------------------------------------------------
+             LAYER                              ID       TEXTS
+         ----------------------------------------------------------------------------
+         ----------------------------------------------------------------------------
+
+INFO:    Layer Summary(Texts For EXPAND_TEXT_ORIGIN):
+         ----------------------------------------------------------------------------
+             LAYER                              ID       TEXTS
+         ----------------------------------------------------------------------------
+         ----------------------------------------------------------------------------
+
+INFO:    Layer Summary(Texts For DFM_TEXT):
+         ----------------------------------------------------------------------------
+             LAYER                              ID       TEXTS
+         ----------------------------------------------------------------------------
+         ----------------------------------------------------------------------------
+
+INFO:    Expanded Cell Summary
+         M1_PO_CDNS_1 is expanded.
+         nmos1v_CDNS_2 is expanded.
+         pmos1v_CDNS_3 is expanded.
+Pegasus is using 4 child process(es)
+Running jobs in child process...
+Running jobs in child process...
+Running jobs in child process...
+Running jobs in child process...
+Pegasus run completed successfully.
+INFO:    Generating summary in /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/PEGASUS_INT_RUNDIR_VD/inverterDL_layout_RingOsc/result.sum
+INFO:    All selected rules completed
+         Total CPU Time                    : 0(s)
+         Total Real Time                   : 122(s)
+         Total Original Geometry           : 53(53)
+         Total DRC RuleChecks              : 0
+         Total DRC Results                 : 0 (0)

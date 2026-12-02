@@ -1,0 +1,5 @@
+{"index": 3, "analyses": false, "uniqueName": "S5_Tran", "name": "S5_Tran", "convertedExpression": "VT(\"/net9\")", "spec": false, "evalType": false, "signalNames": false}
+{"index": 9, "analyses": false, "uniqueName": "Osc_output", "name": "Osc_output", "convertedExpression": "VT(\"/net1\")", "spec": false, "evalType": false, "signalNames": false}
+{"index": 5, "analyses": false, "uniqueName": "S9_Tran", "name": "S9_Tran", "convertedExpression": "VT(\"/I7/OUT\")", "spec": false, "evalType": false, "signalNames": false}
+{"index": 1, "analyses": false, "uniqueName": "S1_Tran", "name": "S1_Tran", "convertedExpression": "VT(\"/net8\")", "spec": false, "evalType": false, "signalNames": false}
+{"index": 7, "analyses": false, "uniqueName": "S10_Tran", "name": "S10_Tran", "convertedExpression": "VT(\"/C2/PLUS\")", "spec": false, "evalType": false, "signalNames": false}

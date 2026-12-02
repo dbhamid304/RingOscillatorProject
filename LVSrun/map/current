@@ -1,0 +1,12 @@
+(
+  ( nil 
+    repList  " auLvs schematic"
+    stopList " auLvs"
+  )
+  ( model
+    ("RingOsc/1xBuffer/schematic" "1xBuffer")
+    ("RingOsc/RingOsc/schematic" "RingOsc")
+    ("RingOsc/RingOscTop/schematic" "RingOscTop")
+    ("RingOsc/inverter/schematic" "inverter")
+  )
+)

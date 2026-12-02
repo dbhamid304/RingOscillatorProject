@@ -1,0 +1,17 @@
+case	"preserve"
+convertDot	"node"
+convertPin	"geometryAndText"
+hierDepth	32
+labelCase	"preserve"
+labelDepth	32
+library	"RingOsc"
+logFile	"/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/LVSrun/PIPO1.LOG"
+maxVertices	2048
+pinAttNum	0
+runDir	"/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/LVSrun"
+strmFile	"/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/LVSrun/RingOscTop.gds.gz"
+strmVersion	5
+techLib	"gpdk045"
+topCell	"RingOscTop"
+view	"layout"
+enableColoring

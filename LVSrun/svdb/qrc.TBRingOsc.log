@@ -1,0 +1,188 @@
+
+
+  Cadence Quantus Extraction - 64-bit Parasitic Extractor - Version
+24.1.0-p089 Wed Dec 18 09:25:34 PST 2024
+---------------------------------------------------------------------------------------------------------------
+                                  Copyright 2024 Cadence Design Systems,
+Inc.
+
+
+
+INFO (EXTQRCXLOG-128) : Quantus command line:
+ Started at: 2026-Nov-29 11:15:38 (2026-Nov-29 11:15:38 GMT)
+ Executable:
+/eda/cadence/QUANTUS241/tools.lnx86/extraction/bin/64bit/quantus
+ Options:     -log_file
+/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/LVSrun/svdb/qrc.TBRingOsc.log
+-cmd
+/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/LVSrun/svdb/qrc.TBRingOsc.ccl
+ Current working directory:
+/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject
+
+
+INFO (EXTQRCXLOG-103) : The Command File Options for the current Quantus run are as follows:
+
+capacitance \
+	 -decoupling_factor 1.0 \
+	 -ground_net "VSS"
+extract \
+	 -selection "all" \
+	 -type "rc_coupled"
+extraction_setup \
+	 -array_vias_spacing "auto" \
+	 -max_fracture_length infinite \
+	 -max_fracture_length_unit "MICRONS" \
+	 -net_name_space "LAYOUT" \
+	 -split_via_by_unit_area false
+filter_coupling_cap \
+	 -coupling_cap_threshold_absolute 0.01 \
+	 -coupling_cap_threshold_relative 0.001
+filter_res \
+	 -merge_parallel_res false \
+	 -min_res 0.001
+input_db -type pegasus \
+	 -directory_name "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/LVSrun/svdb" \
+	 -hierarchy_delimiter "/" \
+	 -library_definitions_file "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/cds.lib" \
+	 -run_name "TBRingOsc"
+log_file \
+	 -file_name "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/LVSrun/svdb/qrc.TBRingOsc.log"
+output_db -type spice \
+	 -device_finger_delimiter "@" \
+	 -hierarchy_delimiter "/" \
+	 -include_cap_model "false" \
+	 -include_parasitic_cap_model "false" \
+	 -include_parasitic_res_model "comment" \
+	 -include_res_model "false" \
+	 -sub_node_char "#"
+output_setup \
+	 -directory_name "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/LVSrun/svdb" \
+	 -file_name "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/TBRingOsc.dspf" \
+	 -net_name_space "SCHEMATIC" \
+	 -temporary_directory_name "TBRingOsc"
+process_technology \
+	 -technology_corner \
+		"rcx_worst" \
+	 -technology_library_file "/eda/pdks/GPDK045/pvtech.lib" \
+	 -technology_name "gpdk045_pvs" \
+	 -temperature \
+		"25.0"
+
+
+WARNING (EXTQRCXOPT-381) : The output_db -hierarchy_delimiter option value cannot be an empty string.
+It is now set to be the same as that of the input_db -hierarchy_delimiter
+option. If input_db -hierarchy_delimiter is not set, then output_db
+-hierarchy_delimiter is set to the default value ("/" character).
+-------------------------------------------------------------------------------------
+Sun Nov 29 11:15:39 2026: BEGIN INPUT stage
+-------------------------------------------------------------------------------------
+-------------------------------------------------------------------------------------
+Sun Nov 29 11:15:39 2026: DONE INPUT stage
+-------------------------------------------------------------------------------------
+-------------------------------------------------------------------------------------
+INPUT stage summary:
+-------------------------------------------------------------------------------------
+ Number of CPUs requested:		1
+ Techfile(s):
+    /eda/pdks/GPDK045/qrc/rcworst/qrcTechFile; process name: GPDK45_rcworst
+
+ License(s) used:	QTS300 (x1)
+
+ Techgen compilation option(s):
+    -techdir /eda/pdks/GPDK045/qrc/rcworst -inc /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/LVSrun/svdb/TBRingOsc/TBRingOsc.ilf -lvs /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/LVSrun/svdb/TBRingOsc/TBRingOsc.xcn -p2lvs /eda/pdks/GPDK045/qrc/rcworst/qrcTechFile -reseqn -sw3d -p poly_conn,allGate,Oxide -canonical_res_caps -length_units meters -exclude_gate_res -cap_ground_layer psubstrate /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/LVSrun/svdb/TBRingOsc
+
+ Input files:
+    /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/LVSrun/svdb/TBRingOsc.agf
+    /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/LVSrun/svdb/TBRingOsc.devtab
+    /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/LVSrun/svdb/TBRingOsc.gds.map
+    /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/LVSrun/svdb/TBRingOsc.ixf
+    /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/LVSrun/svdb/TBRingOsc.lph
+    /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/LVSrun/svdb/TBRingOsc.lvsfile
+    /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/LVSrun/svdb/TBRingOsc.nxf
+    /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/LVSrun/svdb/TBRingOsc.ports
+    /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/LVSrun/svdb/TBRingOsc.sph
+    /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/LVSrun/svdb/TBRingOsc_pin_xy.spi
+
+ Design data:
+    global nets:                  0
+
+ Peak memory:	221 MB
+
+ Messages:
+    INFO (CAPGEN-41199): 
+    
+    
+    Techgen -trans results will be written to directory: /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/LVSrun/svdb/TBRingOsc
+    
+    INFO (CAPGEN-41737): Lvs connect layers Bondpad CapMetal Nburied ind10 ind11 ind_ct npn_emit pnp_emit are not mapped in layer_setup file
+    
+    INFO (CAPGEN-41809):  Lvs connect via bp_tap ind_via_diva via10_nodev ptap ntap nb_tap are not mapped in layer_setup file.
+    
+    WARNING (AGDSEXT-30124): The <design>.props file is not available. The CCL option "input_db calibre/pvs/pegasus -device_properties_file <filename>" can be used to specify the .props file. 
+    
+    INFO (AGDSEXT-30016): 
+    setting dbunit 5e-10 1 5e-10
+    
+-------------------------------------------------------------------------------------
+Sun Nov 29 11:15:39 2026: BEGIN EXTRACTION stage
+-------------------------------------------------------------------------------------
+-------------------------------------------------------------------------------------
+Sun Nov 29 11:15:48 2026: DONE EXTRACTION stage
+-------------------------------------------------------------------------------------
+-------------------------------------------------------------------------------------
+EXTRACTION stage summary:
+-------------------------------------------------------------------------------------
+ Design data:
+    LVS nets:                     28
+    signal nets:                  28
+    floating nets:                0
+    ground net name:              gnd!
+
+ Peak memory:	221 MB
+
+-------------------------------------------------------------------------------------
+Sun Nov 29 11:15:48 2026: BEGIN OUTPUT stage
+-------------------------------------------------------------------------------------
+-------------------------------------------------------------------------------------
+Sun Nov 29 11:15:48 2026: DONE OUTPUT stage
+-------------------------------------------------------------------------------------
+-------------------------------------------------------------------------------------
+OUTPUT stage summary:
+-------------------------------------------------------------------------------------
+ Reduction statistics:
+    Dangling Rs removed:          51
+    Merged Parallel Rs:           0
+    Mfactor Merged devices:       0
+    Rs shorted by min_res option: 0
+    Merged Parallel Self Caps:    0
+    CCs filtered by minC option:  54
+    Shorted Incomplete Nets:      0
+ Output statistics:
+    R: 316
+    C: 1109
+    L: 0
+
+ Peak memory:	221 MB
+
+ Messages:
+    WARNING (XREDUCE-199164): Removing short between NET=2 and NET=7. setenv DISABLE_LVS_SHORT_CHECK Y to skip this removal
+    
+    WARNING (XREDUCE-199164): Removing short between NET=2 and NET=5. setenv DISABLE_LVS_SHORT_CHECK Y to skip this removal
+    
+    WARNING (XREDUCE-199164): Removing short between NET=2 and NET=6. setenv DISABLE_LVS_SHORT_CHECK Y to skip this removal
+    
+-------------------------------------------------------------------------------------
+
+INFO (LBRCXM-920): Host name and peak memory report
+ Host Name:                    r2d2
+ Peak memory used:             221 MB (sampled at 15s intervals)
+
+INFO (LBRCXM-702): Run ended: Sun Nov 29 11:15:49 2026
+
+
+INFO (LBRCXM-805): Quantus run took:  7s user, 2s sys, 11s elapsed
+
+
+INFO (LBRCXM-708): *****  Quantus terminated normally  *****
+
+

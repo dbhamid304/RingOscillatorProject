@@ -1,0 +1,9 @@
+# SVDB: Port Table (ports)
+# SVDB: Layout Primary TBRingOsc
+OUT 15 OUT 19870 47110 metal1_conn
+OUT 18 OUT 53900 47480 metal1_conn
+OUT 21 OUT 83630 30000 metal1_conn
+gnd! 4 gnd! 32640 60 metal1_conn
+IN 1 IN 6560 50150 metal1_conn
+OUT 16 OUT 36980 47440 metal1_conn
+vdd! 5 vdd! 32640 65220 metal1_conn

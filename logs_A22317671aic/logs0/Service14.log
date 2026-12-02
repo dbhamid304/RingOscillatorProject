@@ -1,0 +1,275 @@
+\# Program start time:     UTC 2026.11.29 09:53:07.311
+\# Local time: GMT (UTC+00:00) 2026.11.29 09:53:07.311
+\o Program:		@(#)$CDS: Virtuoso Studio version IC23.1-64b 04/22/2025 22:42 (sjfhw318) $
+\o Hierarchy:		/eda/cadence/IC231/tools.lnx86/dfII/
+\o Sub version:		sub-version  IC23.1-64b.ISR14.32  (64-bit addresses)
+\# Command line:	/eda/cadence/IC231/tools.lnx86/dfII/bin/64bit/virtuoso -beanhost r2d2 -beanport 11917 -beanbinlog  -beanLogFile /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/amps_Service14.log -mpssession virtuoso18151 -mpshost r2d2 -davinciService DaVinciService_18151_1795943213 -scopedPid 18151 -axlSession fnxSession5 -axlServiceIdFlag 14 -uuid d5895ef8-db3f-4d06-b06a-12a8e87ed92e -heartbeat /dev/shm/swift-heartbeat.SiX8uNHyRp -log /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service14.log -adeBrokerAddress r2d2:40507 -noautostart -nographE -lscs 000175E1894CBE06FF0966E38F1FFC06BC4D65E7F81ACA318D7A02D1FD2DFC06BC4D5CD1BF2BCC32867F66E3A12FFC06BC4D66E38F1FFC06BC4D0DE8791E0A07D74600001E7A -interactive -offlineExprEval -upfrontMode -fenixMode assembler -heartbeatTimeout  -lingerTimeout 300 -pointlifetime -1
+\# Host name (type):	r2d2 (x86_64)
+\# Operating system:	Linux 6.4.0-150700.53.78-default #1 SMP PREEMPT_DYNAMIC Fri Aug  7 14:17:23 UTC 2026 (adae288)
+\# Linux /etc/issue:	Welcome to SUSE Linux Enterprise Server 15 SP7  (x86_64) - Kernel \r (\l).
+\# Linux /etc/issue:	eth0: \4{eth0} \6{eth0}
+\# X display name (WxH):	:7878 (1024x868)
+\# Available geometry:			TL(0:0) BR(1023:867)
+\# X server:			The X.Org Foundation
+\# Depth of Visual (Root):	24 (24)
+\# Number of Planes Used:	24
+\# X version:		11.0 (vendor release 12101015)
+\# X resource pool:	base 0x200000, mask 0xfffff (1048575), shift 0
+\# 			current id 0x0, current max 0xffffa (1048570)
+\# *WARNING* The size of the ID pool for X resources is 1048570 which is smaller than expected.
+\# *WARNING* Reconfigure your Xserver to increase the size to 2000000 or more for prolonged use.
+\# Max data seg size:	     unlimited
+\# Max process size:	     unlimited
+\# Initial sbrk value:	      1,141 MB
+\# Available memory:	     55,433 MB
+\# System memory:	     62,407 MB
+\# Maximum memory size:	     61,443 MB
+\# Max mem available:	     55,611 MB
+\# Initial memory used:	        177 MB
+\#        process size:	      1,589 MB
+\# Thread usage limits (effective/default):	maxthreads 126638/126638 maxload 10.00/10.00
+\# Qt version:		5.15.9
+\# Window Manager:	other
+\# User Name:		A22317671aic
+\o Working Directory:	r2d2:/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject
+\# Process Id:		1800
+\o 
+\o COPYRIGHT (C) 1992-2025  CADENCE DESIGN SYSTEMS INC.  ALL RIGHTS RESERVED.
+\o           (C) 1992-2025  UNIX SYSTEMS Laboratories INC.,
+\o                          Reproduced with permission.
+\o 
+\o This Cadence Design Systems program and online documentation are
+\o proprietary/confidential information and may be disclosed/used only
+\o as authorized in a license agreement controlling such use and disclosure.
+\o 
+\o           RESTRICTED RIGHTS NOTICE (SHORT FORM)
+\o Use/reproduction/disclosure is subject to restriction
+\o set forth at FAR 1252.227-19 or its equivalent.
+\o Loading geView.cxt 
+\o Loading menuBuilder.cxt 
+\o Loading im.cxt 
+\o Loading schView.cxt 
+\o Loading selectSv.cxt 
+\o Loading pegasusui.cxt
+\o Loading wireEdit.cxt 
+\o Loading pte2.cxt 
+\o Loading xlUI.cxt 
+\o Loading auCore.cxt 
+\o Loading vhdl.cxt 
+\o Loading seismic.cxt 
+\o Loading ci.cxt 
+\o Loading layers.cxt 
+\o Loading drv.cxt 
+\o Loading ams.cxt 
+\o Loading oasis.cxt 
+\o Loading dal.cxt 
+\o Loading awv.cxt 
+\o Loading socket.cxt 
+\o Loading analog.cxt 
+\o Loading par.cxt 
+\o Loading asimenv.cxt 
+\o Loading alvs.cxt 
+\o Loading caa.cxt 
+\o Loading amps.cxt 
+\o Loading adexlCore.cxt 
+\# Memory report: using         299 MB, process size 1,757 MB at UTC 2026.11.29 09:53:09.148
+\o Loading adexl.cxt 
+\o *Info*    Exporting services from client ... 
+\o 
+\o Loading adexlDM.cxt 
+\o Loading cpf.cxt 
+\o Loading cli.cxt 
+\o Loading lp.cxt 
+\o Loading sipLayout.cxt 
+\o Loading viva.cxt 
+\o Loading diagCenter.cxt 
+\o INFO (ELI-00333) License program mode is LSCS.
+\# [09:53:07.460225] Configured Lic search path (23.02-s006): 53419@136.206.217.125
+\o INFO (ELI-00302) Connecting to parent process (session=virtuoso18151, host=r2d2). Connection mode is LSCS. Total timeout is 180 seconds. Connection timeout is 90 seconds.
+\o INFO (ELI-00303) Step 1: Connecting to parent. Time spent is 0 seconds.
+\o INFO (ELI-00304) The registration of the child 1800 within 90 seconds is being processed...
+\o INFO (ELI-00305) The result of registration is true. Time spent is 0 seconds.
+\o INFO (ELI-00308) The connection has ended. Result is true. Total time spent is 0 seconds.
+\w *WARNING* The directory: '/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/BGR_Circuit' does not exist
+\w 	but was defined in libFile '/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/cds.lib' for Lib 'BGR_Circuit'.
+\w *WARNING* The directory: '/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/TB_BGR' does not exist
+\w 	but was defined in libFile '/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/cds.lib' for Lib 'TB_BGR'.
+\p > 
+\o Loading le.cxt 
+\o Loading tilp.cxt 
+\o Loading validator.cxt 
+\o Loading vrf.cxt 
+\o Loading multiTechPlugin.cxt 
+\o Loading exportDie.cxt 
+\# Loading perfDiag...
+\# (PerfDiag): Set GDB path to environment variable 'gdbPath' (gdb).
+\# The Health Monitor tool is installed. You can access it from CIW - Tools - Diagnostic Center or use the shell command 'cdsPerfDiag -p 1800' to open it when Virtuoso freezes.
+\# (PerfDiag): Use backtrace from GLIBC.
+\i _axlRunServices()
+\# [09:53:10.246082] Periodic Lic check successful
+\# [09:53:10.246083] Feature usage summary:
+\o Loading simui.cxt 
+\o [2026-11-29 09:53:10.271 Z] [PROCESS] [cadence.virtuoso.ade.services] - Netlist Service has successfully started. Waiting for incoming messages ... {"jobid": "14", "hostname": "r2d2", "processid": 1800, "logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service14.log"}
+\o [2026-11-29 09:53:10.314 Z] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "14", "history": "MonteCarlo.0", "point": 0, "testname": "RingOsc_TBRingOsc_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "MonteCarlo.0", "logFile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service14.log", "logFileSize": "5736", "category": "point-netlist"}
+\# Memory report: using         439 MB, process size 2,283 MB at UTC 2026.11.29 09:53:11.355
+\# Unzipping history /home/een1104_2627/A22317671aic/EEN1104_labs/4_Bandgap/RingOsc/TBRingOsc/maestro/history/MonteCarlo.0.zip::historyData.sdb
+\o Loading vqp.cxt 
+\o Loading vdsil.cxt 
+\o *Warning* AXL Context Manager : job 14 is already registered. 
+\o 
+\o Loading hdlPkg.cxt 
+\o 
+\o 
+\o *Info*    Configuring the session ...
+\o 
+\o 	Library      = RingOsc
+\o 	Cell         = TBRingOsc
+\o 	View         = schematic
+\o 	Simulator    = spectre
+\o 	State Path   = $AXL_SETUPDB_DIR/test_states
+\o 	State Name   = MonteCarlo.0
+\o 	Results DB   = /home/een1104_2627/A22317671aic/EEN1104_labs/4_Bandgap/RingOsc/TBRingOsc/maestro/results/maestro/MonteCarlo.0.rdb
+\o 	Results Dir  = /home/een1104_2627/A22317671aic/simulation/RingOsc/TBRingOsc/maestro/results/maestro/MonteCarlo.0/1/RingOsc_TBRingOsc_1
+\o 	Results Loc  = /home/een1104_2627/A22317671aic/simulation/RingOsc/TBRingOsc/maestro/results/maestro
+\o 	Project Dir  = /home/een1104_2627/A22317671aic/simulation
+\o 	Setup DB loc = /home/een1104_2627/A22317671aic/EEN1104_labs/4_Bandgap/RingOsc/TBRingOsc/maestro
+\o 	File Encoding = 0
+\o 
+\o 
+\w *WARNING* The directory: '/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/BGR_Circuit' does not exist
+\w 	but was defined in libFile '/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/cds.lib' for Lib 'BGR_Circuit'.
+\w *WARNING* The directory: '/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/TB_BGR' does not exist
+\w 	but was defined in libFile '/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/cds.lib' for Lib 'TB_BGR'.
+\o Loading gpdk045/libInit.il ...
+\o 	Loading gpdk045/loadCxt.ile ... done!
+\o 	Loading context 'gpdk045' from library 'gpdk045' ... done!
+\o 	Loading context 'pdkUtils' from library 'gpdk045' ... done!
+\o 	Loading gpdk045/gpdk045_customFilter.il ... done!
+\o 	Loading gpdk045/libInitCustomExit.il ... 
+\o 	Loading Environment Settings ...
+\o 	Loading Model Management File ...
+\o Loading spectrei.cxt 
+\o Loading devCheck.cxt 
+\o Loading relXpert.cxt 
+\o Loading hspiceD.cxt 
+\o Loading spectreinl.cxt 
+\o Loading UltraSim.cxt 
+\o Loading msgHandler.cxt 
+\o Loading AMSOSS.cxt 
+\o Loading AMS.cxt 
+\o 	Loading gpdk045/gpdk045_PDKRegistrations.il ... done!
+\o 
+\o   *************************************************************           
+\o   *              Cadence Design Systems, Inc.                 *           
+\o   *                                                           *           
+\o   *                    Generic 45nm PDK                       *           
+\o   *                        (gpdk045)                          *           
+\o   *                                                           *           
+\o   *************************************************************           
+\o 	
+\o 
+\o 	VERSION: 6.0 (09-September-2019)
+\o 
+\o done!
+\o Loaded gpdk045/libInit.il successfully!
+\o 
+\o *Info*    The auto suspension is disabled.
+\o 
+\o Loading elec.cxt 
+\o [2026-11-29 09:53:13.671 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Setting dspf2adeEnabled on oasis_session in _axlRunTestNetlister {"jobid": "14", "history": "MonteCarlo.0", "point": 0, "testname": "RingOsc_TBRingOsc_1", "isDspf2ADEEnabled": false}
+\o [2026-11-29 09:53:13.671 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Started preparing netlist {"jobid": "14", "history": "MonteCarlo.0", "point": 0, "testname": "RingOsc_TBRingOsc_1", "testnameKey": "RingOsc_TBRingOsc_1", "event": "start", "category": "design-netlist"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Loading monte.cxt 
+\o Reusing AHDL Data dir
+\o 
+\o *Info*    Data Directory    =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/TBRingOsc/maestro/results/maestro/MonteCarlo.0/psf/RingOsc_TBRingOsc_1
+\o 
+\o generate netlist...
+\o Loading hnlInit.cxt 
+\o Loading seCore.cxt 
+\o Begin Incremental Netlisting Nov 29 09:53:13 2026
+\o WARNING (OSSHNL-225): The design variable 'temperature', used in the last netlisting session in the current
+\o run directory is not used in this netlisting session. The netlist(s) generated
+\o in the last netlisting session cannot be reused for incremental netlisting.
+\o Therefore re-netlisting the design.
+\o 
+\o INFO (ADE-6052): Lib/Cell/View 'RingOsc/1xBuffer/schematic' has been renamed to 'RingOsc_1xBuffer_schematic' in the netlist.
+\o Loading json.cxt 
+\o End netlisting Nov 29 09:53:13 2026
+\o 
+\o Netlisting Statistics:
+\o 	Number of components:   29
+\o 
+\o 	Elapsed time:          0.0s
+\o Errors: 0	Warnings: 0
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-11-29 09:53:14.157 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished preparing netlist {"jobid": "14", "history": "MonteCarlo.0", "point": 0, "testname": "RingOsc_TBRingOsc_1", "testnameKey": "RingOsc_TBRingOsc_1", "event": "finish", "category": "design-netlist"}
+\o [2026-11-29 09:53:16.207 Z] [EVENT] [cadence.virtuoso.ade.services.netlister] - GroupPoints {"jobid": "14", "history": "MonteCarlo.0", "point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "GroupPoints", "EventSource": "Netlist Service", "Points": "1:1:200", "HistoryName": "MonteCarlo.0", "logFile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service14.log", "logFileSize": "11622", "category": "point-netlist"}
+\o [2026-11-29 09:53:16.207 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "14", "history": "MonteCarlo.0", "point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "start", "category": "point-netlist"}
+\# Unzipping history /home/een1104_2627/A22317671aic/EEN1104_labs/4_Bandgap/RingOsc/TBRingOsc/maestro/history/MonteCarlo.0.zip::historyData.sdb
+\o *Warning* AXL Context Manager : job 14 is already registered. 
+\o 
+\o 
+\o 
+\o *Info*    Configuring the session ...
+\o 
+\o 	Library      = RingOsc
+\o 	Cell         = TBRingOsc
+\o 	View         = schematic
+\o 	Simulator    = spectre
+\o 	State Path   = $AXL_SETUPDB_DIR/test_states
+\o 	State Name   = MonteCarlo.0
+\o 	Results DB   = /home/een1104_2627/A22317671aic/EEN1104_labs/4_Bandgap/RingOsc/TBRingOsc/maestro/results/maestro/MonteCarlo.0.rdb
+\o 	Results Dir  = /home/een1104_2627/A22317671aic/simulation/RingOsc/TBRingOsc/maestro/results/maestro/MonteCarlo.0/1/RingOsc_TBRingOsc_1
+\o 	Results Loc  = /home/een1104_2627/A22317671aic/simulation/RingOsc/TBRingOsc/maestro/results/maestro
+\o 	Project Dir  = /home/een1104_2627/A22317671aic/simulation
+\o 	Setup DB loc = /home/een1104_2627/A22317671aic/EEN1104_labs/4_Bandgap/RingOsc/TBRingOsc/maestro
+\o 	File Encoding = 0
+\o 
+\o 
+\o 
+\o *Info*    The auto suspension is disabled.
+\o 
+\o [2026-11-29 09:53:16.838 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "14", "history": "MonteCarlo.0", "point": 1, "testname": "RingOsc_TBRingOsc_1"}
+\# Available memory:         55,422 MB at UTC 2026.11.29 09:53:17.101
+\# Memory report: Maximum memory size now 55,963 MB at UTC 2026.11.29 09:53:17.101
+\# Thread usage report: 9 active threads, active load 1.40 at UTC 2026.11.29 09:53:17.102
+\# Memory report: using         541 MB, process size 2,387 MB at UTC 2026.11.29 09:53:17.102
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var temperature = "25.0"
+\o Setting temp(T) = 25.0
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/TBRingOsc/maestro/results/maestro/MonteCarlo.0/1/RingOsc_TBRingOsc_1/groupRunDataDir/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/een1104_2627/A22317671aic/simulation/RingOsc/TBRingOsc/maestro/results/maestro/MonteCarlo.0/1/RingOsc_TBRingOsc_1/groupRunDataDir
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-11-29 09:53:17.299 Z] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 943.5156 MBytes, peak memory used: 943.5156 MBytes {"jobid": "14", "hostname": "r2d2", "processid": 1800, "history": "MonteCarlo.0", "testname": "RingOsc_TBRingOsc_1", "point": 1, "logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service14.log"}
+\o [2026-11-29 09:53:17.300 Z] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "14", "history": "MonteCarlo.0", "point": 1, "testname": "RingOsc_TBRingOsc_1", "event": "finish", "category": "point-netlist"}
+\o **** stopping dspf2oa stdobj@0x57780d28 0 14
+\o [2026-11-29 09:58:18.489 Z] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Netlist Service process exits. {"jobid": "14", "hostname": "r2d2", "processid": 1800, "history": "MonteCarlo.0", "logfile": "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/logs_A22317671aic/logs0/Service14.log"}
+\o Simulation design variables differ from those on the cellView,
+\o they have been saved in the file "/tmp/saved-design-variables5".
+\o To save future changes, copy variables to cellView before exiting.
+\# Lic Summary:
+\# [09:58:19.507987] Cdslmd servers:53419@136.206.217.125
+\# [09:58:19.508003] Feature usage summary:
+\# Memory report: on exit            556 MB, process size 2,402 MB at UTC 2026.11.29 09:58:19.508
+\# Memory report: peak usage         564 MB, process size 2,410 MB

@@ -1,0 +1,5 @@
+
+// Library name: RingOsc
+// Cell name: inverter
+// View name: schematic
+subckt inverter A GND OUT VDD

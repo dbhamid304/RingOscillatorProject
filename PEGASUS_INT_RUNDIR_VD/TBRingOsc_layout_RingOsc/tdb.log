@@ -1,0 +1,19 @@
+********************************************************************************
+pegasustdb 24.12-s023 64 bit (Tue Apr 15 18:48:35 PDT 2025)
+Build Ref No.: 410 Release Candidate (04-15-2025) [2412_pgs_tsmc]
+
+Copyright 2025 Cadence Design Systems, Inc.
+All rights reserved worldwide.
+
+Build O/S:       Linux x86_64 3.10.0-693.el7.x86_64
+Executed on:     r2d2 (Linux x86_64 6.4.0-150700.53.78-default)
+Process Id:      19154
+Starting Time:   Fri Nov 27 18:47:05 2026 (Fri Nov 27 18:47:05 2026 GMT)
+With parameters: -max_errors 5000 -max_errors_per_rule 1000 -window 0.000000,0.000000,42.120000,33.545000 /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/PEGASUS_INT_RUNDIR_VD/TBRingOsc_layout_RingOsc/TBRingOsc_layout_RingOsc_drc.db /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/PEGASUS_INT_RUNDIR_VD/TBRingOsc_layout_RingOsc/TBRingOsc_layout_RingOsc_drc.db.tdb 
+********************************************************************************
+
+
+Summary: 0 markers created.
+
+pegasustdb completed.
+Summary: 0 markers created.

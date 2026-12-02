@@ -1,0 +1,11 @@
+avCompareRules(
+commandLineOptions((-drc))
+commandLineOptions((layout_format "GDSII" ""))
+commandLineOptions((layout_path "/dev/null" ""))
+commandLineOptions((layout_primary "dummy" ""))
+rootCell("dummy")
+layout(netlist(cdl "dummy.net"))
+lvsKeepData(no)
+( pvsLvsRules ( lvs_report_file "dummy.lvsrpt" ))
+runName("dummy.lvsrpt")
+)

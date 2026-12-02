@@ -1,0 +1,5 @@
+
+// Library name: RingOsc
+// Cell name: RingOsc
+// View name: schematic
+subckt RingOsc S1 S10 S5 S9 osc_out GND VDD

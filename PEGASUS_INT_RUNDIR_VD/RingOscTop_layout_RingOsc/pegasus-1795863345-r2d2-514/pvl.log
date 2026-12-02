@@ -1,0 +1,14 @@
+
+########################################################################
+Get environment info ...
+########################################################################
+ENV VAR: TCL_LIBRARY = /eda/cadence/PEGASUS241/share/lib/tcltk/08.64/tcl8.6
+ENV VAR: TCLX_LIBRARY = /eda/cadence/PEGASUS241/share/lib/tclx/08.40
+ENV VAR: TCLLIBPATH = /eda/cadence/PEGASUS241/share/lib/itcl/3.4.1 /eda/cadence/PEGASUS241/share/lib/tclxml/3.2 /eda/cadence/PEGASUS241/share/lib/tcllib/1.18 
+
+Completed execution after parsing the rules, as requested by the "-p" flag or "-get_rules" flag 
+
+
+Design rule check finished normally. Sat Nov 28 10:55:46 2026
+
+

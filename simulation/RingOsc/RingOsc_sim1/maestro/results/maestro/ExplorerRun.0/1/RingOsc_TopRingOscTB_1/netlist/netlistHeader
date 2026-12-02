@@ -1,0 +1,8 @@
+// Generated for: spectre
+// Design Netlist Generated on: Nov 25 17:16:07 2026
+// Design library name: RingOsc
+// Design cell name: TopRingOscTB
+// Design view name: schematic
+simulator lang=spectre
+include "ade_e.scs"
+global 0 vdd!

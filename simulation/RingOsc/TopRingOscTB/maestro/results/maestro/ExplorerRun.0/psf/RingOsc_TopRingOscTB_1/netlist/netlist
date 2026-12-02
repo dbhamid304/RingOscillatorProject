@@ -1,0 +1,66 @@
+
+// Library name: RingOsc
+// Cell name: inverter
+// View name: schematic
+subckt inverter A GND OUT VDD
+    NM0 (OUT A GND GND) g45n1svt w=(120n) l=45n nf=1 as=16.8f ad=16.8f \
+        ps=520n pd=520n nrd=1.16667 nrs=1.16667 sa=140n sb=140n sd=160n \
+        sca=226.00151 scb=0.11734 scc=0.02767 m=(1)
+    PM0 (OUT A VDD VDD) g45p1svt w=(240n) l=45n nf=1 as=33.6f ad=33.6f \
+        ps=760n pd=760n nrd=583.333m nrs=583.333m sa=140n sb=140n sd=160n \
+        sca=151.92744 scb=0.10471 scc=0.01874 m=(1)
+ends inverter
+// End of subcircuit definition.
+
+// Library name: RingOsc
+// Cell name: RingOsc
+// View name: schematic
+subckt RingOsc S1 S10 S5 S9 osc_out GND VDD
+    I10 (S10 GND osc_out VDD) inverter
+    I9 (S9 GND S10 VDD) inverter
+    I8 (net11 GND S9 VDD) inverter
+    I7 (net9 GND net11 VDD) inverter
+    I6 (net8 GND net9 VDD) inverter
+    I5 (S5 GND net8 VDD) inverter
+    I4 (net5 GND S5 VDD) inverter
+    I3 (net4 GND net5 VDD) inverter
+    I2 (net3 GND net4 VDD) inverter
+    I1 (S1 GND net3 VDD) inverter
+    I0 (osc_out GND S1 VDD) inverter
+ends RingOsc
+// End of subcircuit definition.
+
+// Library name: RingOsc
+// Cell name: 1xBuffer
+// View name: schematic
+subckt RingOsc_1xBuffer_schematic GND IN OUT VDD
+    I1 (net2 GND OUT VDD) inverter
+    I0 (IN GND net2 VDD) inverter
+ends RingOsc_1xBuffer_schematic
+// End of subcircuit definition.
+
+// Library name: RingOsc
+// Cell name: RingOscTop
+// View name: schematic
+subckt RingOscTop GND S1 S10 S5 S9 VDD osc_out
+    I0 (net3 net6 net4 net5 osc_out GND VDD) RingOsc
+    I8\[7\:0\] (GND net9 S10 VDD) RingOsc_1xBuffer_schematic
+    I7\[3\:0\] (GND net8 net9 VDD) RingOsc_1xBuffer_schematic
+    I6\[1\:0\] (GND net1 net8 VDD) RingOsc_1xBuffer_schematic
+    I5 (GND net6 net1 VDD) RingOsc_1xBuffer_schematic
+    I4 (GND net5 S9 VDD) RingOsc_1xBuffer_schematic
+    I3 (GND net4 S5 VDD) RingOsc_1xBuffer_schematic
+    I2 (GND net3 S1 VDD) RingOsc_1xBuffer_schematic
+ends RingOscTop
+// End of subcircuit definition.
+
+// Library name: RingOsc
+// Cell name: TopRingOscTB
+// View name: schematic
+I0 (0 net5 net2 net4 net3 vdd! net1) RingOscTop
+V0 (vdd! 0) vsource dc=1.1 type=dc
+C4 (net1 0) capacitor c=10f
+C3 (net2 0) capacitor c=1p
+C2 (net3 0) capacitor c=1f
+C1 (net4 0) capacitor c=1f
+C0 (net5 0) capacitor c=1f

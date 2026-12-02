@@ -1,0 +1,35 @@
+
+
+***********************************************************
+* CDL produced by pvsBuildNetlist on Nov 27 16:30:04 2026 *
+***********************************************************
+
+
+*pvsViewList = auCdl schematic
+*pvsStopList = ("auCdl")
+*pvsSimName  = auCdl
+
+
+
+*.EXPAND_ON_M_FACTOR
+*.MEGA
+
+
+
+.subckt inverter A GND OUT VDD
+*PVSCELL netlisted from RingOsc inverter schematic
+  MNM0 OUT A GND GND g45n1svt m=1 l=45n w=120n
+  MPM0 OUT A VDD VDD g45p1svt m=1 l=45n w=240n
+.ends inverter
+
+
+.subckt 1xBuffer GND IN OUT VDD
+*PVSCELL netlisted from RingOsc 1xBuffer schematic
+  XI0 inverter $PINS A=IN GND=GND OUT=net2 VDD=VDD
+  XI1 inverter $PINS A=net2 GND=GND OUT=OUT VDD=VDD
+.ends 1xBuffer
+
+
+***********************************************************
+*             Completed at Nov 27 16:30:04 2026           *
+***********************************************************

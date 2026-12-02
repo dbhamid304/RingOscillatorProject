@@ -1,0 +1,11 @@
+# Placement Hierarchy File (lph)
+# 
+# 
+# 
+% pmos1v_CDNS_795795419731 5
+M0 MP 4
+% nmos1v_CDNS_795795419730 4
+M0 MN 4
+% inverter 4
+X0 nmos1v_CDNS_795795419730 4
+X1 pmos1v_CDNS_795795419731 5

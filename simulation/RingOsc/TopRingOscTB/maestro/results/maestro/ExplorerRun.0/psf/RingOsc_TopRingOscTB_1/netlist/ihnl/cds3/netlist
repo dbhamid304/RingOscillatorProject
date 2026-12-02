@@ -1,0 +1,10 @@
+    I0 (net3 net6 net4 net5 osc_out GND VDD) RingOsc
+    I8\[7\:0\] (GND net9 S10 VDD) RingOsc_1xBuffer_schematic
+    I7\[3\:0\] (GND net8 net9 VDD) RingOsc_1xBuffer_schematic
+    I6\[1\:0\] (GND net1 net8 VDD) RingOsc_1xBuffer_schematic
+    I5 (GND net6 net1 VDD) RingOsc_1xBuffer_schematic
+    I4 (GND net5 S9 VDD) RingOsc_1xBuffer_schematic
+    I3 (GND net4 S5 VDD) RingOsc_1xBuffer_schematic
+    I2 (GND net3 S1 VDD) RingOsc_1xBuffer_schematic
+ends RingOscTop
+// End of subcircuit definition.

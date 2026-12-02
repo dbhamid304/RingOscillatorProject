@@ -1,0 +1,13 @@
+nodes=76
+jobId=2
+idInRun=1
+host=r2d2
+jobLog=logs0/Job2.log
+recommendedThreads=1
+tranIntrinsicElapsedTime=4.026112
+cpuTime=4.924920
+cpuUtil=99.5
+Memory=251 M
+startTime=12:22:30 PM, Wed Nov 25, 2026
+endTime=12:22:35 PM, Wed Nov 25, 2026
+elapsedTime=4.944940

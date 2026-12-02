@@ -1,0 +1,15 @@
+# SVDB: Layout Netlist Names (lnn)
+# SVDB: Layout Primary inverter
+% nmos1v_CDNS_795795419730 4
+1 B_botTap
+2 D_drain_1
+3 S_source_0
+% pmos1v_CDNS_795795419731 5
+1 B_topTap
+2 D_drain_1
+3 S_source_0
+% inverter 4
+1 GND
+2 OUT
+3 A
+4 VDD

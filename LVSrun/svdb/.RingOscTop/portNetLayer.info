@@ -1,0 +1,7 @@
+VDD	metal1_0conn	4160	65230
+S1	metal1_0conn	65220	42210
+GND	metal1_0conn	31670	150
+S5	metal1_0conn	65220	52840
+S9	metal1_0conn	65220	52060
+osc_out	metal1_0conn	65220	33800
+S10	metal1_0conn	65220	12430

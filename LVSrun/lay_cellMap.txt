@@ -1,0 +1,3 @@
+RingOsc RingOscTop layout RingOscTop
+RingOsc inverter layout inverter
+RingOsc 1xBuffer layout 1xBuffer

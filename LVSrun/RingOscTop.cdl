@@ -1,0 +1,64 @@
+
+
+***********************************************************
+* CDL produced by pvsBuildNetlist on Nov 28 11:26:16 2026 *
+***********************************************************
+
+
+*pvsViewList = auLvs schematic
+*pvsStopList = ("auLvs")
+*pvsSimName  = auLvs
+
+
+
+*.EXPAND_ON_M_FACTOR
+*.MEGA
+
+
+
+.subckt inverter A GND OUT VDD
+*PVSCELL netlisted from RingOsc inverter schematic
+  MNM0 OUT A GND GND g45n1svt m=1 l=45n w=120n
+  MPM0 OUT A VDD VDD g45p1svt m=1 l=45n w=240n
+.ends inverter
+
+
+.subckt RingOsc GND S1 S10 S5 S9 VDD osc_out
+*PVSCELL netlisted from RingOsc RingOsc schematic
+  XI0 inverter $PINS A=osc_out GND=GND OUT=S1 VDD=VDD
+  XI1 inverter $PINS A=S1 GND=GND OUT=net3 VDD=VDD
+  XI10 inverter $PINS A=S10 GND=GND OUT=osc_out VDD=VDD
+  XI2 inverter $PINS A=net3 GND=GND OUT=net4 VDD=VDD
+  XI3 inverter $PINS A=net4 GND=GND OUT=net5 VDD=VDD
+  XI4 inverter $PINS A=net5 GND=GND OUT=S5 VDD=VDD
+  XI5 inverter $PINS A=S5 GND=GND OUT=net8 VDD=VDD
+  XI6 inverter $PINS A=net8 GND=GND OUT=net9 VDD=VDD
+  XI7 inverter $PINS A=net9 GND=GND OUT=net11 VDD=VDD
+  XI8 inverter $PINS A=net11 GND=GND OUT=S9 VDD=VDD
+  XI9 inverter $PINS A=S9 GND=GND OUT=S10 VDD=VDD
+.ends RingOsc
+
+
+.subckt 1xBuffer GND IN OUT VDD
+*PVSCELL netlisted from RingOsc 1xBuffer schematic
+  XI0 inverter $PINS A=IN GND=GND OUT=net2 VDD=VDD
+  XI1 inverter $PINS A=net2 GND=GND OUT=OUT VDD=VDD
+.ends 1xBuffer
+
+
+.subckt RingOscTop GND S1 S10 S5 S9 VDD osc_out
+*PVSCELL netlisted from RingOsc RingOscTop schematic
+  XI2 1xBuffer $PINS GND=GND IN=net3 OUT=S1 VDD=VDD
+  XI3 1xBuffer $PINS GND=GND IN=net4 OUT=S5 VDD=VDD
+  XI4 1xBuffer $PINS GND=GND IN=net5 OUT=S9 VDD=VDD
+  XI5 1xBuffer $PINS GND=GND IN=net6 OUT=net1 VDD=VDD
+  XI6[1:0] 1xBuffer $PINS GND=GND IN=net1 OUT=net8 VDD=VDD
+  XI7[3:0] 1xBuffer $PINS GND=GND IN=net8 OUT=net9 VDD=VDD
+  XI8[7:0] 1xBuffer $PINS GND=GND IN=net9 OUT=S10 VDD=VDD
+  XI0 RingOsc $PINS GND=GND S1=net3 S10=net6 S5=net4 S9=net5 VDD=VDD osc_out=osc_out
+.ends RingOscTop
+
+
+***********************************************************
+*             Completed at Nov 28 11:26:16 2026           *
+***********************************************************

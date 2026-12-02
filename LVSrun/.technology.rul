@@ -1,0 +1,1 @@
+technology "gpdk045_pvs" -ruleSet "default" -techLib "/eda/pdks/GPDK045/pvtech.lib";

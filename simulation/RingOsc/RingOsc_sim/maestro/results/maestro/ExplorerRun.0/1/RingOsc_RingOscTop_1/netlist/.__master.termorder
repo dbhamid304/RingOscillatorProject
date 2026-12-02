@@ -1,0 +1,3 @@
+"RingOsc.RingOsc.schematic.termorder" (("S1" "S10" "S5" "S9" "osc_out" "GND" "VDD") ("GND" "S1" "S5" "S9" "S10" "VDD" "osc_out"))
+"RingOsc.inverter.schematic.termorder" (("A" "GND" "OUT" "VDD") ("A" "GND" "OUT" "VDD"))
+"RingOsc.1xBuffer.schematic.termorder" (("GND" "IN" "OUT" "VDD") ("GND" "IN" "OUT" "VDD"))

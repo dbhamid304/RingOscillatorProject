@@ -1,0 +1,34 @@
+##############################################################################################################
+#####  
+#####                                       Pegasus LVS COMPARISON
+#####  
+#####  Version                       :   24.12-s023
+#####  NVN Run Start                 :   Sat Nov 28 11:26:23 2026
+#####  ERC Summary File              :   RingOscTop.sum
+#####  Extraction Report File        :   RingOscTop.rep
+#####  Comparison Report File        :   RingOscTop.rep.cls
+#####  Top Cell                      :   RingOscTop  <vs>  RingOscTop
+#####  
+#####  Run Result                    :   MATCH
+#####  
+#####  Run Summary                   :   [INFO]  ERC Results: Empty
+#####                                :   [INFO]  Extraction Clean
+#####  
+#####  Layout Design                 :   RingOsc RingOscTop layout
+#####  Schematic File                :   /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/LVSrun/RingOscTop.cdl (cdl)
+#####  Rules File                    :   /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/LVSrun/.technology.rul
+#####  Pin Swap File                 :   RingOscTop.rep.cps
+#####  
+#####  Extraction CPU Time           :   0h 0m 1s - (1s)
+#####  Extraction Exec Time          :   0h 0m 2s - (2s)
+#####  Extraction Peak Memory Usage  :   31.00MB
+#####  NVN CPU Time                  :   0h 0m 0s - (0s)                 
+#####  NVN Exec Time                 :   0h 0m 0s - (0s)                 
+#####  NVN Peak Memory Usage         :   239.57MB
+#####  LVS Total CPU Time            :   0h 0m 1s - (1s)                 
+#####  LVS Total Exec Time           :   0h 0m 2s - (2s)                 
+#####  LVS Total Peak Memory Usage   :   239.57MB
+#####  
+##############################################################################################################
+
+

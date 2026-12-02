@@ -1,0 +1,10 @@
+HEADER
+"PSFversion" "1.00"
+"I10n I9n I8n I7n I6n I5n I4n I3n I2n I1n I0n" "inverter"
+"S1v" ":1v"
+"S10v" ":2v"
+"S5v" ":3v"
+"S9v" ":4v"
+"osc_outv" ":5v"
+"GNDv" ":6v"
+"VDDv" ":7v"

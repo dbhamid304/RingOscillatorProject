@@ -1,0 +1,67 @@
+#4                               
+MN: MN
+= D D
+= G G
+= S S
+= B B
+#4                               
+MP: MP
+= D D
+= G G
+= S S
+= B B
+#53                              
+TBRingOsc: TBRingOsc
+= net11 17
+= net14 19
+= net12 20
+= net13 21
+= net5 3
+= net8 16
+= net4 6
+= net9 18
+= net3 IN
+= net15 OUT
+= net2 2
+= net1 11
+= gnd! gnd!
+= gnd! 7
+= vdd! vdd!
+= vdd! X13/X1/B_topTap
+= vdd! X30/X1/X1/B_topTap
+= vdd! X30/X0/X1/B_topTap
+= vdd! X29/X1/X1/B_topTap
+= vdd! X29/X0/X1/B_topTap
+= vdd! X28/X1/X1/B_topTap
+= vdd! X28/X0/X1/B_topTap
+= vdd! X27/X1/X1/B_topTap
+= vdd! X27/X0/X1/B_topTap
+= vdd! X26/X1/X1/B_topTap
+= vdd! X26/X0/X1/B_topTap
+= vdd! X25/X1/X1/B_topTap
+= vdd! X25/X0/X1/B_topTap
+= vdd! X24/X1/X1/B_topTap
+= vdd! X24/X0/X1/B_topTap
+= vdd! X23/X1/B_topTap
+= vdd! X22/X1/B_topTap
+= vdd! X21/X1/B_topTap
+= vdd! X20/X1/B_topTap
+= vdd! X19/X1/B_topTap
+= vdd! X18/X1/B_topTap
+= vdd! X17/X1/B_topTap
+= vdd! X16/X1/B_topTap
+= vdd! X15/X1/B_topTap
+= vdd! X14/X1/B_topTap
+= XI0/net3 12
+= XI0/net4 13
+= XI0/net5 14
+= XI0/net8 8
+= XI0/net9 9
+= XI0/net11 10
+= XI10[1:0]/net2 X28/5
+= XI11[3:0]/net2 X29/5
+= XI12[7:0]/net2 X30/5
+= XI3/net2 X25/5
+= XI5/net2 X27/5
+= XI7/net2 X24/5
+= XI9/net2 X26/5

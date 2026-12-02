@@ -1,0 +1,16 @@
+# This Pegasus GUI File Index Registry was created automatically
+# Do not attempt to modify this file as any change may lead
+# to Pegasus GUI Tools malfunction.
+# 
+"Pegasus Job Mode" internal none drc
+"Pegasus Job Log" log text /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/PEGASUS_INT_RUNDIR_VD/inverterDL_layout_RingOsc/PegasusInt.log
+"Rule File" input text /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.cadence/pegasus/A22317671aic/presets/pegasusint/snapshot/default.snp
+"Input Layout" input none OA: RingOsc inverterDL layout
+"DRC Summary" output text /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/PEGASUS_INT_RUNDIR_VD/inverterDL_layout_RingOsc/result.sum
+"Run Directory" internal none /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/PEGASUS_INT_RUNDIR_VD/inverterDL_layout_RingOsc/
+"Pegasus Mode Info" internal none PNEMDIMCCBLAJACLCNDFKIBEBFBIGHEC
+"Report MaxResults" internal none 1000
+"Pegasus Version" internal none 24.12-s023
+"Binary Name" internal none Pegasus
+"Pegasus Build Date" internal none "Tue Apr 15 18:48:35 PDT 2025"
+"Pegasus Job Time" internal none 1795781754

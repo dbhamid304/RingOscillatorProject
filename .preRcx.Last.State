@@ -1,0 +1,14 @@
+
+
+vuipreRcxFormTable = '(
+	runName  "RingOscTop"
+	runDir  "./LVSrun/svdb"
+	assuraTech  "/eda/pdks/GPDK045/pvtech.lib"
+	tech  "gpdk045_pvs"
+	mapFile  ""
+	netProp  5
+	instProp  6
+	devProp  7
+)
+
+

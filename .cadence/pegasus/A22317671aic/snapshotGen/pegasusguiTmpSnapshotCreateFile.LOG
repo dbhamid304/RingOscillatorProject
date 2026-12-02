@@ -1,0 +1,24 @@
+Pegasus 24.12-s023 0OsEhQs5M7Okarr50U12Rg 2026-11-26 16:15:23 16640 r2d2
+Copyright 2025 Cadence Design Systems, Inc.
+All rights reserved worldwide.
+
+INFO:    Command Line Options: -drc -tc dummy -gds /dev/null -ascrdb /dev/null -dump_rob /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/.cadence/pegasus/A22317671aic/presets/pegasusint/snapshot/default -control /tmp/pegasusdrc_Snapshot_25255_3_1/pegasuspegasusintSnapshotctl /tmp/pegasusdrc_Snapshot_25255_3_1/.technology.rul
+INFO:    Launch host CPU: Model: Intel(R) Xeon(R) Gold 5218 CPU @ 2.30GHz, OS: SLES release 15-SP7, Logical cores: 10, Physical cores: 10, Cache: 22528 KB, CPU Speed: 2294.61 MHz
+         Launch host Memory: MemTotal: 31686 MB,  MemFree: 6941 MB,  SwapTotal: 30719 MB,  SwapFree: 24927 MB,  VmallocTotal: 33554431 MB,  VmallocUsed: 607 MB
+INFO:    Current path: /tmp/pegasusdrc_Snapshot_25255_3_1
+INFO:    Run directory same as current path
+INFO:    Log directory: /tmp/pegasusdrc_Snapshot_25255_3_1/pegasus-1795709723-r2d2-16640
+INFO:    Setting LAYOUT_PATH to: /dev/null 
+INFO:    Setting LAYOUT_PRIMARY to: dummy 
+INFO:    PVL parsing results:
+WARNING: In technology 'gpdk045_pvs', the rule set 'default' is not a Pegasus rule set.
+It will be accepted for this run but should be changed to a pegasusRuleSet.
+WARNING: Cmd-line override: LAYOUT_PATH "/dev/null";
+WARNING: Cmd-line override: LAYOUT_PRIMARY "dummy";
+WARNING: RESULTS_DB statement at line 32 in file /eda/pdks/GPDK045/pvs/./pvlDRC.rul is ignored.
+       ASCII output database has been specified in command line as /dev/null
+WARNING: TEXT_DEPTH at line 37 in file /eda/pdks/GPDK045/pvs/./pvlDRC.rul is skipped. It is set in control file.
+
+INFO:    See "/tmp/pegasusdrc_Snapshot_25255_3_1/pegasus-1795709723-r2d2-16640/pvl.log" for additional details.
+WARNING: Unlink of /dev/null Permission denied. Continuing
+INFO:    Dumping ROB file.

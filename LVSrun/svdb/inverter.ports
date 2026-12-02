@@ -1,0 +1,6 @@
+# SVDB: Port Table (ports)
+# SVDB: Layout Primary inverter
+A 3 A 60 2920 metal1_conn
+GND 1 GND 2020 60 metal1_conn
+VDD 4 VDD 1520 5120 metal1_conn
+OUT 2 OUT 2990 2600 metal1_conn

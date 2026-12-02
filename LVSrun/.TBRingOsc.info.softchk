@@ -1,0 +1,7 @@
+cell: "TBRingOsc"
+selected net: "gnd!"
+rejected nets: "7" 
+contact layer:  "ptap"
+lower layer: "psubstrate"
+upper layer:  "pdiff_conn"
+command:  "sconnect pdiff_conn psubstrate -by ptap"

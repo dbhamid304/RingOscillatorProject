@@ -1,0 +1,20 @@
+# SVDB: Layout Netlist Names (lnn)
+# SVDB: Layout Primary 1xBuffer
+% nmos1v_CDNS_795797005300 4
+1 B_botTap
+2 D_drain_1
+3 S_source_0
+% pmos1v_CDNS_795797005301 5
+1 B_topTap
+2 D_drain_1
+3 S_source_0
+% inverter 4
+1 A
+2 VDD
+3 GND
+4 OUT
+% 1xBuffer 4
+1 IN
+2 VDD
+3 GND
+5 OUT

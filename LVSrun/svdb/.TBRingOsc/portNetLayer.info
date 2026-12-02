@@ -1,0 +1,7 @@
+OUT	metal1_0conn	19870	47110
+OUT	metal1_0conn	53900	47480
+OUT	metal1_0conn	83630	30000
+gnd!	metal1_0conn	32640	60
+IN	metal1_0conn	6560	50150
+OUT	metal1_0conn	36980	47440
+vdd!	metal1_0conn	32640	65220

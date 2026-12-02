@@ -1,0 +1,33 @@
+# Placement Hierarchy File (lph)
+# 
+# 
+# 
+% pmos1v_CDNS_795805254681 5
+M0 MP 4
+% nmos1v_CDNS_795805254680 5
+M0 MN 4
+% inverter 5
+X0 nmos1v_CDNS_795805254680 5
+X1 pmos1v_CDNS_795805254681 5
+% 1xBuffer 4
+X0 inverter 5
+X1 inverter 5
+% TBRingOsc 7
+X13 inverter 5
+X14 inverter 5
+X15 inverter 5
+X16 inverter 5
+X17 inverter 5
+X18 inverter 5
+X19 inverter 5
+X20 inverter 5
+X21 inverter 5
+X22 inverter 5
+X23 inverter 5
+X24 1xBuffer 4
+X25 1xBuffer 4
+X26 1xBuffer 4
+X27 1xBuffer 4
+X28 1xBuffer 4
+X29 1xBuffer 4
+X30 1xBuffer 4

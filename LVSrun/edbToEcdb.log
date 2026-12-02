@@ -1,0 +1,17 @@
+
+/eda/cadence/PEGASUS241/tools.lnx86/Pegasus/bin/64bit/edbToEcdb Output Summary
+========================================================================
+
+Delete EDB      : N
+EDB Library dir : RingOscTop_30660.db
+ECDB dir        : ./
+Top Cell        : RingOscTop
+CDL netlist     : /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/LVSrun/svdb/RingOscTop.net
+Layer map file  : /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/LVSrun/svdb/RingOscTop.ecdbmap
+Text map file   : /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/LVSrun/svdb/RingOscTop.ports
+Dependency map  : RingOscTop.lmap.perc
+Lvs file        : /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/LVSrun/svdb/RingOscTop.lvsfile
+Float net file  : .RingOscTop.info.softchk
+threads         : 32
+debug           : 0
+Source Library  : RingOscTop_30660

@@ -1,0 +1,9 @@
+RingOscTop metal2_conn,metal1_conn,psubstrate cont_ndiff,cont_poly,ndiff_conn,poly_conn,_nmos1v,cont_pdiff,ptap,pdiff_conn,_pmos1v,Via1,nwell_conn,ntap
+M2_M1_CDNS_795865177390 metal2_conn,metal1_conn,Via1 NULL
+M2_M1_CDNS_795865177391 metal2_conn,metal1_conn,Via1 NULL
+M2_M1_CDNS_795865177392 metal2_conn,metal1_conn,Via1 NULL
+M2_M1_CDNS_795865177393 metal2_conn,metal1_conn,Via1 NULL
+inverter metal1_conn,psubstrate,cont_poly,poly_conn cont_ndiff,ndiff_conn,_nmos1v,cont_pdiff,ptap,_pmos1v,pdiff_conn,nwell_conn,ntap
+1xBuffer metal1_conn,psubstrate cont_ndiff,cont_poly,ndiff_conn,poly_conn,_nmos1v,cont_pdiff,ptap,pdiff_conn,_pmos1v,nwell_conn,ntap
+pmos1v_CDNS_795865177391 metal1_conn,cont_ndiff,psubstrate,ndiff_conn,poly_conn,cont_pdiff,pdiff_conn,_pmos1v,nwell_conn,ntap NULL
+nmos1v_CDNS_795865177390 metal1_conn,cont_ndiff,psubstrate,ndiff_conn,poly_conn,_nmos1v,cont_pdiff,ptap,pdiff_conn NULL

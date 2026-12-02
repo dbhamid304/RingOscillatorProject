@@ -1,0 +1,139 @@
+=======================================================================
+[Copyright 2002-2025] Cadence Design Systems, Inc. All rights reserved.
+
+This  program and online  documentation  may not be copied, modified,
+re-published, uploaded,  executed, or  distributed in any way, in any
+medium, whether in whole or in part, without prior written permission
+from Cadence Design Systems, Inc.
+=======================================================================
+
+
+============== checkSysConf:  Version 3.63 ====================
+
+
+Date information gathered: Thu Nov 26 12:02:56 GMT 2026
+-------------------------------------------------------
+Host Name ..............:  r2d2
+Hostid .................:  ce88efd9
+Operating System .......:  Linux / x86_64
+OS Version .............:  SUSE Linux Enterprise Server 15 SP7
+Kernel Version .........:  6.4.0-150700.53.78-default
+Hardware Type ..........:  x86_64
+Memory .................:  31687 Megabyte
+CPU model ..............:  Intel(R) Xeon(R) Gold 5218 CPU @ 2.30GHz
+No. of CPUs ............:  10
+Total Swap Space........:  30720 Megabyte
+Local X Server .........:  
+Patch Data file ........:  /eda/cadence/IC231/share/patchData/Linux/x86_64/suse/15/IC23.1
+
+
+****************   Now verifying configuration     ****************
+
+
+Validating Kernel requirements...
+            Minimum             Installed                   Status    Info                
+            --------------      --------------------------  ------    --------------------
+            5.3.18-24.64        6.4.0-150700.53.78-default  PASS                          
+
+
+Validating MEMORY requirements MegaByte ...
+            Minimum   Installed Status  Info                
+            -------   --------- ------  --------------------
+            4096MB    31687MB   PASS                        
+
+
+Validating SWAP requirements in MegaByte ...
+            Minimum   Installed Status  Info                
+            -------   --------- ------  --------------------
+            4096MB    30720MB   PASS                        
+
+
+Validating DISPLAY requirements...
+          Minimum           Installed                   Status  Info                
+          ----------------- ---------------------       ------  ----                
+          8 planes          32 planes                   PASS                        
+          PseudoColor       DirectColor                                             
+
+
+Validating XKEYBOARD extension requirement...
+          Requirement  Installed   Status     Info
+          -----------  ---------   ------     ---------------------------
+          Required     Yes         PASS       
+
+
+Validating WRITABLE-FILE .....1 to check
+#   WRITABLE-FILE                           Exists    Status  Info                                   
+-   -------------                           ------    ------  ------------                           
+1   /dev/shm                                YES       PASS    edpSharedMemory                           
+
+
+Validating PACKAGE requirements.....29 to check
+#   PACKAGE                Release    Build          Installed                           Status  Info               
+--  -------                -------    -----          ----------                          ------  --------------------
+1   glibc                  2.26       13.56.1        2.38-150600.14.52.1                 PASS                       
+->  'glibc'
+2   libelf1                0.168      4.5.3          0.185-150400.5.8.3                  PASS                       
+->  'libelf.so.1'
+3   mksh                   56c        1.10           56c-1.10                            PASS                       
+->  'ksh'
+4   lsb-release            3.1        1.16           3.1-1.16                            PASS                       
+->  'lsb_release command'
+5   xterm                  330        9.1            330-150200.11.15.1                  PASS                       
+->  'xterm command'
+6   Mesa-libGL1            19.3.4     45.23          24.3.3-150700.93.8.1                PASS                       
+->  'libGL.so.1'
+7   libGLU1                9.0.0      8.45           9.0.0-150200.10.3.1                 PASS                       
+->  'libGLU.so.1'
+8   libXm4                 2.3.4      1.33           2.3.4-150000.3.8.1                  PASS                       
+->  'libXm.so.4'
+9   libXp6                 1.0.3      1.24           1.0.3-1.24                          PASS                       
+->  'libXp.so.6'
+10  libpng12-0             1.2.57     2.18           1.2.59-150000.4.11.1                PASS                       
+->  'libpng12.so.0'
+11  libjpeg62              62.2.0     5.15.7         62.3.0-150600.22.3                  PASS                       
+->  'libjpeg.so.62'
+12  termcap                2.0.8      1026.33        2.0.8-150400.1037.4                 PASS                       
+->  'libcurses.so.1'
+13  libgdbm4               1.12       1.418          1.12-1.418                          PASS                       
+->  'libgdbm.so.4'
+14  zlib-devel             1.2.11     3.21.1         1.2.13-150500.4.6.1                 PASS                       
+->  'libz.so'
+15  libexpat1              2.2.5      3.6.1          2.7.1-150700.3.12.1                 PASS                       
+->  'libexpat.so.1'
+16  libXtst6               1.2.3      1.24           1.2.3-1.24                          PASS                       
+->  'libXtst.so.6'
+17  libapr-util1           1.6.1      10.21          1.6.1-150600.27.3.1                 PASS                       
+->  'libaprutil-1.so.0'
+18  glibc-devel            2.26       13.56.1        2.38-150600.14.52.1                 PASS                       
+->  'glibc header files'
+19  gdb                    8.3.1      0              16.3-150400.15.29.1                 PASS                       
+->  'GNU debugger'
+20  xorg-x11-server        1.20.3     0              21.1.15-150700.5.22.1               PASS                       
+->  'Xorg X server'
+21  libdb-4_8              4.8.30     0              4.8.30-150000.7.9.1                 PASS                       
+->  'libdb-4.8.so'
+22  libXext6               1.3.3      1.30           1.3.3-1.30                          PASS                       
+->  'libXext.so.6'
+23  libxkbcommon-x11-0     0.8.2      3.3.1          1.5.0-150600.3.3.1                  PASS                       
+->  'libxkbcommon-x11.so.0'
+24  libxcb-image0          0.4.0      1.23           0.4.0-1.23                          PASS                       
+->  'libxcb-image.so.0'
+25  libxcb-keysyms1        0.4.0      1.23           0.4.0-1.23                          PASS                       
+->  'libxcb-keysyms.so.1'
+26  libxcb-render-util0    0.3.9      1.23           0.3.9-1.23                          PASS                       
+->  'libxcb-render-util.so.0'
+27  libxcb-icccm4          0.4.1      1.24           0.4.1-1.24                          PASS                       
+->  'libxcb-icccm.so.4'
+28  xorg-x11-fonts-core    7.6        11.1           7.6-13.6.1                          PASS                       
+->  'Fonts'
+29  xorg-x11-fonts-legacy  7.6        11.1           7.6-13.6.1                          PASS                       
+->  'Courier 12pt font'
+
+
+
+Normal exit. This workstation (r2d2) status is: PASS
+Host r2d2 has a Cadence supported Linux configuration.
+
+
+Exiting checkSysConf ... Good-bye
+Output is saved as /tmp/checkSysConf.r2d2-2026.11.26.12:02.27058.log

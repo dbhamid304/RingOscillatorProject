@@ -1,0 +1,282 @@
+
+Spectre (R) Circuit Simulator
+Version 24.1.0.344.isr7 64bit -- 6 Jun 2025
+Copyright (C) 1989-2025 Cadence Design Systems, Inc. All rights reserved worldwide. Cadence and Spectre are registered trademarks of Cadence Design Systems, Inc. All others are the property of their respective holders.
+
+Includes RSA BSAFE(R) Cryptographic or Security Protocol Software from RSA Security, Inc.
+
+User: A22317671aic   Host: r2d2   HostID: CE88EFD9   PID: 20387
+Memory  available: 10.4045 GB  physical: 33.2257 GB
+Linux   : SLES release 15-SP7
+CPU Type: Intel(R) Xeon(R) Gold 5218 CPU @ 2.30GHz
+All processors running at 2294.6 MHz
+        Socket: Processors
+        0:       0
+        2:       1
+        4:       2
+        6:       3
+        8:       4
+        10:      5
+        12:      6
+        14:      7
+        16:      8
+        18:      9
+        
+System load averages (1min, 5min, 15min) : 23.4 %, 24.9 %, 26.3 %
+HPC is enabled
+This is a virtual machine
+
+
+Simulating `input.scs' on r2d2 at 4:00:47 PM, Wed Nov 25, 2026 (process id: 20387).
+Current working directory: /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/simulation/RingOsc/RingOsc_sim/maestro/results/maestro/ExplorerRun.0/1/RingOsc_RingOscTop_1/netlist
+Command line:
+    /eda/cadence/SPECTRE241/tools.lnx86/bin/spectre -64 input.scs  \
+        +escchars +log ../psf/spectre.out -format psfxl -raw ../psf  \
+        +aps +mt +lqtimeout 900 -maxw 5 -maxn 5 -env ade  \
+        +adespetkn=0001089D13A302B663E41FB550AF0DF415A679A322D5069144BF588C12F604E07EF416DC01A319B562BB63D34BF40DBD45A36ECE14FD16BE53CE03C14F8A4F9278EB79D15D9175FF34987AD56FFD42E405AF1DE36ACA74D3349843E329CC45E70EAA79D136C874D3349879D118F874D3349812D61ED772FC5F9F0000370D  \
+        -ahdllibdir  \
+        /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/simulation/RingOsc/RingOsc_sim/maestro/results/maestro/ExplorerRun.0/sharedData/CDS/ahdl/input.ahdlSimDB  \
+        +logstatus
+
+Simulation Id: ynnhpIgVbml36cLs
+Licensing Information:
+[16:00:47.037777] Configured Lic search path (24.01-s002): 53419@136.206.217.125
+
+Licensing Information:
+[16:00:47.130769] Periodic Lic check successful
+
+Loading /eda/cadence/SPECTRE241/tools.lnx86/cmi/lib/64bit/5.0/libinfineon_sh.so ...
+Loading /eda/cadence/SPECTRE241/tools.lnx86/cmi/lib/64bit/5.0/libphilips_I_sh.so ...
+Loading /eda/cadence/SPECTRE241/tools.lnx86/cmi/lib/64bit/5.0/libphilips_sh.so ...
+Loading /eda/cadence/SPECTRE241/tools.lnx86/cmi/lib/64bit/5.0/libsparam_sh.so ...
+Loading /eda/cadence/SPECTRE241/tools.lnx86/cmi/lib/64bit/5.0/libstmodels_sh.so ...
+Reading file:  /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/simulation/RingOsc/RingOsc_sim/maestro/results/maestro/ExplorerRun.0/1/RingOsc_RingOscTop_1/netlist/input.scs
+Reading file:  /eda/cadence/SPECTRE241/tools.lnx86/spectre/etc/configs/spectre.cfg
+Reading file:  /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/simulation/RingOsc/RingOsc_sim/maestro/results/maestro/ExplorerRun.0/1/RingOsc_RingOscTop_1/netlist/ade_e.scs
+Reading file:  /eda/pdks/GPDK045/models/spectre/gpdk045.scs
+Reading file:  /eda/pdks/GPDK045/models/spectre/gpdk045_mos.scs
+Reading file:  /eda/pdks/GPDK045/models/spectre/gpdk045_diode.scs
+Reading file:  /eda/pdks/GPDK045/models/spectre/gpdk045_bipolar.scs
+Reading file:  /eda/pdks/GPDK045/models/spectre/gpdk045_mimcap.scs
+Reading file:  /eda/pdks/GPDK045/models/spectre/gpdk045_moscap.scs
+Reading file:  /eda/pdks/GPDK045/models/spectre/gpdk045_resistor.scs
+Reading file:  /eda/pdks/GPDK045/models/spectre/gpdk045_inductor.scs
+Reading file:  /eda/pdks/GPDK045/models/spectre/gpdk045_soa.scs
+Time for NDB Parsing: CPU = 524.758 ms, elapsed = 589.62 ms.
+Time accumulated: CPU = 660.577 ms, elapsed = 589.621 ms.
+Peak resident memory used = 182 Mbytes.
+
+Reading link:  /eda/cadence/SPECTRE241/tools.lnx86/spectre/etc/ahdl/discipline.h
+Reading file:  /eda/cadence/SPECTRE241/tools.lnx86/spectre/etc/ahdl/disciplines.vams
+Reading link:  /eda/cadence/SPECTRE241/tools.lnx86/spectre/etc/ahdl/constants.h
+Reading file:  /eda/cadence/SPECTRE241/tools.lnx86/spectre/etc/ahdl/constants.vams
+Existing shared object for module bsource_2b273e is up to date.
+Installed compiled interface for bsource_2b273e.
+Time for Elaboration: CPU = 29.847 ms, elapsed = 30.0159 ms.
+Time accumulated: CPU = 690.585 ms, elapsed = 619.796 ms.
+Peak resident memory used = 197 Mbytes.
+
+ Start ADE Session ID: ynnhpIgVbml36cLs
+
+Time for EDB Visiting: CPU = 3.907 ms, elapsed = 3.90792 ms.
+Time accumulated: CPU = 694.684 ms, elapsed = 623.895 ms.
+Peak resident memory used = 199 Mbytes.
+
+
+Notice from spectre during topology check.
+    No connections to node `0'.
+    No DC path from node `I0.I10.NM0.n1' to ground, Gmin installed to provide path.
+Notice from spectre during initial setup.
+    Multithreading is disabled due to the size of the design being too small.
+
+
+Netlist title:
+        // Point Netlist Generated on: Nov 25 16:00:42 2026
+
+
+Global user options:
+         psfversion = 1.4.0
+            vabstol = 1e-06
+            iabstol = 1e-12
+               temp = 27
+               gmin = 1e-12
+             rforce = 1
+           maxnotes = 5
+           maxwarns = 5
+             digits = 5
+               cols = 80
+             pivrel = 0.001
+           sensfile = ../psf/sens.output
+     checklimitdest = sqldb
+               save = allpub
+             reltol = 0.001
+               tnom = 27
+             scalem = 1
+              scale = 1
+
+Scoped user options:
+
+Circuit inventory:
+              nodes 77
+              bsim4 50    
+     bsource_2b273e 50    
+
+Analysis and control statement inventory:
+               info 7     
+               tran 1     
+
+Output statements:
+             .probe 0     
+           .measure 0     
+               save 1     
+
+Design checks inventory:
+          paramtest 1     
+
+
+Notice from spectre during initial setup.
+    Protected devices exist and are not included in the circuit inventory.
+    APS enabled.
+
+Time for parsing: CPU = 2.843 ms, elapsed = 4.64201 ms.
+Time accumulated: CPU = 697.669 ms, elapsed = 628.677 ms.
+Peak resident memory used = 203 Mbytes.
+
+~~~~~~~~~~~~~~~~~~~~~~
+Pre-Simulation Summary
+~~~~~~~~~~~~~~~~~~~~~~
+   -   (APS) Multi-threading. The recommended number of threads is 1, consider adding +mt=1 on command line.
+
+Warning from spectre.
+    WARNING (SPECTRE-470): No ground node was found in the netlist. To continue with this simulation, Spectre will add a gmin. If you want to use a specific ground node, define that as the first entry in the Spectre global statement and rerun the simulation.
+
+~~~~~~~~~~~~~~~~~~~~~~
+
+************************************************
+Transient Analysis `tran': time = (0 s -> 20 ns)
+************************************************
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 1.512 ms, elapsed = 1.513 ms.
+
+Opening the PSFXL file ../psf/tran.tran.tran ...
+Important parameter values:
+    start = 0 s
+    outputstart = 0 s
+    stop = 20 ns
+    step = 20 ps
+    maxstep = 200 ps
+    ic = all
+    useprevic = no
+    skipdc = no
+    reltol = 100e-06
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    errpreset = conservative
+    method = gear2only
+    lteratio = 10
+    relref = alllocal
+    cmin = 0 F
+    gmin = 1 pS
+    rabsshort = 1 mOhm
+
+
+Notice from spectre during transient analysis `tran'.
+    Multithreading is disabled due to the size of the design being too small.
+
+writing solution to /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/simulation/RingOsc/RingOsc_sim/maestro/results/maestro/ExplorerRun.0/1/RingOsc_RingOscTop_1/netlist/spectre.ic
+
+Output and IC/nodeset summary:
+                 save   77      (voltage)
+
+    tran: time = 700 ps       (3.5 %), step = 200 ps          (1 %)
+    tran: time = 1.7 ns       (8.5 %), step = 200 ps          (1 %)
+    tran: time = 2.5 ns      (12.5 %), step = 200 ps          (1 %)
+    tran: time = 3.5 ns      (17.5 %), step = 200 ps          (1 %)
+    tran: time = 4.5 ns      (22.5 %), step = 200 ps          (1 %)
+    tran: time = 5.5 ns      (27.5 %), step = 200 ps          (1 %)
+    tran: time = 6.5 ns      (32.5 %), step = 200 ps          (1 %)
+    tran: time = 7.5 ns      (37.5 %), step = 200 ps          (1 %)
+    tran: time = 8.5 ns      (42.5 %), step = 200 ps          (1 %)
+    tran: time = 9.5 ns      (47.5 %), step = 200 ps          (1 %)
+    tran: time = 10.5 ns     (52.5 %), step = 200 ps          (1 %)
+    tran: time = 11.5 ns     (57.5 %), step = 200 ps          (1 %)
+    tran: time = 12.5 ns     (62.5 %), step = 200 ps          (1 %)
+    tran: time = 13.5 ns     (67.5 %), step = 200 ps          (1 %)
+    tran: time = 14.5 ns     (72.5 %), step = 200 ps          (1 %)
+    tran: time = 15.5 ns     (77.5 %), step = 200 ps          (1 %)
+    tran: time = 16.7 ns     (83.5 %), step = 200 ps          (1 %)
+    tran: time = 17.7 ns     (88.5 %), step = 200 ps          (1 %)
+    tran: time = 18.7 ns     (93.5 %), step = 200 ps          (1 %)
+    tran: time = 19.7 ns     (98.5 %), step = 200 ps          (1 %)
+writing solution to /home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/simulation/RingOsc/RingOsc_sim/maestro/results/maestro/ExplorerRun.0/1/RingOsc_RingOscTop_1/netlist/spectre.fc
+Number of accepted tran steps =             103
+
+Maximum value achieved for any signal of each quantity: 
+V: V(I2.I0.PM0.n1) = 1.992 nV
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Post-Transient Simulation Summary
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   -   To further speed up simulation, consider
+          add ++aps on command line
+   -   Non-default settings that could significantly slow down simulation
+          errpreset = conservative, default moderate
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+During simulation, the CPU load for active processors is :
+         0 (100.0 %)     1 (21.2 %)      2 (96.9 %)      3 (100.0 %)
+         4 (26.6 %)      5 (10.8 %)      6 (12.7 %)      7 (25.4 %)
+         8 (32.3 %)      9 (3.2 %)      
+        Total: 429.0%
+Initial condition solution time: CPU = 1.576 ms, elapsed = 1.57905 ms.
+Intrinsic tran analysis time:    CPU = 13.51 ms, elapsed = 14.9832 ms.
+
+Warning from spectre during transient analysis `tran'.
+    WARNING (SPECTRE-555): Swap memory used = 40 kbytes. Swapping detected, resulting in slowed simulation.   Consider running Spectre simulation on a machine with more available memory.
+
+Total time required for tran analysis `tran': CPU = 17.123 ms, elapsed = 18.5909 ms, util. = 92.1%.
+Time accumulated: CPU = 729.355 ms, elapsed = 664.128 ms.
+Peak resident memory used = 210 Mbytes.
+
+finalTimeOP: writing operating point information to rawfile.
+
+Opening the PSF file ../psf/finalTimeOP.info ...
+modelParameter: writing model parameter values to rawfile.
+
+Opening the PSF file ../psf/modelParameter.info ...
+element: writing instance parameter values to rawfile.
+
+Opening the PSF file ../psf/element.info ...
+outputParameter: writing output parameter values to rawfile.
+
+Opening the PSF file ../psf/outputParameter.info ...
+designParamVals: writing netlist parameters to rawfile.
+
+Opening the PSFASCII file ../psf/designParamVals.info ...
+primitives: writing primitives to rawfile.
+
+Opening the PSFASCII file ../psf/primitives.info.primitives ...
+subckts: writing subcircuits to rawfile.
+
+Opening the PSFASCII file ../psf/subckts.info.subckts ...
+Licensing Information:
+Lic Summary:
+[16:00:48.276049] Cdslmd servers:53419@136.206.217.125
+[16:00:48.276074] Feature usage summary:
+[16:00:48.276074] Virtuoso_Multi_mode_Simulation
+
+
+Aggregate audit (4:00:48 PM, Wed Nov 25, 2026):
+Time used: CPU = 756 ms, elapsed = 719 ms, util. = 105%.
+Time spent in licensing: elapsed = 29.6 ms.
+Peak memory used = 211 Mbytes.
+Simulation started at: 4:00:47 PM, Wed Nov 25, 2026, ended at: 4:00:48 PM, Wed Nov 25, 2026, with elapsed time (wall clock): 719 ms.
+spectre completes with 0 errors, 2 warnings, and 7 notices.
+
+
+********* LOG ENDS **************
+**                             **

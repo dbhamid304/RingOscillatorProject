@@ -1,0 +1,6 @@
+CADENCE IHNL11144
+
+RingOsc inverter schematic cds0
+RingOsc RingOsc schematic cds1
+RingOsc 1xBuffer schematic cds2
+RingOsc TBRingOsc schematic cds3

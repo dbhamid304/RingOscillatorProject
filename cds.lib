@@ -1,0 +1,12 @@
+
+DEFINE analogLib ${CDSHOME}/tools/dfII/etc/cdslib/artist/analogLib
+DEFINE basic ${CDSHOME}/tools/dfII/etc/cdslib/basic
+DEFINE cdsDefTechLib ${CDSHOME}/tools/dfII/etc/cdsDefTechLib
+DEFINE sample ${CDSHOME}/tools/dfII/samples/cdslib/sample
+
+DEFINE gpdk045 /eda/pdks/GPDK045/gpdk045
+DEFINE assura /eda/pdks/GPDK045/assura
+DEFINE TB_BGR TB_BGR
+DEFINE BGR_Circuit BGR_Circuit
+
+DEFINE RingOsc /home/een1104_2627/A22317671aic/EEN1104_labs/4_Bandgap/RingOsc

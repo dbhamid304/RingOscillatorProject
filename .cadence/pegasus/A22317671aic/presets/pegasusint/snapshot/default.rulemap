@@ -1,0 +1,3372 @@
+rule    = offgrid_check
+caption = Grid violation
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::misc::offgrid_check)
+
+rule    = ortho_45_check
+caption = Orthogonal and 45 degree violation
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::misc::ortho_45_check)
+
+rule    = acute_check
+caption = Acute angle  violation
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::angle::acute_check)
+
+rule    = soft_check_1
+caption = soft_check_1: pdiff_conn causing multiple stamped connections to ptap
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::misc::soft_check_1)
+
+rule    = soft_check_2
+caption = soft_check_2: ptap has multiple stamped connections from pdiff_conn
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::misc::soft_check_2)
+
+rule    = soft_check_3
+caption = soft_check_3: ptap missing stamped connections from pdiff_conn
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::misc::soft_check_3)
+
+rule    = soft_check_4
+caption = soft_check_4: ptap causing multiple stamped connections to psubstrate
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::misc::soft_check_4)
+
+rule    = soft_check_5
+caption = soft_check_5: psubstrate has multiple stamped connections from ptap
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::misc::soft_check_5)
+
+rule    = soft_check_6
+caption = soft_check_6: psubstrate missing stamped connections from ptap
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::misc::soft_check_6)
+
+rule    = soft_check_7
+caption = soft_check_7: ndiff_conn causing multiple stamped connections to ntap
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::misc::soft_check_7)
+
+rule    = soft_check_8
+caption = soft_check_8: ntap has multiple stamped connections from ndiff_conn
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::misc::soft_check_8)
+
+rule    = soft_check_9
+caption = soft_check_9: ntap missing stamped connections from ndiff_conn
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::misc::soft_check_9)
+
+rule    = soft_check_10
+caption = soft_check_10: ntap causing multiple stamped connections to nwell_conn
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::misc::soft_check_10)
+
+rule    = soft_check_11
+caption = soft_check_11: nwell_conn has multiple stamped connections from ntap
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::misc::soft_check_11)
+
+rule    = soft_check_12
+caption = soft_check_12: nwell_conn missing stamped connections from ntap
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::misc::soft_check_12)
+
+rule    = soft_check_13
+caption = soft_check_13: nwell_conn causing multiple stamped connections to nb_tap
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::misc::soft_check_13)
+
+rule    = soft_check_14
+caption = soft_check_14: nb_tap has multiple stamped connections from nwell_conn
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::misc::soft_check_14)
+
+rule    = soft_check_15
+caption = soft_check_15: nb_tap missing stamped connections from nwell_conn
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::misc::soft_check_15)
+
+rule    = soft_check_16
+caption = soft_check_16: nb_tap causing multiple stamped connections to Nburied
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::misc::soft_check_16)
+
+rule    = soft_check_17
+caption = soft_check_17: Nburied has multiple stamped connections from nb_tap
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::misc::soft_check_17)
+
+rule    = soft_check_18
+caption = soft_check_18: Nburied missing stamped connections from nb_tap
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::misc::soft_check_18)
+
+rule    = NBL.W.1
+caption = NBL.W.1: Minimum Nburied Width >= 0.8 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::minWidth::NBL.W.1)
+
+rule    = NBL.E.1
+caption = NBL.E.1: Minimum Nburied to Nwell enclosure >= 0.2 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Enclosure::minEnclosure::NBL.E.1)
+
+rule    = NBL.SP.1
+caption = NBL.SP.1: Minimum Nburied to Nburied spacing >= 2.0 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::NBL.SP.1)
+
+rule    = NBL.SE.1
+caption = NBL.SE.1: Minimum Nburied to non-related Nwell spacing >= 2.2 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::NBL.SE.1)
+
+rule    = NBL.SE.2
+caption = NBL.SE.2: Minimum Nburied to non-related Oxide spacing >= 1.2 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::NBL.SE.2)
+
+rule    = NBL.X.1
+caption = NBL.X.1: Nburied must have an Nwell isolation ring
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::must::NBL.X.1)
+
+rule    = NBL.SE.3
+caption = NBL.SE.3: Minimum Nwell ring (on Nburied) to P+ Active spacing >= 0.09 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::NBL.SE.3)
+
+rule    = NBL.SE.4
+caption = NBL.SE.4: Minimum Nwell ring (on Nburied) to N+ Active spacing >= 0.09 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::NBL.SE.4)
+
+rule    = NW.SP.1
+caption = NW.SP.1: Minimum Nwell spacing to Nwell (same potential) >= 0.3 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::NW.SP.1)
+
+rule    = NW.SP.2
+caption = NW.SP.2: Minimum Nwell spacing to Nwell (different potential) >= 0.6 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::NW.SP.2)
+
+rule    = NW.SP.2_2
+caption = NW.SP.2: Minimum Nwell spacing to Nwell (different potential) >= 0.6 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::NW.SP.2_2)
+
+rule    = NW.W.1
+caption = NW.W.1: Minimum Nwell Width >= 0.3 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::minWidth::NW.W.1)
+
+rule    = NW.SP.2_3
+caption = NW.SP.2: Minimum Nwell spacing to Nwell (different potential) >= 0.6 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::NW.SP.2_3)
+
+rule    = NW.SE.2
+caption = NW.SE.2: Minimum Nwell spacing to P+ Active Area >= 0.16 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::NW.SE.2)
+
+rule    = NW.SE.1
+caption = NW.SE.1: Minimum Nwell spacing to N+ Active Area >= 0.16 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::NW.SE.1)
+
+rule    = NW.SE.3
+caption = NW.SE.3: Minimum Nwell spacing to N+ 1.8V Active Area >= 0.24 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::NW.SE.3)
+
+rule    = NW.SE.4
+caption = NW.SE.4: Minimum Nwell spacing to P+ 1.8V Active Area >= 0.24 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::NW.SE.4)
+
+rule    = NW.E.1
+caption = NW.E.1: Minimum Nwell enclosure of N+ Active Area >= 0.06 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Enclosure::minEnclosure::NW.E.1)
+
+rule    = NW.E.2
+caption = NW.E.2: Minimum Nwell enclosure of P+ Active Area >= 0.06 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Enclosure::minEnclosure::NW.E.2)
+
+rule    = NW.E.3
+caption = NW.E.3: Minimum Nwell enclosure of N+ 1.8V Active Area >= 0.24 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Enclosure::minEnclosure::NW.E.3)
+
+rule    = NW.E.4
+caption = NW.E.4: Minimum Nwell enclosure of P+ 1.8V Active Area >= 0.24 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Enclosure::minEnclosure::NW.E.4)
+
+rule    = NW.A.1
+caption = NW.A.1: Minimum Nwell area >= 0.18 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::NW.A.1)
+
+rule    = NW.EA.1
+caption = NW.EA.1: Minimum Nwell enclosed area >= 0.18 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::NW.EA.1)
+
+rule    = NWR.SE.1
+caption = NWR.SE.1: Minimum Resist Protect Oxide to Nwell spacing >= 0.16 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::NWR.SE.1)
+
+rule    = NWR.E.1
+caption = NWR.E.1: Minimum Active Area to Nwell (in resistor) enclosure >= 0.6 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::NWR.E.1)
+
+rule    = NWR.E.2
+caption = NWR.E.2: Minimum salicided Nwell to Contact enclosure >= 0.16 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Enclosure::minEnclosure::NWR.E.2)
+
+rule    = NWR.X.1
+caption = NWR.X.1: Thick Oxide is NOT allowed over Nwell resistor
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::notAllow::NWR.X.1)
+
+rule    = NWR.O.1
+caption = NWR.O.1: Minimum N+ Implant to Resist Protect Oxide overlap >= 0.22 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Overlap::minOverlap::NWR.O.1)
+
+rule    = OXIDE.W.1
+caption = OXIDE.W.1: Minimum Active Area width >= 0.05 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::minWidth::OXIDE.W.1)
+
+rule    = OXIDE.W.2.1.1
+caption = OXIDE.W.2.1.1: Minimum 1.1V N-channel gate width >= 0.12 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::minWidth::OXIDE.W.2.1.1)
+
+rule    = OXIDE.W.2.1.2
+caption = OXIDE.W.2.1.2: Minimum 1.8V N-channel gate width >= 0.32 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::minWidth::OXIDE.W.2.1.2)
+
+rule    = OXIDE.W.2.2.1
+caption = OXIDE.W.2.2.1: Minimum 1.1V P-channel gate width >= 0.12 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::minWidth::OXIDE.W.2.2.1)
+
+rule    = OXIDE.W.2.2.2
+caption = OXIDE.W.2.2.2: Minimum 1.8V P-channel gate width >= 0.32 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::minWidth::OXIDE.W.2.2.2)
+
+rule    = OXIDE.W.3
+caption = OXIDE.W.3: Minimum Active Area bent 45 degress width >= 0.06 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::minWidth::OXIDE.W.3)
+
+rule    = OXIDE.SP.1
+caption = OXIDE.SP.1: Minimum N+ Active Area to N+ Active Area spacing >= 0.08 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::OXIDE.SP.1)
+
+rule    = OXIDE.SP.2
+caption = OXIDE.SP.2: Minimum P+ Active Area to P+ Active Area spacing >= 0.08 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::OXIDE.SP.2)
+
+rule    = OXIDE.SP.3
+caption = OXIDE.SP.3: Minimum N+ Active Area to P+ Active Area spacing >= 0.1 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::OXIDE.SP.3)
+
+rule    = OXIDE.SE.1
+caption = OXIDE.SE.1: Minimum Active Area to Thick Active Area spacing >= 0.18 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::OXIDE.SE.1)
+
+rule    = OXIDE.SP.4
+caption = OXIDE.SP.4: Minimum Active Area bent 45 degress to Active Area spacing >= 0.1 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::OXIDE.SP.4)
+
+rule    = OXIDE.A.1
+caption = OXIDE.A.1: Minimum area for Active Area >= 0.035 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::OXIDE.A.1)
+
+rule    = OXIDE.EA.1
+caption = OXIDE.EA.1: Minimum Active Area enclosed area >= 0.04 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::OXIDE.EA.1)
+
+rule    = OXIDE.L.1_OXIDE.L.2
+caption = OXIDE.L.1_OXIDE.L.2: Maximum Oxide length between two contacts (when the Oxide width is <= 0.18um) must be <= 12.0um and Maximum Oxide length between one contact and the end of the Oxide line (when the Oxide width is <= 0.18um) must be <= 6.0um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Length::maxLength::OXIDE.L.1_OXIDE.L.2)
+
+rule    = OXIDE.X.1
+caption = OXIDE.X.1: Oxide must be covered by N+ Implant or Nzvt or Salicide Block
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::cover::OXIDE.X.1)
+
+rule    = OXIDER.SE.2
+caption = OXIDER.SE.2: Minimum Active Resistor to N+ or P+ Implant spacing >= 0.16 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::OXIDER.SE.2)
+
+rule    = OXIDER.SE.2_2
+caption = OXIDER.SE.2: Minimum Active Resistor to N+ or P+ Implant spacing >= 0.16 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::OXIDER.SE.2_2)
+
+rule    = OXIDER.E.1
+caption = OXIDER.E.1: Minimum Salicide Block to Active Resistor enclosure >= 0.12 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Enclosure::minEnclosure::OXIDER.E.1)
+
+rule    = OXIDER.X.1
+caption = OXIDER.X.1: Oxide resistors must have N+ or P+ Implant
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::must::OXIDER.X.1)
+
+rule    = OXIDETHK.W.1
+caption = OXIDETHK.W.1: Minimum Thick Active Area width >= 0.35 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::minWidth::OXIDETHK.W.1)
+
+rule    = OXIDETHK.SP.1
+caption = OXIDETHK.SP.1: Minimum Thick Active Area to Thick Active Area spacing >= 0.16 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::OXIDETHK.SP.1)
+
+rule    = OXIDETHK.SP.2
+caption = OXIDETHK.SP.2: Minimum Thick Active Area bent 45 degrees to Thick Active Area spacing >= 0.32 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::OXIDETHK.SP.2)
+
+rule    = OXIDETHK.SE.1
+caption = OXIDETHK.SE.1: Minimum N+ 1.8V Active Area to 1.8V N+ Active Area spacing >= 0.1 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::OXIDETHK.SE.1)
+
+rule    = OXIDETHK.SE.2
+caption = OXIDETHK.SE.2: Minimum P+ 1.8V Active Area to 1.8V P+ Active Area spacing >= 0.1 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::OXIDETHK.SE.2)
+
+rule    = OXIDETHK.SE.3
+caption = OXIDETHK.SE.3: Minimum N+ 1.8V Active Area to 1.8V P+ Active Area spacing >= 0.12 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::OXIDETHK.SE.3)
+
+rule    = OXIDETHK.E.1
+caption = OXIDETHK.E.1: Minimum Thick Active Area to Active Area enclosure >= 0.16 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::OXIDETHK.E.1)
+
+rule    = OXIDETHK.SE.5
+caption = OXIDETHK.SE.5: Minimum Thick Active Area to 1.1V Poly gate spacing >= 0.18 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::OXIDETHK.SE.5)
+
+rule    = OXIDETHK.E.2
+caption = OXIDETHK.E.2: Minimum Thick Active Area to Thick Poly gate enclosure >= 0.18 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::OXIDETHK.E.2)
+
+rule    = NHVT.W.1
+caption = NHVT.W.1: Minimum Nhvt width >= 0.12
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::minWidth::NHVT.W.1)
+
+rule    = NHVT.SP.1
+caption = NHVT.SP.1: Minimum Nhvt spacing >= 0.12
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::NHVT.SP.1)
+
+rule    = NHVT.X.2
+caption = NHVT.X.2: Nhvt is NOT allowed on Nwell
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::notAllow::NHVT.X.2)
+
+rule    = NHVT.X.3
+caption = NHVT.X.3: Nhvt is NOT allowed on P+ Oxide
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::notAllow::NHVT.X.3)
+
+rule    = NHVT.X.4
+caption = NHVT.X.4: Nhvt is NOT allowed on Nzvt
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::notAllow::NHVT.X.4)
+
+rule    = PHVT.W.1
+caption = PHVT.W.1: Minimum Phvt width >= 0.12
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::minWidth::PHVT.W.1)
+
+rule    = PHVT.SP.1
+caption = PHVT.SP.1: Minimum Phvt spacing >= 0.12
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::PHVT.SP.1)
+
+rule    = PHVT.X.2
+caption = PHVT.X.2: Phvt is NOT allowed outside Nwell
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::notAllow::PHVT.X.2)
+
+rule    = PHVT.X.3
+caption = PHVT.X.3: Phvt is NOT allowed on N+ Oxide
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::notAllow::PHVT.X.3)
+
+rule    = PHVT.X.4
+caption = PHVT.X.4: Phvt is NOT allowed on Nzvt
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::notAllow::PHVT.X.4)
+
+rule    = NLVT.W.1
+caption = NLVT.W.1: Minimum Nlvt width >= 0.12
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::minWidth::NLVT.W.1)
+
+rule    = NLVT.SP.1
+caption = NLVT.SP.1: Minimum Nlvt spacing >= 0.12
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::NLVT.SP.1)
+
+rule    = NLVT.X.2
+caption = NLVT.X.2: Nlvt is NOT allowed on Nwell
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::notAllow::NLVT.X.2)
+
+rule    = NLVT.X.3
+caption = NLVT.X.3: Nlvt is NOT allowed on P+ Oxide
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::notAllow::NLVT.X.3)
+
+rule    = NLVT.X.4
+caption = NLVT.X.4: Nlvt is NOT allowed on Nzvt
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::notAllow::NLVT.X.4)
+
+rule    = PLVT.W.1
+caption = PLVT.W.1: Minimum Plvt width >= 0.12
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::minWidth::PLVT.W.1)
+
+rule    = PLVT.SP.1
+caption = PLVT.SP.1: Minimum Plvt spacing >= 0.12
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::PLVT.SP.1)
+
+rule    = PLVT.X.2
+caption = PLVT.X.2: Plvt is NOT allowed outside Nwell
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::notAllow::PLVT.X.2)
+
+rule    = PLVT.X.3
+caption = PLVT.X.3: Plvt is NOT allowed on N+ Oxide
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::notAllow::PLVT.X.3)
+
+rule    = PLVT.X.4
+caption = PLVT.X.4: Plvt is NOT allowed on Nzvt
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::notAllow::PLVT.X.4)
+
+rule    = NZVT.W.1
+caption = NZVT.W.1: Minimum Nzvt width >= 0.35 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::minWidth::NZVT.W.1)
+
+rule    = NZVT.SP.1
+caption = NZVT.SP.1: Minimum Nzvt to Nzvt spacing >= 0.3 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::NZVT.SP.1)
+
+rule    = NZVT.O.1
+caption = NZVT.O.1: Minimum and maximum Nzvt to Active Area overlap == 0.16 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Overlap::equalOverlap::NZVT.O.1)
+
+rule    = NZVT.SE.1
+caption = NZVT.SE.1: Minimum Nzvt to Active spacing >= 0.18 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::NZVT.SE.1)
+
+rule    = NZVT.SE.2
+caption = NZVT.SE.2: Minimum Nzvt to Nwell spacing >= 0.6 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::NZVT.SE.2)
+
+rule    = NZVT.E.1
+caption = NZVT.E.1: Minimum N+ Poly gate end cap to Native Active Area enclosure >= 0.1 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::NZVT.E.1)
+
+rule    = NZVT.L.1
+caption = NZVT.L.1: Minimum Native device Poly gate length >= 0.30 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Length::minLength::NZVT.L.1)
+
+rule    = NZVT.W.2
+caption = NZVT.W.2: Minimum Native device Poly gate width >= 0.50 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::minWidth::NZVT.W.2)
+
+rule    = NZVT.X.3
+caption = NZVT.X.3: P+ Oxide is NOT allowed in Nzvt
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::notAllow::NZVT.X.3)
+
+rule    = NZVT.X.4
+caption = NZVT.X.4: Only one Oxide region may be in an Nzvt region
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::misc::NZVT.X.4)
+
+rule    = POLY.W.1
+caption = POLY.W.1: Minimum 1.1V N-channel gate length >= 0.045 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::minWidth::POLY.W.1)
+
+rule    = POLY.W.2
+caption = POLY.W.2: Minimum 1.1V P-channel gate length >= 0.045 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::minWidth::POLY.W.2)
+
+rule    = POLY.W.3
+caption = POLY.W.3: Minimum 1.8V N-channel gate length >= 0.15 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::minWidth::POLY.W.3)
+
+rule    = POLY.W.4
+caption = POLY.W.4: Minimum 1.8V P-channel gate length >= 0.15 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::minWidth::POLY.W.4)
+
+rule    = POLY.W.5
+caption = POLY.W.5: Minimum Poly interconnect width >= 0.045 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::minWidth::POLY.W.5)
+
+rule    = POLY.SP.1
+caption = POLY.SP.1: Minimum Poly resistor space >= 0.3 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::POLY.SP.1)
+
+rule    = POLY.SP.2
+caption = POLY.SP.2: Minimum Poly gate space  >= 0.06 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::POLY.SP.2)
+
+rule    = POLY.SP.3
+caption = POLY.SP.3: Minimum Poly interconnect space >= 0.06 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::POLY.SP.3)
+
+rule    = POLY.SP.4
+caption = POLY.SP.4: Minimum gate space in thick active >= 0.20 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::POLY.SP.4)
+
+rule    = POLY.E.1
+caption = POLY.E.1: Minimum N-channel gate extension beyond Active Area >= 0.1 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Extension::minExtension::POLY.E.1)
+
+rule    = POLY.E.2
+caption = POLY.E.2: Minimum P-channel gate extension beyond Active Area >= 0.1 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Extension::minExtension::POLY.E.2)
+
+rule    = POLY.SE.1_POLY.SE.2
+caption = POLY.SE.1_POLY.SE.2: Minimum Poly interconnect to related Active Area space >= 0.05 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::POLY.SE.1_POLY.SE.2)
+
+rule    = POLY.E.3
+caption = POLY.E.3: Minimum Active Area (source/drain) to gate enclosure >= 0.1 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::POLY.E.3)
+
+rule    = POLY.W.6
+caption = POLY.W.6: Minimum bent Poly width >= 0.1 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::minWidth::POLY.W.6)
+
+rule    = POLY.SP.5
+caption = POLY.SP.5: Minimum bent Poly space >= 0.1 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::POLY.SP.5)
+
+rule    = POLY.X.1
+caption = POLY.X.1: Poly gate cannot have bends
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::misc::POLY.X.1)
+
+rule    = POLY.X.2
+caption = POLY.X.2: Poly resistor cannot have bends
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::misc::POLY.X.2)
+
+rule    = POLY.SE.3
+caption = POLY.SE.3: Maximum Poly segment length (width < 0.14) between two contacts >= 12.0 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Length::minLength::POLY.SE.3)
+
+rule    = POLY.A.1
+caption = POLY.A.1: Minimum area for Poly interconnect >= 0.02 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::POLY.A.1)
+
+rule    = POLY.EA.1
+caption = POLY.EA.1: Minimum enclosed area for Poly interconnect >= 0.05 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::POLY.EA.1)
+
+rule    = POLYR.E.1
+caption = POLYR.E.1: Minimum Salicide Block to Poly resistor enclosure >= 0.14 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Enclosure::minEnclosure::POLYR.E.1)
+
+rule    = POLYR.E.2
+caption = POLYR.E.2: Minimum N+ Implant to Poly used in resistor enclosure >= 0.07 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Extension::misc::POLYR.E.2)
+
+rule    = POLYR.E.3
+caption = POLYR.E.3: Minimum P+ Implant to Poly used in resistor enclosure >= 0.07 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Extension::misc::POLYR.E.3)
+
+rule    = POLYR.SE.2
+caption = POLYR.SE.2: Minimum Poly resistor to other Implant spacing >= 0.15 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::POLYR.SE.2)
+
+rule    = POLYR.SE.2_2
+caption = POLYR.SE.2: Minimum Poly resistor to other Implant spacing >= 0.15 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::POLYR.SE.2_2)
+
+rule    = POLYR.SE.2_3
+caption = POLYR.SE.2: Minimum Poly resistor to other Implant spacing >= 0.15 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::POLYR.SE.2_3)
+
+rule    = POLYR.X.1
+caption = POLYR.X.1: Poly resistors must have N+ or P+ Implant
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::must::POLYR.X.1)
+
+rule    = NIMP.W.1
+caption = NIMP.W.1: Minimum N+ Implant width >= 0.12 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::minWidth::NIMP.W.1)
+
+rule    = NIMP.SP.1
+caption = NIMP.SP.1: Minimum N+ Implant space >= 0.12 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::NIMP.SP.1)
+
+rule    = NIMP.E.1
+caption = NIMP.E.1: Minimum N+ Implant to Active Area enclosure >= 0.07 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::NIMP.E.1)
+
+rule    = NIMP.O.1
+caption = NIMP.O.1: Minimum N+ Implant to Active Area overlap >= 0.08 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Overlap::minOverlap::NIMP.O.1)
+
+rule    = NIMP.SE.1
+caption = NIMP.SE.1: Minimum N+ Implant to P+ Active Area (inside Nwell) spacing >= 0.08 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::NIMP.SE.1)
+
+rule    = NIMP.E.2
+caption = NIMP.E.2: Minimum N+ Implant to Active Area (Nwell tie) enclosure >= 0.01 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::NIMP.E.2)
+
+rule    = NIMP.E.3
+caption = NIMP.E.3: Minimum N+ Implant to gate side enclosure >= 0.1 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Enclosure::minEnclosure::NIMP.E.3)
+
+rule    = NIMP.E.4
+caption = NIMP.E.4: Minimum N+ Implant to gate (endcap) enclosure >= 0.1 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Enclosure::minEnclosure::NIMP.E.4)
+
+rule    = NIMP.SE.2
+caption = NIMP.SE.2: Minimum N+ Implant to P+ Active Area (substrate tie) spacing >= 0.02 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::NIMP.SE.2)
+
+rule    = NIMP.A.1
+caption = NIMP.A.1: Minimum area for N+ Implant >= 0.018 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::NIMP.A.1)
+
+rule    = NIMP.EA.1
+caption = NIMP.EA.1: Minimum N+ Implant ring enclosed area  >= 0.04 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::NIMP.EA.1)
+
+rule    = NIMP.SE.3
+caption = NIMP.SE.3: Minimum N+ Implant to P+ gate side (butted Implant) spacing >= 0.1 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::NIMP.SE.3)
+
+rule    = NIMP.X.1
+caption = NIMP.X.1: Nimp is NOT allowed over Pimp
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::notAllow::NIMP.X.1)
+
+rule    = PIMP.W.1
+caption = PIMP.W.1: Minimum P+ Implant width >= 0.12 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::minWidth::PIMP.W.1)
+
+rule    = PIMP.SP.1
+caption = PIMP.SP.1: Minimum P+ Implant space >= 0.12 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::PIMP.SP.1)
+
+rule    = PIMP.E.1
+caption = PIMP.E.1: Minimum P+ Implant to Active Area enclosure >= 0.07 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::PIMP.E.1)
+
+rule    = PIMP.O.1
+caption = PIMP.O.1: Minimum P+ Implant to Active Area overlap >= 0.08 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Overlap::minOverlap::PIMP.O.1)
+
+rule    = PIMP.SE.1
+caption = PIMP.SE.1: Minimum P+ Implant to N+ Active Area (outside Nwell) spacing >= 0.08 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::PIMP.SE.1)
+
+rule    = PIMP.E.2
+caption = PIMP.E.2: Minimum P+ Implant to Active Area (substrate tie) enclosure >= 0.01 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::PIMP.E.2)
+
+rule    = PIMP.E.3
+caption = PIMP.E.3: Minimum P+ Implant to gate side enclosure >= 0.1 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Enclosure::minEnclosure::PIMP.E.3)
+
+rule    = PIMP.E.4
+caption = PIMP.E.4: Minimum P+ Implant to gate (endcap) enclosure >= 0.1 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Enclosure::minEnclosure::PIMP.E.4)
+
+rule    = PIMP.SE.2
+caption = PIMP.SE.2: Minimum P+ Implant to N+ Active Area (Nwell tie) spacing >= 0.02 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::PIMP.SE.2)
+
+rule    = PIMP.A.1
+caption = PIMP.A.1: Minimum area for P+ Implant >= 0.018 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::PIMP.A.1)
+
+rule    = PIMP.EA.1
+caption = PIMP.EA.1: Minimum P+ Implant ring enclosed area  >= 0.04 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::PIMP.EA.1)
+
+rule    = PIMP.SE.3
+caption = PIMP.SE.3: Minimum P+ Implant to N+ gate side (butted Implant) spacing >= 0.1 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::PIMP.SE.3)
+
+rule    = CONT.W.1
+caption = CONT.W.1: Maximum and minimum Contact width/length == 0.06 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::equalWidth::CONT.W.1)
+
+rule    = CONT.SP.1
+caption = CONT.SP.1: Minimum Contact to Contact spacing >= 0.06 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::CONT.SP.1)
+
+rule    = CONT.SP.2
+caption = CONT.SP.2: Space to three adjacent Contacts ( < 0.10um apart) >= 0.08 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::CONT.SP.2)
+
+rule    = CONT.SE.1
+caption = CONT.SE.1: Minimum Contact on Active Area to gate spacing >= 0.05 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::CONT.SE.1)
+
+rule    = CONT.SE.2
+caption = CONT.SE.2: Minimum Contact on 1.8V Active Area to gate spacing >= 0.06 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::CONT.SE.2)
+
+rule    = CONT.SE.3
+caption = CONT.SE.3: Minimum gate Contact on Active Area spacing >= 0.06 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::CONT.SE.3)
+
+rule    = CONT.SE.4
+caption = CONT.SE.4: Minimum 1.8V gate Contact on Active Area spacing >= 0.07 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::CONT.SE.4)
+
+rule    = CONT.E.1
+caption = CONT.E.1: Minimum Active Area to Contact enclosure >= 0.03 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::CONT.E.1)
+
+rule    = CONT.E.2
+caption = CONT.E.2: Minimum Poly to Contact enclosure >= 0.02 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Enclosure::minEnclosure::CONT.E.2)
+
+rule    = CONT.E.3
+caption = CONT.E.3: Minimum Poly to Contact enclosure on at least two opposite sides >= 0.03 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Enclosure::minEnclosure::CONT.E.3)
+
+rule    = CONT.E.4
+caption = CONT.E.4: Minimum N+/P+ Implant on Active Area to Contact enclosure >= 0.03 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::CONT.E.4)
+
+rule    = CONT.E.4_2
+caption = CONT.E.4: Minimum N+/P+ Implant on Active Area to Contact enclosure >= 0.03 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::CONT.E.4_2)
+
+rule    = CONT.X.1
+caption = CONT.X.1: Cont on gate is NOT allowed
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::notAllow::CONT.X.1)
+
+rule    = CONT.X.2
+caption = CONT.X.2: Nimp edge is NOT allowed on Oxide Cont
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::notAllow::CONT.X.2)
+
+rule    = CONT.X.2_2
+caption = CONT.X.2: Pimp edge is NOT allowed on Oxide Cont
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::notAllow::CONT.X.2_2)
+
+rule    = CONT.X.3
+caption = CONT.X.3: CONT must be covered by Oxide or Poly
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::cover::CONT.X.3)
+
+rule    = SIPROT.W.1
+caption = SIPROT.W.1: Minimum Salicide Block width >= 0.22 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::minWidth::SIPROT.W.1)
+
+rule    = SIPROT.SP.1
+caption = SIPROT.SP.1: Minimum Salicide Block space >= 0.22 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::SIPROT.SP.1)
+
+rule    = SIPROT.SE.1
+caption = SIPROT.SE.1: Minimum Salicide Block to Contact spacing >= 0.12 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::SIPROT.SE.1)
+
+rule    = SIPROT.SE.2
+caption = SIPROT.SE.2: Minimum Salicide Block to unrelated Active Area spacing >= 0.12 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::SIPROT.SE.2)
+
+rule    = SIPROT.SE.3
+caption = SIPROT.SE.3: Minimum Salicide Block to gate spacing >= 0.22 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::SIPROT.SE.3)
+
+rule    = SIPROT.E.2
+caption = SIPROT.E.2: Minimum Active Area to Salicide Block enclosure >= 0.12 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::SIPROT.E.2)
+
+rule    = SIPROT.E.1
+caption = SIPROT.E.1: Minimum Salicide Block to Active Area enclosure >= 0.12 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::SIPROT.E.1)
+
+rule    = SIPROT.E.3
+caption = SIPROT.E.3: Minimum Salicide Block to Poly (on field) enclosure >= 0.14 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Enclosure::minEnclosure::SIPROT.E.3)
+
+rule    = SIPROT.A.1
+caption = SIPROT.A.1: Minimum Salicide Block area >= 0.6 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::SIPROT.A.1)
+
+rule    = SIPROT.SE.4
+caption = SIPROT.SE.4: Minimum Salicide Block to Poly (on field) spacing >= 0.18 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::SIPROT.SE.4)
+
+rule    = SIPROT.EA.1
+caption = SIPROT.EA.1: Minimum Salicide Block enclosed area >= 0.6 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::SIPROT.EA.1)
+
+rule    = METAL2.E.1_METAL2.E.2
+caption = METAL2.E.1_METAL2.E.2: Metal2 Enc 0.005 & 0.03
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Extension::misc::METAL2.E.1_METAL2.E.2)
+
+rule    = METAL3.E.1_METAL3.E.2
+caption = METAL3.E.1_METAL3.E.2: Metal3 Enc 0.005 & 0.03
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Extension::misc::METAL3.E.1_METAL3.E.2)
+
+rule    = METAL4.E.1_METAL4.E.2
+caption = METAL4.E.1_METAL4.E.2: Metal4 Enc 0.005 & 0.03
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Extension::misc::METAL4.E.1_METAL4.E.2)
+
+rule    = METAL5.E.1_METAL5.E.2
+caption = METAL5.E.1_METAL5.E.2: Metal5 Enc 0.005 & 0.03
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Extension::misc::METAL5.E.1_METAL5.E.2)
+
+rule    = METAL6.E.1_METAL6.E.2
+caption = METAL6.E.1_METAL6.E.2: Metal6 Enc 0.005 & 0.03
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Extension::misc::METAL6.E.1_METAL6.E.2)
+
+rule    = METAL7.E.1_METAL7.E.2
+caption = METAL7.E.1_METAL7.E.2: Metal7 Enc 0.005 & 0.03
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Extension::misc::METAL7.E.1_METAL7.E.2)
+
+rule    = METAL8.E.1_METAL8.E.2
+caption = METAL8.E.1_METAL8.E.2: Metal8 Enc 0.005 & 0.03
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Extension::misc::METAL8.E.1_METAL8.E.2)
+
+rule    = METAL9.E.1_METAL9.E.2
+caption = METAL9.E.1_METAL9.E.2: Metal9 Enc 0.005 & 0.03
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Extension::misc::METAL9.E.1_METAL9.E.2)
+
+rule    = METAL10.E.1_METAL10.E.2
+caption = METAL10.E.1_METAL10.E.2: Metal10 Enc 0.005 & 0.03
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Extension::misc::METAL10.E.1_METAL10.E.2)
+
+rule    = METAL11.E.1_METAL11.E.2
+caption = METAL11.E.1_METAL11.E.2: Metal11 Enc 0.005 & 0.03
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Extension::misc::METAL11.E.1_METAL11.E.2)
+
+rule    = METAL1.E.1_METAL1.E.2
+caption = METAL1.E.1_METAL1.E.2: Metal1 Enc 0 & 0.03
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Extension::misc::METAL1.E.1_METAL1.E.2)
+
+rule    = METAL1.W.1
+caption = METAL1.W.1: Metal1 width must be >= 0.06 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::minWidth::METAL1.W.1)
+
+rule    = METAL2.W.1
+caption = METAL2.W.1: Metal2 width must be >= 0.08 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::minWidth::METAL2.W.1)
+
+rule    = METAL3.W.1
+caption = METAL3.W.1: Metal3 width must be >= 0.08 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::minWidth::METAL3.W.1)
+
+rule    = METAL4.W.1
+caption = METAL4.W.1: Metal4 width must be >= 0.08 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::minWidth::METAL4.W.1)
+
+rule    = METAL5.W.1
+caption = METAL5.W.1: Metal5 width must be >= 0.08 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::minWidth::METAL5.W.1)
+
+rule    = METAL6.W.1
+caption = METAL6.W.1: Metal6 width must be >= 0.08 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::minWidth::METAL6.W.1)
+
+rule    = METAL7.W.1
+caption = METAL7.W.1: Metal7 width must be >= 0.08 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::minWidth::METAL7.W.1)
+
+rule    = METAL8.W.1
+caption = METAL8.W.1: Metal8 width must be >= 0.08 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::minWidth::METAL8.W.1)
+
+rule    = METAL9.W.1
+caption = METAL9.W.1: Metal9 width must be >= 0.08 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::minWidth::METAL9.W.1)
+
+rule    = METAL10.W.1
+caption = METAL10.W.1: Metal10 width must be >= 0.22 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::minWidth::METAL10.W.1)
+
+rule    = METAL11.W.1
+caption = METAL11.W.1: Metal11 width must be >= 0.22 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::minWidth::METAL11.W.1)
+
+rule    = METAL1.W.2
+caption = METAL1.W.2: Metal1 width must be <= 6.0 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::maxWidth::METAL1.W.2)
+
+rule    = METAL2.W.2
+caption = METAL2.W.2: Metal2 width must be <= 6.0 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::maxWidth::METAL2.W.2)
+
+rule    = METAL3.W.2
+caption = METAL3.W.2: Metal3 width must be <= 6.0 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::maxWidth::METAL3.W.2)
+
+rule    = METAL4.W.2
+caption = METAL4.W.2: Metal4 width must be <= 6.0 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::maxWidth::METAL4.W.2)
+
+rule    = METAL5.W.2
+caption = METAL5.W.2: Metal5 width must be <= 6.0 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::maxWidth::METAL5.W.2)
+
+rule    = METAL6.W.2
+caption = METAL6.W.2: Metal6 width must be <= 6.0 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::maxWidth::METAL6.W.2)
+
+rule    = METAL7.W.2
+caption = METAL7.W.2: Metal7 width must be <= 6.0 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::maxWidth::METAL7.W.2)
+
+rule    = METAL8.W.2
+caption = METAL8.W.2: Metal8 width must be <= 6.0 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::maxWidth::METAL8.W.2)
+
+rule    = METAL9.W.2
+caption = METAL9.W.2: Metal9 width must be <= 6.0 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::maxWidth::METAL9.W.2)
+
+rule    = METAL10.W.2
+caption = METAL10.W.2: Metal10 width must be <= 6.0 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::maxWidth::METAL10.W.2)
+
+rule    = METAL11.W.2
+caption = METAL11.W.2: Metal11 width must be <= 6.0 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::maxWidth::METAL11.W.2)
+
+rule    = METAL1.SP.1.1
+caption = METAL1.SP.1.1: Metal1 to Metal1 spacing must be >= 0.06 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL1.SP.1.1)
+
+rule    = METAL2.SP.1.1
+caption = METAL2.SP.1.1: Metal2 to Metal2 spacing must be >= 0.07 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL2.SP.1.1)
+
+rule    = METAL3.SP.1.1
+caption = METAL3.SP.1.1: Metal3 to Metal3 spacing must be >= 0.07 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL3.SP.1.1)
+
+rule    = METAL4.SP.1.1
+caption = METAL4.SP.1.1: Metal4 to Metal4 spacing must be >= 0.07 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL4.SP.1.1)
+
+rule    = METAL5.SP.1.1
+caption = METAL5.SP.1.1: Metal5 to Metal5 spacing must be >= 0.07 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL5.SP.1.1)
+
+rule    = METAL6.SP.1.1
+caption = METAL6.SP.1.1: Metal6 to Metal6 spacing must be >= 0.07 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL6.SP.1.1)
+
+rule    = METAL7.SP.1.1
+caption = METAL7.SP.1.1: Metal7 to Metal7 spacing must be >= 0.07 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL7.SP.1.1)
+
+rule    = METAL8.SP.1.1
+caption = METAL8.SP.1.1: Metal8 to Metal8 spacing must be >= 0.07 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL8.SP.1.1)
+
+rule    = METAL9.SP.1.1
+caption = METAL9.SP.1.1: Metal9 to Metal9 spacing must be >= 0.07 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL9.SP.1.1)
+
+rule    = METAL10.SP.1.1
+caption = METAL10.SP.1.1: Metal10 to Metal10 spacing must be >= 0.20 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL10.SP.1.1)
+
+rule    = METAL11.SP.1.1
+caption = METAL11.SP.1.1: Metal11 to Metal11 spacing must be >= 0.20 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL11.SP.1.1)
+
+rule    = METAL1.SP.1.2
+caption = METAL1.SP.1.2: Metal1 to Metal1 spacing must be >= 0.1 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL1.SP.1.2)
+
+rule    = METAL2.SP.1.2
+caption = METAL2.SP.1.2: Metal2 to Metal2 spacing must be >= 0.15 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL2.SP.1.2)
+
+rule    = METAL3.SP.1.2
+caption = METAL3.SP.1.2: Metal3 to Metal3 spacing must be >= 0.15 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL3.SP.1.2)
+
+rule    = METAL4.SP.1.2
+caption = METAL4.SP.1.2: Metal4 to Metal4 spacing must be >= 0.15 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL4.SP.1.2)
+
+rule    = METAL5.SP.1.2
+caption = METAL5.SP.1.2: Metal5 to Metal5 spacing must be >= 0.15 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL5.SP.1.2)
+
+rule    = METAL6.SP.1.2
+caption = METAL6.SP.1.2: Metal6 to Metal6 spacing must be >= 0.15 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL6.SP.1.2)
+
+rule    = METAL7.SP.1.2
+caption = METAL7.SP.1.2: Metal7 to Metal7 spacing must be >= 0.15 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL7.SP.1.2)
+
+rule    = METAL8.SP.1.2
+caption = METAL8.SP.1.2: Metal8 to Metal8 spacing must be >= 0.15 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL8.SP.1.2)
+
+rule    = METAL9.SP.1.2
+caption = METAL9.SP.1.2: Metal9 to Metal9 spacing must be >= 0.15 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL9.SP.1.2)
+
+rule    = METAL1.SP.1.3
+caption = METAL1.SP.1.3: Metal1 to Metal1 spacing must be >= 0.25 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL1.SP.1.3)
+
+rule    = METAL2.SP.1.3
+caption = METAL2.SP.1.3: Metal2 to Metal2 spacing must be >= 0.25 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL2.SP.1.3)
+
+rule    = METAL3.SP.1.3
+caption = METAL3.SP.1.3: Metal3 to Metal3 spacing must be >= 0.25 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL3.SP.1.3)
+
+rule    = METAL4.SP.1.3
+caption = METAL4.SP.1.3: Metal4 to Metal4 spacing must be >= 0.25 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL4.SP.1.3)
+
+rule    = METAL5.SP.1.3
+caption = METAL5.SP.1.3: Metal5 to Metal5 spacing must be >= 0.25 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL5.SP.1.3)
+
+rule    = METAL6.SP.1.3
+caption = METAL6.SP.1.3: Metal6 to Metal6 spacing must be >= 0.25 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL6.SP.1.3)
+
+rule    = METAL7.SP.1.3
+caption = METAL7.SP.1.3: Metal7 to Metal7 spacing must be >= 0.25 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL7.SP.1.3)
+
+rule    = METAL8.SP.1.3
+caption = METAL8.SP.1.3: Metal8 to Metal8 spacing must be >= 0.25 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL8.SP.1.3)
+
+rule    = METAL9.SP.1.3
+caption = METAL9.SP.1.3: Metal9 to Metal9 spacing must be >= 0.25 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL9.SP.1.3)
+
+rule    = METAL10.SP.1.2
+caption = METAL10.SP.1.2: Metal10 to Metal10 spacing must be >= 0.35 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL10.SP.1.2)
+
+rule    = METAL11.SP.1.2
+caption = METAL11.SP.1.2: Metal11 to Metal11 spacing must be >= 0.35 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL11.SP.1.2)
+
+rule    = METAL1.SP.1.4
+caption = METAL1.SP.1.4: Metal1 to Metal1 spacing must be >= 0.45 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL1.SP.1.4)
+
+rule    = METAL2.SP.1.4
+caption = METAL2.SP.1.4: Metal2 to Metal2 spacing must be >= 0.45 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL2.SP.1.4)
+
+rule    = METAL3.SP.1.4
+caption = METAL3.SP.1.4: Metal3 to Metal3 spacing must be >= 0.45 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL3.SP.1.4)
+
+rule    = METAL4.SP.1.4
+caption = METAL4.SP.1.4: Metal4 to Metal4 spacing must be >= 0.45 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL4.SP.1.4)
+
+rule    = METAL5.SP.1.4
+caption = METAL5.SP.1.4: Metal5 to Metal5 spacing must be >= 0.45 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL5.SP.1.4)
+
+rule    = METAL6.SP.1.4
+caption = METAL6.SP.1.4: Metal6 to Metal6 spacing must be >= 0.45 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL6.SP.1.4)
+
+rule    = METAL7.SP.1.4
+caption = METAL7.SP.1.4: Metal7 to Metal7 spacing must be >= 0.45 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL7.SP.1.4)
+
+rule    = METAL8.SP.1.4
+caption = METAL8.SP.1.4: Metal8 to Metal8 spacing must be >= 0.45 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL8.SP.1.4)
+
+rule    = METAL9.SP.1.4
+caption = METAL9.SP.1.4: Metal9 to Metal9 spacing must be >= 0.45 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL9.SP.1.4)
+
+rule    = METAL10.SP.1.3
+caption = METAL10.SP.1.3: Metal10 to Metal10 spacing must be >= 0.45 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL10.SP.1.3)
+
+rule    = METAL11.SP.1.3
+caption = METAL11.SP.1.3: Metal11 to Metal11 spacing must be >= 0.45 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL11.SP.1.3)
+
+rule    = METAL1.SP.1.5
+caption = METAL1.SP.1.5: Metal1 to Metal1 spacing must be >= 0.75 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL1.SP.1.5)
+
+rule    = METAL2.SP.1.5
+caption = METAL2.SP.1.5: Metal2 to Metal2 spacing must be >= 0.75 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL2.SP.1.5)
+
+rule    = METAL3.SP.1.5
+caption = METAL3.SP.1.5: Metal3 to Metal3 spacing must be >= 0.75 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL3.SP.1.5)
+
+rule    = METAL4.SP.1.5
+caption = METAL4.SP.1.5: Metal4 to Metal4 spacing must be >= 0.75 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL4.SP.1.5)
+
+rule    = METAL5.SP.1.5
+caption = METAL5.SP.1.5: Metal5 to Metal5 spacing must be >= 0.75 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL5.SP.1.5)
+
+rule    = METAL6.SP.1.5
+caption = METAL6.SP.1.5: Metal6 to Metal6 spacing must be >= 0.75 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL6.SP.1.5)
+
+rule    = METAL7.SP.1.5
+caption = METAL7.SP.1.5: Metal7 to Metal7 spacing must be >= 0.75 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL7.SP.1.5)
+
+rule    = METAL8.SP.1.5
+caption = METAL8.SP.1.5: Metal8 to Metal8 spacing must be >= 0.75 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL8.SP.1.5)
+
+rule    = METAL9.SP.1.5
+caption = METAL9.SP.1.5: Metal9 to Metal9 spacing must be >= 0.75 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL9.SP.1.5)
+
+rule    = METAL10.SP.1.4
+caption = METAL10.SP.1.4: Metal10 to Metal10 spacing must be >= 0.75 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL10.SP.1.4)
+
+rule    = METAL11.SP.1.4
+caption = METAL11.SP.1.4: Metal11 to Metal11 spacing must be >= 0.75 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL11.SP.1.4)
+
+rule    = METAL1.SP.1.6
+caption = METAL1.SP.1.6: Metal1 to Metal1 spacing must be >= 1.25 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL1.SP.1.6)
+
+rule    = METAL2.SP.1.6
+caption = METAL2.SP.1.6: Metal2 to Metal2 spacing must be >= 1.25 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL2.SP.1.6)
+
+rule    = METAL3.SP.1.6
+caption = METAL3.SP.1.6: Metal3 to Metal3 spacing must be >= 1.25 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL3.SP.1.6)
+
+rule    = METAL4.SP.1.6
+caption = METAL4.SP.1.6: Metal4 to Metal4 spacing must be >= 1.25 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL4.SP.1.6)
+
+rule    = METAL5.SP.1.6
+caption = METAL5.SP.1.6: Metal5 to Metal5 spacing must be >= 1.25 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL5.SP.1.6)
+
+rule    = METAL6.SP.1.6
+caption = METAL6.SP.1.6: Metal6 to Metal6 spacing must be >= 1.25 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL6.SP.1.6)
+
+rule    = METAL7.SP.1.6
+caption = METAL7.SP.1.6: Metal7 to Metal7 spacing must be >= 1.25 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL7.SP.1.6)
+
+rule    = METAL8.SP.1.6
+caption = METAL8.SP.1.6: Metal8 to Metal8 spacing must be >= 1.25 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL8.SP.1.6)
+
+rule    = METAL9.SP.1.6
+caption = METAL9.SP.1.6: Metal9 to Metal9 spacing must be >= 1.25 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL9.SP.1.6)
+
+rule    = METAL10.SP.1.5
+caption = METAL10.SP.1.5: Metal10 to Metal10 spacing must be >= 1.25 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL10.SP.1.5)
+
+rule    = METAL11.SP.1.5
+caption = METAL11.SP.1.5: Metal11 to Metal11 spacing must be >= 1.25 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL11.SP.1.5)
+
+rule    = METAL1.L.1
+caption = METAL1.L.1: Metal1 non-90 degree segments must be >= 0.1 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Length::minLength::METAL1.L.1)
+
+rule    = METAL2.L.1
+caption = METAL2.L.1: Metal2 non-90 degree segments must be >= 0.1 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Length::minLength::METAL2.L.1)
+
+rule    = METAL3.L.1
+caption = METAL3.L.1: Metal3 non-90 degree segments must be >= 0.1 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Length::minLength::METAL3.L.1)
+
+rule    = METAL4.L.1
+caption = METAL4.L.1: Metal4 non-90 degree segments must be >= 0.1 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Length::minLength::METAL4.L.1)
+
+rule    = METAL5.L.1
+caption = METAL5.L.1: Metal5 non-90 degree segments must be >= 0.1 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Length::minLength::METAL5.L.1)
+
+rule    = METAL6.L.1
+caption = METAL6.L.1: Metal6 non-90 degree segments must be >= 0.1 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Length::minLength::METAL6.L.1)
+
+rule    = METAL7.L.1
+caption = METAL7.L.1: Metal7 non-90 degree segments must be >= 0.1 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Length::minLength::METAL7.L.1)
+
+rule    = METAL8.L.1
+caption = METAL8.L.1: Metal8 non-90 degree segments must be >= 0.1 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Length::minLength::METAL8.L.1)
+
+rule    = METAL9.L.1
+caption = METAL9.L.1: Metal9 non-90 degree segments must be >= 0.1 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Length::minLength::METAL9.L.1)
+
+rule    = METAL1.SP.2
+caption = METAL1.SP.2: Metal1 to bent Metal1 spacing must be >= 0.1 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL1.SP.2)
+
+rule    = METAL1.W.3
+caption = METAL1.W.3: Bent Metal1 (45 degree angle) width must be >= 0.07
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::minWidth::METAL1.W.3)
+
+rule    = METAL2.SP.2
+caption = METAL2.SP.2: Metal2 to bent Metal2 spacing must be >= 0.1 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL2.SP.2)
+
+rule    = METAL2.W.3
+caption = METAL2.W.3: Bent Metal2 (45 degree angle) width must be >= 0.09
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::minWidth::METAL2.W.3)
+
+rule    = METAL3.SP.2
+caption = METAL3.SP.2: Metal3 to bent Metal3 spacing must be >= 0.1 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL3.SP.2)
+
+rule    = METAL3.W.3
+caption = METAL3.W.3: Bent Metal3 (45 degree angle) width must be >= 0.09
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::minWidth::METAL3.W.3)
+
+rule    = METAL4.SP.2
+caption = METAL4.SP.2: Metal4 to bent Metal4 spacing must be >= 0.1 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL4.SP.2)
+
+rule    = METAL4.W.3
+caption = METAL4.W.3: Bent Metal4 (45 degree angle) width must be >= 0.09
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::minWidth::METAL4.W.3)
+
+rule    = METAL5.SP.2
+caption = METAL5.SP.2: Metal5 to bent Metal5 spacing must be >= 0.1 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL5.SP.2)
+
+rule    = METAL5.W.3
+caption = METAL5.W.3: Bent Metal5 (45 degree angle) width must be >= 0.09
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::minWidth::METAL5.W.3)
+
+rule    = METAL6.SP.2
+caption = METAL6.SP.2: Metal6 to bent Metal6 spacing must be >= 0.1 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL6.SP.2)
+
+rule    = METAL6.W.3
+caption = METAL6.W.3: Bent Metal6 (45 degree angle) width must be >= 0.09
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::minWidth::METAL6.W.3)
+
+rule    = METAL7.SP.2
+caption = METAL7.SP.2: Metal7 to bent Metal7 spacing must be >= 0.1 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL7.SP.2)
+
+rule    = METAL7.W.3
+caption = METAL7.W.3: Bent Metal7 (45 degree angle) width must be >= 0.09
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::minWidth::METAL7.W.3)
+
+rule    = METAL8.SP.2
+caption = METAL8.SP.2: Metal8 to bent Metal8 spacing must be >= 0.1 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL8.SP.2)
+
+rule    = METAL8.W.3
+caption = METAL8.W.3: Bent Metal8 (45 degree angle) width must be >= 0.09
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::minWidth::METAL8.W.3)
+
+rule    = METAL9.SP.2
+caption = METAL9.SP.2: Metal9 to bent Metal9 spacing must be >= 0.1 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL9.SP.2)
+
+rule    = METAL9.W.3
+caption = METAL9.W.3: Bent Metal9 (45 degree angle) width must be >= 0.09
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::minWidth::METAL9.W.3)
+
+rule    = METAL1.SP.3
+caption = METAL1.SP.3: Min End Of Line Spacing >= 0.08
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL1.SP.3)
+
+rule    = METAL2.SP.3
+caption = METAL2.SP.3: Min End Of Line Spacing >= 0.08
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL2.SP.3)
+
+rule    = METAL3.SP.3
+caption = METAL3.SP.3: Min End Of Line Spacing >= 0.08
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL3.SP.3)
+
+rule    = METAL4.SP.3
+caption = METAL4.SP.3: Min End Of Line Spacing >= 0.08
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL4.SP.3)
+
+rule    = METAL5.SP.3
+caption = METAL5.SP.3: Min End Of Line Spacing >= 0.08
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL5.SP.3)
+
+rule    = METAL6.SP.3
+caption = METAL6.SP.3: Min End Of Line Spacing >= 0.08
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL6.SP.3)
+
+rule    = METAL7.SP.3
+caption = METAL7.SP.3: Min End Of Line Spacing >= 0.08
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL7.SP.3)
+
+rule    = METAL8.SP.3
+caption = METAL8.SP.3: Min End Of Line Spacing >= 0.08
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL8.SP.3)
+
+rule    = METAL9.SP.3
+caption = METAL9.SP.3: Min End Of Line Spacing >= 0.08
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::METAL9.SP.3)
+
+rule    = METAL1.A.1
+caption = METAL1.A.1: Metal1 area must be >= 0.02 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::METAL1.A.1)
+
+rule    = METAL2.A.1
+caption = METAL2.A.1: Metal2 area must be >= 0.02 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::METAL2.A.1)
+
+rule    = METAL3.A.1
+caption = METAL3.A.1: Metal3 area must be >= 0.02 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::METAL3.A.1)
+
+rule    = METAL4.A.1
+caption = METAL4.A.1: Metal4 area must be >= 0.02 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::METAL4.A.1)
+
+rule    = METAL5.A.1
+caption = METAL5.A.1: Metal5 area must be >= 0.02 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::METAL5.A.1)
+
+rule    = METAL6.A.1
+caption = METAL6.A.1: Metal6 area must be >= 0.02 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::METAL6.A.1)
+
+rule    = METAL7.A.1
+caption = METAL7.A.1: Metal7 area must be >= 0.02 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::METAL7.A.1)
+
+rule    = METAL8.A.1
+caption = METAL8.A.1: Metal8 area must be >= 0.02 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::METAL8.A.1)
+
+rule    = METAL9.A.1
+caption = METAL9.A.1: Metal9 area must be >= 0.02 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::METAL9.A.1)
+
+rule    = METAL10.A.1
+caption = METAL10.A.1: Metal10 area must be >= 0.10 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::METAL10.A.1)
+
+rule    = METAL11.A.1
+caption = METAL11.A.1: Metal11 area must be >= 0.10 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::METAL11.A.1)
+
+rule    = METAL1.EA.1
+caption = METAL1.EA.1: Metal1 enclosed area must be >= 0.05 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::METAL1.EA.1)
+
+rule    = METAL2.EA.1
+caption = METAL2.EA.1: Metal2 enclosed area must be >= 0.05 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::METAL2.EA.1)
+
+rule    = METAL3.EA.1
+caption = METAL3.EA.1: Metal3 enclosed area must be >= 0.05 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::METAL3.EA.1)
+
+rule    = METAL4.EA.1
+caption = METAL4.EA.1: Metal4 enclosed area must be >= 0.05 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::METAL4.EA.1)
+
+rule    = METAL5.EA.1
+caption = METAL5.EA.1: Metal5 enclosed area must be >= 0.05 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::METAL5.EA.1)
+
+rule    = METAL6.EA.1
+caption = METAL6.EA.1: Metal6 enclosed area must be >= 0.05 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::METAL6.EA.1)
+
+rule    = METAL7.EA.1
+caption = METAL7.EA.1: Metal7 enclosed area must be >= 0.05 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::METAL7.EA.1)
+
+rule    = METAL8.EA.1
+caption = METAL8.EA.1: Metal8 enclosed area must be >= 0.05 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::METAL8.EA.1)
+
+rule    = METAL9.EA.1
+caption = METAL9.EA.1: Metal9 enclosed area must be >= 0.05 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::METAL9.EA.1)
+
+rule    = METAL10.EA.1
+caption = METAL10.EA.1: Metal10 enclosed area must be >= 0.05 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::METAL10.EA.1)
+
+rule    = METAL11.EA.1
+caption = METAL11.EA.1: Metal11 enclosed area must be >= 0.05 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Area::minArea::METAL11.EA.1)
+
+rule    = CMET.S.1
+caption = CMET.S.1: Minimum space of CapMetal >= 1.0 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::CMET.S.1)
+
+rule    = CMET.W.1
+caption = CMET.W.1: Minimum width of CapMetal >= 1.0 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::minWidth::CMET.W.1)
+
+rule    = CMET.E.1
+caption = CMET.E.1: Minimum Metal 1 overlap of Via 10 on CapMetal >= 0.05 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Overlap::minOverlap::CMET.E.1)
+
+rule    = CMET.E.2
+caption = CMET.E.2: Minimum CapMetal overlap of Via 10 >= 0.15 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Overlap::minOverlap::CMET.E.2)
+
+rule    = CMET.E.4
+caption = CMET.E.4: Minimum Metal 10 overlap of CapMetal >= 0.2 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Overlap::minOverlap::CMET.E.4)
+
+rule    = CMET.E.3
+caption = CMET.E.3: Minimum CapMetal extension over Metal 11 >= 0.1 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Extension::minExtension::CMET.E.3)
+
+rule    = VIA1.W.1
+caption = VIA1.W.1: Via1 shapes must be 0.07x0.07 rectangles
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::must::VIA1.W.1)
+
+rule    = VIA1.SP.1
+caption = VIA1.SP.1: Via1 to Via1 spacing must be >= 0.07 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::minSpacing::VIA1.SP.1)
+
+rule    = VIA2.W.1
+caption = VIA2.W.1: Via2 shapes must be 0.07x0.07 rectangles
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::must::VIA2.W.1)
+
+rule    = VIA2.SP.1
+caption = VIA2.SP.1: Via2 to Via2 spacing must be >= 0.07 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::minSpacing::VIA2.SP.1)
+
+rule    = VIA3.W.1
+caption = VIA3.W.1: Via3 shapes must be 0.07x0.07 rectangles
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::must::VIA3.W.1)
+
+rule    = VIA3.SP.1
+caption = VIA3.SP.1: Via3 to Via3 spacing must be >= 0.07 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::minSpacing::VIA3.SP.1)
+
+rule    = VIA4.W.1
+caption = VIA4.W.1: Via4 shapes must be 0.07x0.07 rectangles
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::must::VIA4.W.1)
+
+rule    = VIA4.SP.1
+caption = VIA4.SP.1: Via4 to Via4 spacing must be >= 0.07 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::minSpacing::VIA4.SP.1)
+
+rule    = VIA5.W.1
+caption = VIA5.W.1: Via5 shapes must be 0.07x0.07 rectangles
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::must::VIA5.W.1)
+
+rule    = VIA5.SP.1
+caption = VIA5.SP.1: Via5 to Via5 spacing must be >= 0.07 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::minSpacing::VIA5.SP.1)
+
+rule    = VIA6.W.1
+caption = VIA6.W.1: Via6 shapes must be 0.07x0.07 rectangles
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::must::VIA6.W.1)
+
+rule    = VIA6.SP.1
+caption = VIA6.SP.1: Via6 to Via6 spacing must be >= 0.07 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::minSpacing::VIA6.SP.1)
+
+rule    = VIA7.W.1
+caption = VIA7.W.1: Via7 shapes must be 0.07x0.07 rectangles
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::must::VIA7.W.1)
+
+rule    = VIA7.SP.1
+caption = VIA7.SP.1: Via7 to Via7 spacing must be >= 0.07 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::minSpacing::VIA7.SP.1)
+
+rule    = VIA8.W.1
+caption = VIA8.W.1: Via8 shapes must be 0.07x0.07 rectangles
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::must::VIA8.W.1)
+
+rule    = VIA8.SP.1
+caption = VIA8.SP.1: Via8 to Via8 spacing must be >= 0.07 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::minSpacing::VIA8.SP.1)
+
+rule    = VIA9.W.1
+caption = VIA9.W.1: Via9 shapes must be 0.18x0.18 rectangles
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::must::VIA9.W.1)
+
+rule    = VIA9.SP.1
+caption = VIA9.SP.1: Via9 to Via9 spacing must be >= 0.18 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::minSpacing::VIA9.SP.1)
+
+rule    = VIA10.W.1
+caption = VIA10.W.1: Via10 shapes must be 0.18x0.18 rectangles
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::must::VIA10.W.1)
+
+rule    = VIA10.SP.1
+caption = VIA10.SP.1: Via10 to Via10 spacing must be >= 0.18 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::minSpacing::VIA10.SP.1)
+
+rule    = VIA1.E.1
+caption = VIA1.E.1: Metal1 to Via1 enclosure must be >= 0.005 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::minEnclosure::VIA1.E.1)
+
+rule    = VIA1.E.2
+caption = VIA1.E.2: Metal1 to Via1 enclosure on opposite sides must be >= 0.03 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::minEnclosure::VIA1.E.2)
+
+rule    = VIA2.E.1
+caption = VIA2.E.1: Metal2 to Via2 enclosure must be >= 0.005 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::minEnclosure::VIA2.E.1)
+
+rule    = VIA2.E.2
+caption = VIA2.E.2: Metal2 to Via2 enclosure on opposite sides must be >= 0.03 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::minEnclosure::VIA2.E.2)
+
+rule    = VIA3.E.1
+caption = VIA3.E.1: Metal3 to Via3 enclosure must be >= 0.005 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::minEnclosure::VIA3.E.1)
+
+rule    = VIA3.E.2
+caption = VIA3.E.2: Metal3 to Via3 enclosure on opposite sides must be >= 0.03 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::minEnclosure::VIA3.E.2)
+
+rule    = VIA4.E.1
+caption = VIA4.E.1: Metal4 to Via4 enclosure must be >= 0.005 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::minEnclosure::VIA4.E.1)
+
+rule    = VIA4.E.2
+caption = VIA4.E.2: Metal4 to Via4 enclosure on opposite sides must be >= 0.03 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::minEnclosure::VIA4.E.2)
+
+rule    = VIA5.E.1
+caption = VIA5.E.1: Metal5 to Via5 enclosure must be >= 0.005 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::minEnclosure::VIA5.E.1)
+
+rule    = VIA5.E.2
+caption = VIA5.E.2: Metal5 to Via5 enclosure on opposite sides must be >= 0.03 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::minEnclosure::VIA5.E.2)
+
+rule    = VIA6.E.1
+caption = VIA6.E.1: Metal6 to Via6 enclosure must be >= 0.005 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::minEnclosure::VIA6.E.1)
+
+rule    = VIA6.E.2
+caption = VIA6.E.2: Metal6 to Via6 enclosure on opposite sides must be >= 0.03 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::minEnclosure::VIA6.E.2)
+
+rule    = VIA7.E.1
+caption = VIA7.E.1: Metal7 to Via7 enclosure must be >= 0.005 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::minEnclosure::VIA7.E.1)
+
+rule    = VIA7.E.2
+caption = VIA7.E.2: Metal7 to Via7 enclosure on opposite sides must be >= 0.03 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::minEnclosure::VIA7.E.2)
+
+rule    = VIA8.E.1
+caption = VIA8.E.1: Metal8 to Via8 enclosure must be >= 0.005 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::minEnclosure::VIA8.E.1)
+
+rule    = VIA8.E.2
+caption = VIA8.E.2: Metal8 to Via8 enclosure on opposite sides must be >= 0.03 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::minEnclosure::VIA8.E.2)
+
+rule    = VIA9.E.1
+caption = VIA9.E.1: Metal9 to Via9 enclosure must be >= 0.015 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::minEnclosure::VIA9.E.1)
+
+rule    = VIA9.E.2
+caption = VIA9.E.2: Metal9 to Via9 enclosure on opposite sides must be >= 0.04 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::minEnclosure::VIA9.E.2)
+
+rule    = VIA10.E.1
+caption = VIA10.E.1: Metal10 to Via10 enclosure must be >= 0.015 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::minEnclosure::VIA10.E.1)
+
+rule    = VIA10.E.2
+caption = VIA10.E.2: Metal10 to Via10 enclosure on opposite sides must be >= 0.04 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::minEnclosure::VIA10.E.2)
+
+rule    = VIA1.E.3
+caption = VIA1.E.3: At least 2 Via1 must be used to join Metal1 and Metal2 when they are within 3.0um of a metal plate (Metal1/Metal2) when the metal plate size is has width > 1.5 and length > 1.5
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::must::VIA1.E.3)
+
+rule    = VIA2.E.3
+caption = VIA2.E.3: At least 2 Via2 must be used to join Metal2 and Metal3 when they are within 3.0um of a metal plate (Metal2/Metal3) when the metal plate size is has width > 1.5 and length > 1.5
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::must::VIA2.E.3)
+
+rule    = VIA3.E.3
+caption = VIA3.E.3: At least 2 Via3 must be used to join Metal3 and Metal4 when they are within 3.0um of a metal plate (Metal3/Metal4) when the metal plate size is has width > 1.5 and length > 1.5
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::must::VIA3.E.3)
+
+rule    = VIA4.E.3
+caption = VIA4.E.3: At least 2 Via4 must be used to join Metal4 and Metal5 when they are within 3.0um of a metal plate (Metal4/Metal5) when the metal plate size is has width > 1.5 and length > 1.5
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::must::VIA4.E.3)
+
+rule    = VIA5.E.3
+caption = VIA5.E.3: At least 2 Via5 must be used to join Metal5 and Metal6 when they are within 3.0um of a metal plate (Metal5/Metal6) when the metal plate size is has width > 1.5 and length > 1.5
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::must::VIA5.E.3)
+
+rule    = VIA6.E.3
+caption = VIA6.E.3: At least 2 Via6 must be used to join Metal6 and Metal7 when they are within 3.0um of a metal plate (Metal6/Metal7) when the metal plate size is has width > 1.5 and length > 1.5
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::must::VIA6.E.3)
+
+rule    = VIA7.E.3
+caption = VIA7.E.3: At least 2 Via7 must be used to join Metal7 and Metal8 when they are within 3.0um of a metal plate (Metal7/Metal8) when the metal plate size is has width > 1.5 and length > 1.5
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::must::VIA7.E.3)
+
+rule    = VIA8.E.3
+caption = VIA8.E.3: At least 2 Via8 must be used to join Metal8 and Metal9 when they are within 3.0um of a metal plate (Metal8/Metal9) when the metal plate size is has width > 1.5 and length > 1.5
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::must::VIA8.E.3)
+
+rule    = VIA1.X.1
+caption = VIA1.X.1: Metal1 must connect to Metal2 with >= 2 Via1 spaced < 0.30 um or >= 4 Via1 spaced < 0.60 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::connect::VIA1.X.1)
+
+rule    = VIA2.X.1
+caption = VIA2.X.1: Metal2 must connect to Metal3 with >= 2 Via2 spaced < 0.30 um or >= 4 Via2 spaced < 0.60 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::connect::VIA2.X.1)
+
+rule    = VIA3.X.1
+caption = VIA3.X.1: Metal3 must connect to Metal4 with >= 2 Via3 spaced < 0.30 um or >= 4 Via3 spaced < 0.60 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::connect::VIA3.X.1)
+
+rule    = VIA4.X.1
+caption = VIA4.X.1: Metal4 must connect to Metal5 with >= 2 Via4 spaced < 0.30 um or >= 4 Via4 spaced < 0.60 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::connect::VIA4.X.1)
+
+rule    = VIA5.X.1
+caption = VIA5.X.1: Metal5 must connect to Metal6 with >= 2 Via5 spaced < 0.30 um or >= 4 Via5 spaced < 0.60 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::connect::VIA5.X.1)
+
+rule    = VIA6.X.1
+caption = VIA6.X.1: Metal6 must connect to Metal7 with >= 2 Via6 spaced < 0.30 um or >= 4 Via6 spaced < 0.60 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::connect::VIA6.X.1)
+
+rule    = VIA7.X.1
+caption = VIA7.X.1: Metal7 must connect to Metal8 with >= 2 Via7 spaced < 0.30 um or >= 4 Via7 spaced < 0.60 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::connect::VIA7.X.1)
+
+rule    = VIA8.X.1
+caption = VIA8.X.1: Metal8 must connect to Metal9 with >= 2 Via8 spaced < 0.30 um or >= 4 Via8 spaced < 0.60 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::connect::VIA8.X.1)
+
+rule    = VIA1.X.2
+caption = VIA1.X.2: Metal1 must connect to Metal2 with >= 4 Via1 spaced < 0.30 um or >= 9 Via1 spaced < 0.60 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::connect::VIA1.X.2)
+
+rule    = VIA2.X.2
+caption = VIA2.X.2: Metal2 must connect to Metal3 with >= 4 Via2 spaced < 0.30 um or >= 9 Via2 spaced < 0.60 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::connect::VIA2.X.2)
+
+rule    = VIA3.X.2
+caption = VIA3.X.2: Metal3 must connect to Metal4 with >= 4 Via3 spaced < 0.30 um or >= 9 Via3 spaced < 0.60 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::connect::VIA3.X.2)
+
+rule    = VIA4.X.2
+caption = VIA4.X.2: Metal4 must connect to Metal5 with >= 4 Via4 spaced < 0.30 um or >= 9 Via4 spaced < 0.60 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::connect::VIA4.X.2)
+
+rule    = VIA5.X.2
+caption = VIA5.X.2: Metal5 must connect to Metal6 with >= 4 Via5 spaced < 0.30 um or >= 9 Via5 spaced < 0.60 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::connect::VIA5.X.2)
+
+rule    = VIA6.X.2
+caption = VIA6.X.2: Metal6 must connect to Metal7 with >= 4 Via6 spaced < 0.30 um or >= 9 Via6 spaced < 0.60 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::connect::VIA6.X.2)
+
+rule    = VIA7.X.2
+caption = VIA7.X.2: Metal7 must connect to Metal8 with >= 4 Via7 spaced < 0.30 um or >= 9 Via7 spaced < 0.60 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::connect::VIA7.X.2)
+
+rule    = VIA8.X.2
+caption = VIA8.X.2: Metal8 must connect to Metal9 with >= 4 Via8 spaced < 0.30 um or >= 9 Via8 spaced < 0.60 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::connect::VIA8.X.2)
+
+rule    = VIAk.X.3_VIAk.X.4
+caption = VIAk.X.3_VIAk.X.4: Metal1 through Metal6 stack must have two or more stacked Vias at all levels
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::must::VIAk.X.3_VIAk.X.4)
+
+rule    = VIAk.X.3_VIAk.X.4_2
+caption = VIAk.X.3_VIAk.X.4: Metal2 through Metal7 stack must have two or more stacked Vias at all levels
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::must::VIAk.X.3_VIAk.X.4_2)
+
+rule    = VIAk.X.3_VIAk.X.4_3
+caption = VIAk.X.3_VIAk.X.4: Metal3 through Metal8 stack must have two or more stacked Vias at all levels
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::must::VIAk.X.3_VIAk.X.4_3)
+
+rule    = VIAk.X.3_VIAk.X.4_4
+caption = VIAk.X.3_VIAk.X.4: Metal4 through Metal9 stack must have two or more stacked Vias at all levels
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (VIA::must::VIAk.X.3_VIAk.X.4_4)
+
+rule    = LATCHUP.1
+caption = LATCHUP.1: The maximum distance from any point in a P+ source/drain Active Area to the nearest Nwell pick-up in the same Nwell >= 20.0 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::LATCHUP.1)
+
+rule    = LATCHUP.2
+caption = LATCHUP.2: The maximum distance from any point in a N+ source/drain Active Area to the nearest Psub pick-up in the same Psub >= 20.0 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::LATCHUP.2)
+
+rule    = LATCHUP.3
+caption = LATCHUP.3: Minimum I/O or ESD NMOS to PMOS spacing >= 10.0 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::LATCHUP.3)
+
+rule    = LATCHUP.4
+caption = LATCHUP.4: Minimum I/O or ESD NMOS to PMOS spacing when not blocked by a double guardring >= 30.0 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::LATCHUP.4)
+
+rule    = ESD.1
+caption = ESD.1: ESD gate width must be >= 10.0 um and <= 30.0 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (ESD::rangeWidth::ESD.1)
+
+rule    = ESD.4
+caption = ESD.4: N+ source should connect to Pad or Bulk
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (ESD::connect::ESD.4)
+
+rule    = ESD.4_2
+caption = ESD.4: P+ source should connect to Pad or Nwell
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (ESD::connect::ESD.4_2)
+
+rule    = ESD.5
+caption = ESD.5: NMOS I/O and ESD devices must be inside P+ rings
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (ESD::inside::ESD.5)
+
+rule    = ESD.6
+caption = ESD.6: PMOS I/O and ESD devices must be inside N+ rings
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (ESD::inside::ESD.6)
+
+rule    = ESD.7
+caption = ESD.7: P+ taps can NOT butt NMOS I/O and ESD devices
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (ESD::misc::ESD.7)
+
+rule    = ESD.7_2
+caption = ESD.7: N+ taps can NOT butt PMOS I/O and ESD devices
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (ESD::misc::ESD.7_2)
+
+rule    = ESD.8
+caption = ESD.8: N+ drains must be non-salicided (except Contact area)
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (ESD::must::ESD.8)
+
+rule    = ESD.8_2
+caption = ESD.8: P+ drains must be non-salicided (except Contact area)
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (ESD::must::ESD.8_2)
+
+rule    = ESD.11
+caption = ESD.11: Minimum SiProt to Poly gate overlap in NMOS and PMOS drains >= 0.05 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (ESD::minOverlap::ESD.11)
+
+rule    = ESD.12
+caption = ESD.12: Minimum enclosure of SiProt edge to Poly gate edge in NMOS and PMOS drains >= 0.9 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (ESD::minEnclosure::ESD.12)
+
+rule    = ESD.13
+caption = ESD.13: Minimum SiProt to Oxide overlap in NMOS and PMOS I/O drains >= 0.9 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (ESD::minOverlap::ESD.13)
+
+rule    = ESD.14
+caption = ESD.14: Exact gate length of NMOS and PMOS in I/O buffers and in Vdd to Vss ESD protection == 0.2 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (ESD::equalLength::ESD.14)
+
+rule    = ESD.15
+caption = ESD.15: Minimu Poly gate to Contact spacing in NMOS and PMOS in I/O buffers and in Vdd to Vss ESD protection >= 0.12 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (ESD::minSpacing::ESD.15)
+
+rule    = BONDPAD.E.1
+caption = BONDPAD.E.1: Metal1 to Bondpad enclosure must be >= 2.0 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Enclosure::minEnclosure::BONDPAD.E.1)
+
+rule    = BONDPAD.SP.2
+caption = BONDPAD.SP.2: Bondpad Metal1 to Metal1 spacing must be >= 3.0 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::BONDPAD.SP.2)
+
+rule    = BONDPAD.E.1_2
+caption = BONDPAD.E.1: Metal2 to Bondpad enclosure must be >= 2.0 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Enclosure::minEnclosure::BONDPAD.E.1_2)
+
+rule    = BONDPAD.SP.2_2
+caption = BONDPAD.SP.2: Bondpad Metal2 to Metal2 spacing must be >= 3.0 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::BONDPAD.SP.2_2)
+
+rule    = BONDPAD.E.1_3
+caption = BONDPAD.E.1: Metal3 to Bondpad enclosure must be >= 2.0 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Enclosure::minEnclosure::BONDPAD.E.1_3)
+
+rule    = BONDPAD.SP.2_3
+caption = BONDPAD.SP.2: Bondpad Metal3 to Metal3 spacing must be >= 3.0 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::BONDPAD.SP.2_3)
+
+rule    = BONDPAD.E.1_4
+caption = BONDPAD.E.1: Metal4 to Bondpad enclosure must be >= 2.0 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Enclosure::minEnclosure::BONDPAD.E.1_4)
+
+rule    = BONDPAD.SP.2_4
+caption = BONDPAD.SP.2: Bondpad Metal4 to Metal4 spacing must be >= 3.0 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::BONDPAD.SP.2_4)
+
+rule    = BONDPAD.E.1_5
+caption = BONDPAD.E.1: Metal5 to Bondpad enclosure must be >= 2.0 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Enclosure::minEnclosure::BONDPAD.E.1_5)
+
+rule    = BONDPAD.SP.2_5
+caption = BONDPAD.SP.2: Bondpad Metal5 to Metal5 spacing must be >= 3.0 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::BONDPAD.SP.2_5)
+
+rule    = BONDPAD.E.1_6
+caption = BONDPAD.E.1: Metal6 to Bondpad enclosure must be >= 2.0 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Enclosure::minEnclosure::BONDPAD.E.1_6)
+
+rule    = BONDPAD.SP.2_6
+caption = BONDPAD.SP.2: Bondpad Metal6 to Metal6 spacing must be >= 3.0 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::BONDPAD.SP.2_6)
+
+rule    = BONDPAD.E.1_7
+caption = BONDPAD.E.1: Metal7 to Bondpad enclosure must be >= 2.0 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Enclosure::minEnclosure::BONDPAD.E.1_7)
+
+rule    = BONDPAD.SP.2_7
+caption = BONDPAD.SP.2: Bondpad Metal7 to Metal7 spacing must be >= 3.0 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::BONDPAD.SP.2_7)
+
+rule    = BONDPAD.E.1_8
+caption = BONDPAD.E.1: Metal8 to Bondpad enclosure must be >= 2.0 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Enclosure::minEnclosure::BONDPAD.E.1_8)
+
+rule    = BONDPAD.SP.2_8
+caption = BONDPAD.SP.2: Bondpad Metal8 to Metal8 spacing must be >= 3.0 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::BONDPAD.SP.2_8)
+
+rule    = BONDPAD.E.1_9
+caption = BONDPAD.E.1: Metal9 to Bondpad enclosure must be >= 2.0 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Enclosure::minEnclosure::BONDPAD.E.1_9)
+
+rule    = BONDPAD.SP.2_9
+caption = BONDPAD.SP.2: Bondpad Metal9 to Metal9 spacing must be >= 3.0 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::BONDPAD.SP.2_9)
+
+rule    = BONDPAD.E.1_10
+caption = BONDPAD.E.1: Metal10 to Bondpad enclosure must be >= 2.0 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Enclosure::minEnclosure::BONDPAD.E.1_10)
+
+rule    = BONDPAD.SP.2_10
+caption = BONDPAD.SP.2: Bondpad Metal10 to Metal10 spacing must be >= 3.0 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::BONDPAD.SP.2_10)
+
+rule    = BONDPAD.E.1_11
+caption = BONDPAD.E.1: Metal11 to Bondpad enclosure must be >= 2.0 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Enclosure::minEnclosure::BONDPAD.E.1_11)
+
+rule    = BONDPAD.SP.2_11
+caption = BONDPAD.SP.2: Bondpad Metal11 to Metal11 spacing must be >= 3.0 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::BONDPAD.SP.2_11)
+
+rule    = BONDPAD.B.1A
+caption = BONDPAD.B.1A: Bondpad Metal1 must have bevelled corners
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::must::BONDPAD.B.1A)
+
+rule    = BONDPAD.B.1A_2
+caption = BONDPAD.B.1A: Bondpad Metal2 must have bevelled corners
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::must::BONDPAD.B.1A_2)
+
+rule    = BONDPAD.B.1A_3
+caption = BONDPAD.B.1A: Bondpad Metal3 must have bevelled corners
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::must::BONDPAD.B.1A_3)
+
+rule    = BONDPAD.B.1A_4
+caption = BONDPAD.B.1A: Bondpad Metal4 must have bevelled corners
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::must::BONDPAD.B.1A_4)
+
+rule    = BONDPAD.B.1A_5
+caption = BONDPAD.B.1A: Bondpad Metal5 must have bevelled corners
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::must::BONDPAD.B.1A_5)
+
+rule    = BONDPAD.B.1A_6
+caption = BONDPAD.B.1A: Bondpad Metal6 must have bevelled corners
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::must::BONDPAD.B.1A_6)
+
+rule    = BONDPAD.B.1A_7
+caption = BONDPAD.B.1A: Bondpad Metal7 must have bevelled corners
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::must::BONDPAD.B.1A_7)
+
+rule    = BONDPAD.B.1A_8
+caption = BONDPAD.B.1A: Bondpad Metal8 must have bevelled corners
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::must::BONDPAD.B.1A_8)
+
+rule    = BONDPAD.B.1A_9
+caption = BONDPAD.B.1A: Bondpad Metal9 must have bevelled corners
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::must::BONDPAD.B.1A_9)
+
+rule    = BONDPAD.B.1A_10
+caption = BONDPAD.B.1A: Bondpad Metal10 must have bevelled corners
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::must::BONDPAD.B.1A_10)
+
+rule    = BONDPAD.B.1A_11
+caption = BONDPAD.B.1A: Bondpad Metal11 must have bevelled corners
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::must::BONDPAD.B.1A_11)
+
+rule    = BONDPAD.W.1
+caption = BONDPAD.W.1: Bondpad width must be >= 45.0 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::minWidth::BONDPAD.W.1)
+
+rule    = BONDPAD.SP.1
+caption = BONDPAD.SP.1: Bondpad to Bondpad spacing must be >= 8.0 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::BONDPAD.SP.1)
+
+rule    = BONDPAD.L.1
+caption = BONDPAD.L.1: Bondpad length must be >= 68.0 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Length::minLength::BONDPAD.L.1)
+
+rule    = BONDPAD.B.1B
+caption = BONDPAD.B.1B: Bondpad Metal1 beveled segments must be >= 1.8 um and <= 3.2 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::must::BONDPAD.B.1B)
+
+rule    = BONDPAD.B.1B_2
+caption = BONDPAD.B.1B: Bondpad Metal2 beveled segments must be >= 1.8 um and <= 3.2 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::must::BONDPAD.B.1B_2)
+
+rule    = BONDPAD.B.1B_3
+caption = BONDPAD.B.1B: Bondpad Metal3 beveled segments must be >= 1.8 um and <= 3.2 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::must::BONDPAD.B.1B_3)
+
+rule    = BONDPAD.B.1B_4
+caption = BONDPAD.B.1B: Bondpad Metal4 beveled segments must be >= 1.8 um and <= 3.2 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::must::BONDPAD.B.1B_4)
+
+rule    = BONDPAD.B.1B_5
+caption = BONDPAD.B.1B: Bondpad Metal5 beveled segments must be >= 1.8 um and <= 3.2 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::must::BONDPAD.B.1B_5)
+
+rule    = BONDPAD.B.1B_6
+caption = BONDPAD.B.1B: Bondpad Metal6 beveled segments must be >= 1.8 um and <= 3.2 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::must::BONDPAD.B.1B_6)
+
+rule    = BONDPAD.B.1B_7
+caption = BONDPAD.B.1B: Bondpad Metal7 beveled segments must be >= 1.8 um and <= 3.2 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::must::BONDPAD.B.1B_7)
+
+rule    = BONDPAD.B.1B_8
+caption = BONDPAD.B.1B: Bondpad Metal8 beveled segments must be >= 1.8 um and <= 3.2 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::must::BONDPAD.B.1B_8)
+
+rule    = BONDPAD.B.1B_9
+caption = BONDPAD.B.1B: Bondpad Metal9 beveled segments must be >= 1.8 um and <= 3.2 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::must::BONDPAD.B.1B_9)
+
+rule    = BONDPAD.B.1B_10
+caption = BONDPAD.B.1B: Bondpad Metal10 beveled segments must be >= 1.8 um and <= 3.2 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::must::BONDPAD.B.1B_10)
+
+rule    = BONDPAD.B.1B_11
+caption = BONDPAD.B.1B: Bondpad Metal11 beveled segments must be >= 1.8 um and <= 3.2 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Integrity::must::BONDPAD.B.1B_11)
+
+rule    = BONDPAD.SP.3
+caption = BONDPAD.SP.3: Bondpad Via1 to Bondpad Via1 spacing must be >= 0.22 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::BONDPAD.SP.3)
+
+rule    = BONDPAD.SP.3_2
+caption = BONDPAD.SP.3: Bondpad Via2 to Bondpad Via2 spacing must be >= 0.22 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::BONDPAD.SP.3_2)
+
+rule    = BONDPAD.SP.3_3
+caption = BONDPAD.SP.3: Bondpad Via3 to Bondpad Via3 spacing must be >= 0.22 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::BONDPAD.SP.3_3)
+
+rule    = BONDPAD.SP.3_4
+caption = BONDPAD.SP.3: Bondpad Via4 to Bondpad Via4 spacing must be >= 0.22 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::BONDPAD.SP.3_4)
+
+rule    = BONDPAD.SP.3_5
+caption = BONDPAD.SP.3: Bondpad Via5 to Bondpad Via5 spacing must be >= 0.22 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::BONDPAD.SP.3_5)
+
+rule    = BONDPAD.SP.3_6
+caption = BONDPAD.SP.3: Bondpad Via6 to Bondpad Via6 spacing must be >= 0.22 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::BONDPAD.SP.3_6)
+
+rule    = BONDPAD.SP.4
+caption = BONDPAD.SP.4: Bondpad Via7 to Bondpad Via7 spacing must be >= 0.22 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::BONDPAD.SP.4)
+
+rule    = BONDPAD.SP.4_2
+caption = BONDPAD.SP.4: Bondpad Via8 to Bondpad Via8 spacing must be >= 0.22 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::BONDPAD.SP.4_2)
+
+rule    = BONDPAD.SP.4_3
+caption = BONDPAD.SP.4: Bondpad Via9 to Bondpad Via9 spacing must be >= 0.54 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::BONDPAD.SP.4_3)
+
+rule    = BONDPAD.SP.4_4
+caption = BONDPAD.SP.4: Bondpad Via10 to Bondpad Via10 spacing must be >= 0.54 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::BONDPAD.SP.4_4)
+
+rule    = BONDPAD.E.2
+caption = BONDPAD.E.2: Bondpad Metal1 to Via1 enclosure must be >= 0.05 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Enclosure::minEnclosure::BONDPAD.E.2)
+
+rule    = BONDPAD.E.2_2
+caption = BONDPAD.E.2: Bondpad Metal2 to Via2 enclosure must be >= 0.05 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Enclosure::minEnclosure::BONDPAD.E.2_2)
+
+rule    = BONDPAD.E.2_3
+caption = BONDPAD.E.2: Bondpad Metal3 to Via3 enclosure must be >= 0.05 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Enclosure::minEnclosure::BONDPAD.E.2_3)
+
+rule    = BONDPAD.E.2_4
+caption = BONDPAD.E.2: Bondpad Metal4 to Via4 enclosure must be >= 0.05 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Enclosure::minEnclosure::BONDPAD.E.2_4)
+
+rule    = BONDPAD.E.2_5
+caption = BONDPAD.E.2: Bondpad Metal5 to Via5 enclosure must be >= 0.05 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Enclosure::minEnclosure::BONDPAD.E.2_5)
+
+rule    = BONDPAD.E.2_6
+caption = BONDPAD.E.2: Bondpad Metal6 to Via6 enclosure must be >= 0.05 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Enclosure::minEnclosure::BONDPAD.E.2_6)
+
+rule    = BONDPAD.E.3
+caption = BONDPAD.E.3: Bondpad Metal7 to Via7 enclosure must be >= 0.05 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Enclosure::minEnclosure::BONDPAD.E.3)
+
+rule    = BONDPAD.E.3_2
+caption = BONDPAD.E.3: Bondpad Metal8 to Via8 enclosure must be >= 0.05 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Enclosure::minEnclosure::BONDPAD.E.3_2)
+
+rule    = BONDPAD.E.3_3
+caption = BONDPAD.E.3: Bondpad Metal9 to Via9 enclosure must be >= 0.09 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Enclosure::minEnclosure::BONDPAD.E.3_3)
+
+rule    = BONDPAD.E.3_4
+caption = BONDPAD.E.3: Bondpad Metal9 to Via10 enclosure must be >= 0.09 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Enclosure::minEnclosure::BONDPAD.E.3_4)
+
+rule    = BONDPAD.E.2_7
+caption = BONDPAD.E.2: Bondpad Metal2 to Via1 enclosure must be >= 0.05 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Enclosure::minEnclosure::BONDPAD.E.2_7)
+
+rule    = BONDPAD.E.2_8
+caption = BONDPAD.E.2: Bondpad Metal3 to Via2 enclosure must be >= 0.05 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Enclosure::minEnclosure::BONDPAD.E.2_8)
+
+rule    = BONDPAD.E.2_9
+caption = BONDPAD.E.2: Bondpad Metal4 to Via3 enclosure must be >= 0.05 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Enclosure::minEnclosure::BONDPAD.E.2_9)
+
+rule    = BONDPAD.E.2_10
+caption = BONDPAD.E.2: Bondpad Metal5 to Via4 enclosure must be >= 0.05 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Enclosure::minEnclosure::BONDPAD.E.2_10)
+
+rule    = BONDPAD.E.2_11
+caption = BONDPAD.E.2: Bondpad Metal6 to Via5 enclosure must be >= 0.05 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Enclosure::minEnclosure::BONDPAD.E.2_11)
+
+rule    = BONDPAD.E.2_12
+caption = BONDPAD.E.2: Bondpad Metal7 to Via6 enclosure must be >= 0.05 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Enclosure::minEnclosure::BONDPAD.E.2_12)
+
+rule    = BONDPAD.E.3_5
+caption = BONDPAD.E.3: Bondpad Metal8 to Via7 enclosure must be >= 0.05 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Enclosure::minEnclosure::BONDPAD.E.3_5)
+
+rule    = BONDPAD.E.3_6
+caption = BONDPAD.E.3: Bondpad Metal9 to Via8 enclosure must be >= 0.05 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Enclosure::minEnclosure::BONDPAD.E.3_6)
+
+rule    = BONDPAD.E.3_7
+caption = BONDPAD.E.3: Bondpad Metal10 to Via9 enclosure must be >= 0.09 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Enclosure::minEnclosure::BONDPAD.E.3_7)
+
+rule    = BONDPAD.E.3_8
+caption = BONDPAD.E.3: Bondpad Metal11 to Via10 enclosure must be >= 0.09 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Enclosure::minEnclosure::BONDPAD.E.3_8)
+
+rule    = BONDPAD.SP.5
+caption = BONDPAD.SP.5: Bondpad Metal1 slot to Bondpad Metal1 slot spacing must be == 1.50
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::equalSpacing::BONDPAD.SP.5)
+
+rule    = BONDPAD.SP.5_2
+caption = BONDPAD.SP.5: Bondpad Metal2 slot to Bondpad Metal2 slot spacing must be == 1.50
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::equalSpacing::BONDPAD.SP.5_2)
+
+rule    = BONDPAD.SP.5_3
+caption = BONDPAD.SP.5: Bondpad Metal3 slot to Bondpad Metal3 slot spacing must be == 1.50
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::equalSpacing::BONDPAD.SP.5_3)
+
+rule    = BONDPAD.SP.5_4
+caption = BONDPAD.SP.5: Bondpad Metal4 slot to Bondpad Metal4 slot spacing must be == 1.50
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::equalSpacing::BONDPAD.SP.5_4)
+
+rule    = BONDPAD.SP.5_5
+caption = BONDPAD.SP.5: Bondpad Metal5 slot to Bondpad Metal5 slot spacing must be == 1.50
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::equalSpacing::BONDPAD.SP.5_5)
+
+rule    = BONDPAD.SP.5_6
+caption = BONDPAD.SP.5: Bondpad Metal6 slot to Bondpad Metal6 slot spacing must be == 1.50
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::equalSpacing::BONDPAD.SP.5_6)
+
+rule    = BONDPAD.SP.5_7
+caption = BONDPAD.SP.5: Bondpad Metal7 slot to Bondpad Metal7 slot spacing must be == 1.50
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::equalSpacing::BONDPAD.SP.5_7)
+
+rule    = BONDPAD.SP.5_8
+caption = BONDPAD.SP.5: Bondpad Metal8 slot to Bondpad Metal8 slot spacing must be == 1.50
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::equalSpacing::BONDPAD.SP.5_8)
+
+rule    = BONDPAD.SP.5_9
+caption = BONDPAD.SP.5: Bondpad Metal9 slot to Bondpad Metal9 slot spacing must be == 1.50
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::equalSpacing::BONDPAD.SP.5_9)
+
+rule    = BONDPAD.SP.5_10
+caption = BONDPAD.SP.5: Bondpad Metal10 slot to Bondpad Metal10 slot spacing must be == 1.50
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::equalSpacing::BONDPAD.SP.5_10)
+
+rule    = BONDPAD.W.4
+caption = BONDPAD.W.4: Bondpad Metal1 slot width must be == 1.00
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::equalWidth::BONDPAD.W.4)
+
+rule    = BONDPAD.W.4_2
+caption = BONDPAD.W.4: Bondpad Metal2 slot width must be == 1.00
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::equalWidth::BONDPAD.W.4_2)
+
+rule    = BONDPAD.W.4_3
+caption = BONDPAD.W.4: Bondpad Metal3 slot width must be == 1.00
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::equalWidth::BONDPAD.W.4_3)
+
+rule    = BONDPAD.W.4_4
+caption = BONDPAD.W.4: Bondpad Metal4 slot width must be == 1.00
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::equalWidth::BONDPAD.W.4_4)
+
+rule    = BONDPAD.W.4_5
+caption = BONDPAD.W.4: Bondpad Metal5 slot width must be == 1.00
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::equalWidth::BONDPAD.W.4_5)
+
+rule    = BONDPAD.W.4_6
+caption = BONDPAD.W.4: Bondpad Metal6 slot width must be == 1.00
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::equalWidth::BONDPAD.W.4_6)
+
+rule    = BONDPAD.W.4_7
+caption = BONDPAD.W.4: Bondpad Metal7 slot width must be == 1.00
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::equalWidth::BONDPAD.W.4_7)
+
+rule    = BONDPAD.W.4_8
+caption = BONDPAD.W.4: Bondpad Metal8 slot width must be == 1.00
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::equalWidth::BONDPAD.W.4_8)
+
+rule    = BONDPAD.W.4_9
+caption = BONDPAD.W.4: Bondpad Metal9 slot width must be == 1.00
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::equalWidth::BONDPAD.W.4_9)
+
+rule    = BONDPAD.W.4_10
+caption = BONDPAD.W.4: Bondpad Metal10 slot width must be == 1.00
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::equalWidth::BONDPAD.W.4_10)
+
+rule    = BONDPAD.W.5
+caption = BONDPAD.W.5: Bondpad Metal1 outside Metal1 ring width must be == 5.00
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::equalWidth::BONDPAD.W.5)
+
+rule    = BONDPAD.W.5_2
+caption = BONDPAD.W.5: Bondpad Metal2 outside Metal2 ring width must be == 5.00
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::equalWidth::BONDPAD.W.5_2)
+
+rule    = BONDPAD.W.5_3
+caption = BONDPAD.W.5: Bondpad Metal3 outside Metal3 ring width must be == 5.00
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::equalWidth::BONDPAD.W.5_3)
+
+rule    = BONDPAD.W.5_4
+caption = BONDPAD.W.5: Bondpad Metal4 outside Metal4 ring width must be == 5.00
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::equalWidth::BONDPAD.W.5_4)
+
+rule    = BONDPAD.W.5_5
+caption = BONDPAD.W.5: Bondpad Metal5 outside Metal5 ring width must be == 5.00
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::equalWidth::BONDPAD.W.5_5)
+
+rule    = BONDPAD.W.5_6
+caption = BONDPAD.W.5: Bondpad Metal6 outside Metal6 ring width must be == 5.00
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::equalWidth::BONDPAD.W.5_6)
+
+rule    = BONDPAD.W.5_7
+caption = BONDPAD.W.5: Bondpad Metal7 outside Metal7 ring width must be == 5.00
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::equalWidth::BONDPAD.W.5_7)
+
+rule    = BONDPAD.W.5_8
+caption = BONDPAD.W.5: Bondpad Metal8 outside Metal8 ring width must be == 5.00
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::equalWidth::BONDPAD.W.5_8)
+
+rule    = BONDPAD.W.5_9
+caption = BONDPAD.W.5: Bondpad Metal9 outside Metal9 ring width must be == 5.00
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::equalWidth::BONDPAD.W.5_9)
+
+rule    = BONDPAD.W.5_10
+caption = BONDPAD.W.5: Bondpad Metal10 outside Metal10 ring width must be == 5.00
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::equalWidth::BONDPAD.W.5_10)
+
+rule    = BONDPAD.SP.6
+caption = BONDPAD.SP.6: Bondpad Metal1 to Bondpad Metal1 spacing across first slot must be >= 1.00 um and <= 3.50 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::rangeSpacing::BONDPAD.SP.6)
+
+rule    = BONDPAD.SP.6_2
+caption = BONDPAD.SP.6: Bondpad Metal2 to Bondpad Metal2 spacing across first slot must be >= 1.00 um and <= 3.50 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::rangeSpacing::BONDPAD.SP.6_2)
+
+rule    = BONDPAD.SP.6_3
+caption = BONDPAD.SP.6: Bondpad Metal3 to Bondpad Metal3 spacing across first slot must be >= 1.00 um and <= 3.50 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::rangeSpacing::BONDPAD.SP.6_3)
+
+rule    = BONDPAD.SP.6_4
+caption = BONDPAD.SP.6: Bondpad Metal4 to Bondpad Metal4 spacing across first slot must be >= 1.00 um and <= 3.50 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::rangeSpacing::BONDPAD.SP.6_4)
+
+rule    = BONDPAD.SP.6_5
+caption = BONDPAD.SP.6: Bondpad Metal5 to Bondpad Metal5 spacing across first slot must be >= 1.00 um and <= 3.50 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::rangeSpacing::BONDPAD.SP.6_5)
+
+rule    = BONDPAD.SP.6_6
+caption = BONDPAD.SP.6: Bondpad Metal6 to Bondpad Metal6 spacing across first slot must be >= 1.00 um and <= 3.50 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::rangeSpacing::BONDPAD.SP.6_6)
+
+rule    = BONDPAD.SP.6_7
+caption = BONDPAD.SP.6: Bondpad Metal7 to Bondpad Metal7 spacing across first slot must be >= 1.00 um and <= 3.50 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::rangeSpacing::BONDPAD.SP.6_7)
+
+rule    = BONDPAD.SP.6_8
+caption = BONDPAD.SP.6: Bondpad Metal8 to Bondpad Metal8 spacing across first slot must be >= 1.00 um and <= 3.50 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::rangeSpacing::BONDPAD.SP.6_8)
+
+rule    = BONDPAD.SP.6_9
+caption = BONDPAD.SP.6: Bondpad Metal9 to Bondpad Metal9 spacing across first slot must be >= 1.00 um and <= 3.50 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::rangeSpacing::BONDPAD.SP.6_9)
+
+rule    = BONDPAD.SP.6_10
+caption = BONDPAD.SP.6: Bondpad Metal10 to Bondpad Metal10 spacing across first slot must be >= 1.00 um and <= 3.50 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::rangeSpacing::BONDPAD.SP.6_10)
+
+rule    = BONDPAD.SP.7
+caption = BONDPAD.SP.7: Bondpad Via1 array to Bondpad Via1 array spacing must be >= 1.1 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::BONDPAD.SP.7)
+
+rule    = BONDPAD.SP.7_2
+caption = BONDPAD.SP.7: Bondpad Via2 array to Bondpad Via2 array spacing must be >= 1.1 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::BONDPAD.SP.7_2)
+
+rule    = BONDPAD.SP.7_3
+caption = BONDPAD.SP.7: Bondpad Via3 array to Bondpad Via3 array spacing must be >= 1.1 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::BONDPAD.SP.7_3)
+
+rule    = BONDPAD.SP.7_4
+caption = BONDPAD.SP.7: Bondpad Via4 array to Bondpad Via4 array spacing must be >= 1.1 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::BONDPAD.SP.7_4)
+
+rule    = BONDPAD.SP.7_5
+caption = BONDPAD.SP.7: Bondpad Via5 array to Bondpad Via5 array spacing must be >= 1.1 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::BONDPAD.SP.7_5)
+
+rule    = BONDPAD.SP.7_6
+caption = BONDPAD.SP.7: Bondpad Via6 array to Bondpad Via6 array spacing must be >= 1.1 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::BONDPAD.SP.7_6)
+
+rule    = BONDPAD.SP.7_7
+caption = BONDPAD.SP.7: Bondpad Via7 array to Bondpad Via7 array spacing must be >= 1.1 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::BONDPAD.SP.7_7)
+
+rule    = BONDPAD.SP.7_8
+caption = BONDPAD.SP.7: Bondpad Via8 array to Bondpad Via8 array spacing must be >= 1.1 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::BONDPAD.SP.7_8)
+
+rule    = BONDPAD.SP.7_9
+caption = BONDPAD.SP.7: Bondpad Via9 array to Bondpad Via9 array spacing must be >= 1.1 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::BONDPAD.SP.7_9)
+
+rule    = BONDPAD.SP.7_10
+caption = BONDPAD.SP.7: Bondpad Via10 array to Bondpad Via10 array spacing must be >= 1.1 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Spacing::minSpacing::BONDPAD.SP.7_10)
+
+rule    = OXIDER.W.1.1
+caption = OXIDER.W.1.1: Minimum Active Resistor width >= 0.1 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::minWidth::OXIDER.W.1.1)
+
+rule    = POLYR.W.1.1
+caption = POLYR.W.1.1: Minimum Poly resistor width >= 0.1 um
+diff_default_switch_on     =
+diff_default_switch_off    =
+category_sub-category_rule = (Width::minWidth::POLYR.W.1.1)
+

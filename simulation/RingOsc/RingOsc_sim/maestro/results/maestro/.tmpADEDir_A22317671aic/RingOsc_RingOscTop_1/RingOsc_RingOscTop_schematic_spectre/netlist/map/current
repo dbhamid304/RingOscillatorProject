@@ -1,0 +1,20 @@
+( ( nil
+  version "2.1"
+  mapType "incremental"
+  blockName "RingOscTop"
+  repList "spectre cmos_sch cmos.sch schematic veriloga"
+  stopList "spectre"
+  hierDelim "."
+  netlistDir "/home/een1104_2627/A22317671aic/EEN1104_labs/GroupProject/simulation/RingOsc/RingOsc_sim/maestro/results/maestro/ExplorerRun.0/1/RingOsc_RingOscTop_1/netlist"
+ )
+( model
+( "RingOsc/RingOscTop/schematic" "RingOscTop" )
+( "RingOsc/1xBuffer/schematic" "RingOsc_1xBuffer_schematic" )
+( "RingOsc/RingOsc/schematic" "RingOsc" )
+( "RingOsc/inverter/schematic" "inverter" )
+ )
+( "RingOscTop" "ihnl/cds3/map" )
+( "RingOsc" "ihnl/cds1/map" )
+( "inverter" "ihnl/cds0/map" )
+( "RingOsc_1xBuffer_schematic" "ihnl/cds2/map" )
+ )

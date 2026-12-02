@@ -1,0 +1,1 @@
+(nil plottableAnalyses tran(ac noise dc) signals ((nil fullName "/net1" sigExpr "VT(\"/net1\")") (nil fullName "/net2" sigExpr "VT(\"/net2\")") (nil fullName "/net3" sigExpr "VT(\"/net3\")") (nil fullName "/net4" sigExpr "VT(\"/net4\")") (nil fullName "/net5" sigExpr "VT(\"/net5\")")) plottableExpressions nil)

@@ -1,0 +1,74 @@
+
+
+***********************************************************
+* CDL produced by pvsBuildNetlist on Nov 27 18:47:34 2026 *
+***********************************************************
+
+
+*pvsViewList = auCdl schematic
+*pvsStopList = ("auCdl")
+*pvsSimName  = auCdl
+
+
+
+*.EXPAND_ON_M_FACTOR
+*.MEGA
+
+*.GLOBAL
++  gnd!
++  vdd!
+
+
+
+
+.subckt inverter A GND OUT VDD
+*PVSCELL netlisted from RingOsc inverter schematic
+  MNM0 OUT A GND GND g45n1svt m=1 l=45n w=120n
+  MPM0 OUT A VDD VDD g45p1svt m=1 l=45n w=240n
+.ends inverter
+
+
+.subckt RingOsc GND S1 S10 S5 S9 VDD osc_out
+*PVSCELL netlisted from RingOsc RingOsc schematic
+  XI0 inverter $PINS A=osc_out GND=GND OUT=S1 VDD=VDD
+  XI1 inverter $PINS A=S1 GND=GND OUT=net3 VDD=VDD
+  XI10 inverter $PINS A=S10 GND=GND OUT=osc_out VDD=VDD
+  XI2 inverter $PINS A=net3 GND=GND OUT=net4 VDD=VDD
+  XI3 inverter $PINS A=net4 GND=GND OUT=net5 VDD=VDD
+  XI4 inverter $PINS A=net5 GND=GND OUT=S5 VDD=VDD
+  XI5 inverter $PINS A=S5 GND=GND OUT=net8 VDD=VDD
+  XI6 inverter $PINS A=net8 GND=GND OUT=net9 VDD=VDD
+  XI7 inverter $PINS A=net9 GND=GND OUT=net11 VDD=VDD
+  XI8 inverter $PINS A=net11 GND=GND OUT=S9 VDD=VDD
+  XI9 inverter $PINS A=S9 GND=GND OUT=S10 VDD=VDD
+.ends RingOsc
+
+
+.subckt 1xBuffer GND IN OUT VDD
+*PVSCELL netlisted from RingOsc 1xBuffer schematic
+  XI0 inverter $PINS A=IN GND=GND OUT=net2 VDD=VDD
+  XI1 inverter $PINS A=net2 GND=GND OUT=OUT VDD=VDD
+.ends 1xBuffer
+
+
+.subckt TBRingOsc
+*PVSCELL netlisted from RingOsc TBRingOsc schematic
+  XI10[1:0] 1xBuffer $PINS GND=gnd! IN=net11 OUT=net14 VDD=vdd!
+  XI11[3:0] 1xBuffer $PINS GND=gnd! IN=net14 OUT=net12 VDD=vdd!
+  XI12[7:0] 1xBuffer $PINS GND=gnd! IN=net12 OUT=net13 VDD=vdd!
+  XI3 1xBuffer $PINS GND=gnd! IN=net5 OUT=net8 VDD=vdd!
+  XI5 1xBuffer $PINS GND=gnd! IN=net4 OUT=net9 VDD=vdd!
+  XI7 1xBuffer $PINS GND=gnd! IN=net3 OUT=net15 VDD=vdd!
+  XI9 1xBuffer $PINS GND=gnd! IN=net2 OUT=net11 VDD=vdd!
+  XI0 RingOsc $PINS GND=gnd! S1=net5 S10=net2 S5=net4 S9=net3 VDD=vdd! osc_out=net1
+  CC0 net8 gnd! CP C=1f
+  CC1 net9 gnd! CP C=1f
+  CC2 net15 gnd! CP C=1f
+  CC3 net13 gnd! CP C=1p
+  CC4 net1 gnd! CP C=10f
+.ends TBRingOsc
+
+
+***********************************************************
+*             Completed at Nov 27 18:47:34 2026           *
+***********************************************************
